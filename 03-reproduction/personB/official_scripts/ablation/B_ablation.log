@@ -1,0 +1,2565 @@
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=ConvNeXt_Base_Weights.IMAGENET1K_V1`. You can also use `weights=ConvNeXt_Base_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=Inception_V3_Weights.IMAGENET1K_V1`. You can also use `weights=Inception_V3_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/kaggle/working/out_official/ablation/../../B_ablation.py:178: DeprecationWarning: The `disp` argument is deprecated and will be removed in SciPy 1.18.0.
+  covmean, _ = linalg.sqrtm(sigma1.dot(sigma2), disp=False)
+Using device: cuda
+
+======================================================================
+Loading convnext_base...
+======================================================================
+✓ convnext_base loaded successfully
+  Total parameters: 88,591,464
+  Trainable parameters: 88,591,464
+Loading InceptionV3 for FID calculation...
+Loading LPIPS model...
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+
+Running Adaptive Search for convnext_base...
+Method: CCG (Contrastive Counterfactual Generation) + High-Frequency Constraint
+
+--- Testing k=0 pixels ---
+  Processed 10 images | Avg time per image: 2.601s
+  Processed 20 images | Avg time per image: 2.574s
+  Processed 30 images | Avg time per image: 2.535s
+  Processed 40 images | Avg time per image: 2.519s
+  Processed 50 images | Avg time per image: 2.520s
+Clean Acc: 94.00% | ASR: 0.00% | Adv Acc: 94.00%
+SSIM: 1.0000 | FID: -0.0001 | LPIPS: 0.0000
+L∞: 0.000000 | L2: 0.0000 | PSNR: inf dB
+Time: 142.13s total | 2.520s per image
+
+--- Testing k=10 pixels ---
+  Processed 10 images | Avg time per image: 2.574s
+  Processed 20 images | Avg time per image: 2.603s
+  Processed 30 images | Avg time per image: 2.584s
+  Processed 40 images | Avg time per image: 2.574s
+  Processed 50 images | Avg time per image: 2.574s
+Clean Acc: 94.00% | ASR: 4.26% | Adv Acc: 90.00%
+SSIM: 0.9999 | FID: 0.0244 | LPIPS: 0.0000
+L∞: 0.031584 | L2: 0.1311 | PSNR: 69.57 dB
+Time: 144.27s total | 2.574s per image
+
+--- Testing k=60 pixels ---
+  Processed 10 images | Avg time per image: 2.566s
+  Processed 20 images | Avg time per image: 2.599s
+  Processed 30 images | Avg time per image: 2.581s
+  Processed 40 images | Avg time per image: 2.572s
+  Processed 50 images | Avg time per image: 2.575s
+Clean Acc: 94.00% | ASR: 8.51% | Adv Acc: 86.00%
+SSIM: 0.9997 | FID: 0.0950 | LPIPS: 0.0001
+L∞: 0.033584 | L2: 0.3094 | PSNR: 62.06 dB
+Time: 144.32s total | 2.575s per image
+
+--- Testing k=110 pixels ---
+  Processed 10 images | Avg time per image: 2.583s
+  Processed 20 images | Avg time per image: 2.600s
+  Processed 30 images | Avg time per image: 2.581s
+  Processed 40 images | Avg time per image: 2.573s
+  Processed 50 images | Avg time per image: 2.577s
+Clean Acc: 94.00% | ASR: 14.89% | Adv Acc: 80.00%
+SSIM: 0.9994 | FID: 0.1368 | LPIPS: 0.0002
+L∞: 0.034130 | L2: 0.4235 | PSNR: 59.31 dB
+Time: 144.11s total | 2.577s per image
+
+--- Testing k=160 pixels ---
+  Processed 10 images | Avg time per image: 2.565s
+  Processed 20 images | Avg time per image: 2.599s
+  Processed 30 images | Avg time per image: 2.581s
+  Processed 40 images | Avg time per image: 2.570s
+  Processed 50 images | Avg time per image: 2.571s
+Clean Acc: 94.00% | ASR: 19.15% | Adv Acc: 76.00%
+SSIM: 0.9992 | FID: 0.1514 | LPIPS: 0.0003
+L∞: 0.034619 | L2: 0.5072 | PSNR: 57.74 dB
+Time: 144.18s total | 2.571s per image
+
+--- Testing k=210 pixels ---
+  Processed 10 images | Avg time per image: 2.597s
+  Processed 20 images | Avg time per image: 2.602s
+  Processed 30 images | Avg time per image: 2.581s
+  Processed 40 images | Avg time per image: 2.575s
+  Processed 50 images | Avg time per image: 2.577s
+Clean Acc: 94.00% | ASR: 19.15% | Adv Acc: 76.00%
+SSIM: 0.9989 | FID: 0.2508 | LPIPS: 0.0004
+L∞: 0.035161 | L2: 0.5861 | PSNR: 56.48 dB
+Time: 145.26s total | 2.577s per image
+
+--- Testing k=310 pixels ---
+  Processed 10 images | Avg time per image: 2.566s
+  Processed 20 images | Avg time per image: 2.599s
+  Processed 30 images | Avg time per image: 2.582s
+  Processed 40 images | Avg time per image: 2.571s
+  Processed 50 images | Avg time per image: 2.571s
+Clean Acc: 94.00% | ASR: 31.91% | Adv Acc: 64.00%
+SSIM: 0.9984 | FID: 0.3990 | LPIPS: 0.0006
+L∞: 0.035315 | L2: 0.7133 | PSNR: 54.76 dB
+Time: 144.12s total | 2.571s per image
+
+--- Testing k=330 pixels ---
+  Processed 10 images | Avg time per image: 2.599s
+  Processed 20 images | Avg time per image: 2.600s
+  Processed 30 images | Avg time per image: 2.578s
+  Processed 40 images | Avg time per image: 2.574s
+  Processed 50 images | Avg time per image: 2.574s
+Clean Acc: 94.00% | ASR: 34.04% | Adv Acc: 62.00%
+SSIM: 0.9984 | FID: 0.4105 | LPIPS: 0.0007
+L∞: 0.035381 | L2: 0.7326 | PSNR: 54.54 dB
+Time: 144.51s total | 2.574s per image
+
+--- Testing k=350 pixels ---
+  Processed 10 images | Avg time per image: 2.564s
+  Processed 20 images | Avg time per image: 2.602s
+  Processed 30 images | Avg time per image: 2.581s
+  Processed 40 images | Avg time per image: 2.573s
+  Processed 50 images | Avg time per image: 2.578s
+Clean Acc: 94.00% | ASR: 36.17% | Adv Acc: 60.00%
+SSIM: 0.9983 | FID: 0.4648 | LPIPS: 0.0006
+L∞: 0.035315 | L2: 0.7525 | PSNR: 54.31 dB
+Time: 144.30s total | 2.578s per image
+
+--- Testing k=370 pixels ---
+  Processed 10 images | Avg time per image: 2.572s
+  Processed 20 images | Avg time per image: 2.600s
+  Processed 30 images | Avg time per image: 2.579s
+  Processed 40 images | Avg time per image: 2.571s
+  Processed 50 images | Avg time per image: 2.574s
+Clean Acc: 94.00% | ASR: 40.43% | Adv Acc: 56.00%
+SSIM: 0.9982 | FID: 0.5616 | LPIPS: 0.0007
+L∞: 0.035422 | L2: 0.7776 | PSNR: 54.02 dB
+Time: 144.21s total | 2.574s per image
+
+--- Testing k=390 pixels ---
+  Processed 10 images | Avg time per image: 2.597s
+  Processed 20 images | Avg time per image: 2.608s
+  Processed 30 images | Avg time per image: 2.583s
+  Processed 40 images | Avg time per image: 2.576s
+  Processed 50 images | Avg time per image: 2.581s
+Clean Acc: 94.00% | ASR: 38.30% | Adv Acc: 58.00%
+SSIM: 0.9981 | FID: 0.5219 | LPIPS: 0.0007
+L∞: 0.035529 | L2: 0.7952 | PSNR: 53.83 dB
+Time: 145.44s total | 2.581s per image
+
+--- Testing k=430 pixels ---
+  Processed 10 images | Avg time per image: 2.563s
+  Processed 20 images | Avg time per image: 2.596s
+  Processed 30 images | Avg time per image: 2.579s
+  Processed 40 images | Avg time per image: 2.569s
+  Processed 50 images | Avg time per image: 2.571s
+Clean Acc: 94.00% | ASR: 40.43% | Adv Acc: 56.00%
+SSIM: 0.9979 | FID: 0.6109 | LPIPS: 0.0008
+L∞: 0.035517 | L2: 0.8360 | PSNR: 53.39 dB
+Time: 144.72s total | 2.571s per image
+
+--- Testing k=470 pixels ---
+  Processed 10 images | Avg time per image: 2.570s
+  Processed 20 images | Avg time per image: 2.598s
+  Processed 30 images | Avg time per image: 2.579s
+  Processed 40 images | Avg time per image: 2.571s
+  Processed 50 images | Avg time per image: 2.574s
+Clean Acc: 94.00% | ASR: 44.68% | Adv Acc: 52.00%
+SSIM: 0.9977 | FID: 0.7003 | LPIPS: 0.0009
+L∞: 0.035812 | L2: 0.8732 | PSNR: 53.01 dB
+Time: 144.51s total | 2.574s per image
+
+--- Testing k=510 pixels ---
+  Processed 10 images | Avg time per image: 2.579s
+  Processed 20 images | Avg time per image: 2.604s
+  Processed 30 images | Avg time per image: 2.582s
+  Processed 40 images | Avg time per image: 2.577s
+  Processed 50 images | Avg time per image: 2.580s
+Clean Acc: 94.00% | ASR: 48.94% | Adv Acc: 48.00%
+SSIM: 0.9975 | FID: 0.7807 | LPIPS: 0.0010
+L∞: 0.035768 | L2: 0.9104 | PSNR: 52.64 dB
+Time: 145.13s total | 2.580s per image
+
+--- Testing k=550 pixels ---
+  Processed 10 images | Avg time per image: 2.546s
+  Processed 20 images | Avg time per image: 2.591s
+  Processed 30 images | Avg time per image: 2.580s
+  Processed 40 images | Avg time per image: 2.570s
+  Processed 50 images | Avg time per image: 2.573s
+Clean Acc: 94.00% | ASR: 55.32% | Adv Acc: 42.00%
+SSIM: 0.9974 | FID: 0.9959 | LPIPS: 0.0011
+L∞: 0.035932 | L2: 0.9471 | PSNR: 52.30 dB
+Time: 143.49s total | 2.573s per image
+
+--- Testing k=590 pixels ---
+  Processed 10 images | Avg time per image: 2.591s
+  Processed 20 images | Avg time per image: 2.600s
+  Processed 30 images | Avg time per image: 2.579s
+  Processed 40 images | Avg time per image: 2.575s
+  Processed 50 images | Avg time per image: 2.574s
+Clean Acc: 94.00% | ASR: 53.19% | Adv Acc: 44.00%
+SSIM: 0.9972 | FID: 0.9001 | LPIPS: 0.0011
+L∞: 0.035812 | L2: 0.9771 | PSNR: 52.02 dB
+Time: 144.30s total | 2.574s per image
+
+--- Testing k=670 pixels ---
+  Processed 10 images | Avg time per image: 2.572s
+  Processed 20 images | Avg time per image: 2.604s
+  Processed 30 images | Avg time per image: 2.581s/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=Inception_V3_Weights.IMAGENET1K_V1`. You can also use `weights=Inception_V3_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/kaggle/working/out_official/ablation/../../B_ablation.py:178: DeprecationWarning: The `disp` argument is deprecated and will be removed in SciPy 1.18.0.
+  covmean, _ = linalg.sqrtm(sigma1.dot(sigma2), disp=False)
+
+  Processed 40 images | Avg time per image: 2.577s
+  Processed 50 images | Avg time per image: 2.578s
+Clean Acc: 94.00% | ASR: 57.45% | Adv Acc: 40.00%
+SSIM: 0.9968 | FID: 0.9402 | LPIPS: 0.0013
+L∞: 0.036005 | L2: 1.0404 | PSNR: 51.48 dB
+Time: 144.97s total | 2.578s per image
+
+--- Testing k=750 pixels ---
+  Processed 10 images | Avg time per image: 2.558s
+  Processed 20 images | Avg time per image: 2.600s
+  Processed 30 images | Avg time per image: 2.582s
+  Processed 40 images | Avg time per image: 2.573s
+  Processed 50 images | Avg time per image: 2.577s
+Clean Acc: 94.00% | ASR: 57.45% | Adv Acc: 40.00%
+SSIM: 0.9965 | FID: 1.1620 | LPIPS: 0.0015
+L∞: 0.035917 | L2: 1.1013 | PSNR: 50.98 dB
+Time: 144.63s total | 2.577s per image
+
+--- Testing k=910 pixels ---
+  Processed 10 images | Avg time per image: 2.549s
+  Processed 20 images | Avg time per image: 2.592s
+  Processed 30 images | Avg time per image: 2.578s
+  Processed 40 images | Avg time per image: 2.568s
+  Processed 50 images | Avg time per image: 2.570s
+Clean Acc: 94.00% | ASR: 61.70% | Adv Acc: 36.00%
+SSIM: 0.9958 | FID: 1.3717 | LPIPS: 0.0018
+L∞: 0.036071 | L2: 1.2088 | PSNR: 50.17 dB
+Time: 144.03s total | 2.570s per image
+
+--- Testing k=1070 pixels ---
+  Processed 10 images | Avg time per image: 2.602s
+  Processed 20 images | Avg time per image: 2.608s
+  Processed 30 images | Avg time per image: 2.586s
+  Processed 40 images | Avg time per image: 2.580s
+  Processed 50 images | Avg time per image: 2.581s
+Clean Acc: 94.00% | ASR: 72.34% | Adv Acc: 26.00%
+SSIM: 0.9952 | FID: 1.3475 | LPIPS: 0.0021
+L∞: 0.036082 | L2: 1.3041 | PSNR: 49.51 dB
+Time: 144.92s total | 2.581s per image
+
+--- Testing k=1090 pixels ---
+  Processed 10 images | Avg time per image: 2.564s
+  Processed 20 images | Avg time per image: 2.600s
+  Processed 30 images | Avg time per image: 2.581s
+  Processed 40 images | Avg time per image: 2.571s
+  Processed 50 images | Avg time per image: 2.574s
+Clean Acc: 94.00% | ASR: 70.21% | Adv Acc: 28.00%
+SSIM: 0.9951 | FID: 1.4120 | LPIPS: 0.0023
+L∞: 0.036267 | L2: 1.3179 | PSNR: 49.41 dB
+Time: 143.54s total | 2.574s per image
+
+--- Testing k=1130 pixels ---
+  Processed 10 images | Avg time per image: 2.585s
+  Processed 20 images | Avg time per image: 2.597s
+  Processed 30 images | Avg time per image: 2.576s
+  Processed 40 images | Avg time per image: 2.569s
+  Processed 50 images | Avg time per image: 2.569s
+Clean Acc: 94.00% | ASR: 70.21% | Adv Acc: 28.00%
+SSIM: 0.9950 | FID: 1.5489 | LPIPS: 0.0023
+L∞: 0.036349 | L2: 1.3364 | PSNR: 49.29 dB
+Time: 143.68s total | 2.569s per image
+
+--- Testing k=1210 pixels ---
+  Processed 10 images | Avg time per image: 2.583s
+  Processed 20 images | Avg time per image: 2.602s
+  Processed 30 images | Avg time per image: 2.581s
+  Processed 40 images | Avg time per image: 2.575s
+  Processed 50 images | Avg time per image: 2.578s
+Clean Acc: 94.00% | ASR: 72.34% | Adv Acc: 26.00%
+SSIM: 0.9946 | FID: 1.8027 | LPIPS: 0.0024
+L∞: 0.036207 | L2: 1.3883 | PSNR: 48.96 dB
+Time: 144.76s total | 2.578s per image
+
+--- Testing k=1290 pixels ---
+  Processed 10 images | Avg time per image: 2.570s
+  Processed 20 images | Avg time per image: 2.598s
+  Processed 30 images | Avg time per image: 2.579s
+  Processed 40 images | Avg time per image: 2.571s
+  Processed 50 images | Avg time per image: 2.574s
+Clean Acc: 94.00% | ASR: 72.34% | Adv Acc: 26.00%
+SSIM: 0.9943 | FID: 1.4956 | LPIPS: 0.0026
+L∞: 0.036276 | L2: 1.4310 | PSNR: 48.69 dB
+Time: 144.19s total | 2.574s per image
+
+--- Testing k=1450 pixels ---
+  Processed 10 images | Avg time per image: 2.584s
+  Processed 20 images | Avg time per image: 2.604s
+  Processed 30 images | Avg time per image: 2.581s
+  Processed 40 images | Avg time per image: 2.575s
+  Processed 50 images | Avg time per image: 2.578s
+Clean Acc: 94.00% | ASR: 76.60% | Adv Acc: 22.00%
+SSIM: 0.9937 | FID: 1.8015 | LPIPS: 0.0030
+L∞: 0.036142 | L2: 1.5070 | PSNR: 48.24 dB
+Time: 144.29s total | 2.578s per image
+
+--- Testing k=1610 pixels ---
+  Processed 10 images | Avg time per image: 2.558s
+  Processed 20 images | Avg time per image: 2.597s
+  Processed 30 images | Avg time per image: 2.580s
+  Processed 40 images | Avg time per image: 2.572s
+  Processed 50 images | Avg time per image: 2.574s
+Clean Acc: 94.00% | ASR: 76.60% | Adv Acc: 22.00%
+SSIM: 0.9930 | FID: 2.3168 | LPIPS: 0.0034
+L∞: 0.036235 | L2: 1.5838 | PSNR: 47.81 dB
+Time: 144.25s total | 2.574s per image
+
+--- Testing k=1930 pixels ---
+  Processed 10 images | Avg time per image: 2.574s
+  Processed 20 images | Avg time per image: 2.603s
+  Processed 30 images | Avg time per image: 2.582s
+  Processed 40 images | Avg time per image: 2.576s
+  Processed 50 images | Avg time per image: 2.578s
+Clean Acc: 94.00% | ASR: 82.98% | Adv Acc: 16.00%
+SSIM: 0.9918 | FID: 2.6514 | LPIPS: 0.0039
+L∞: 0.036344 | L2: 1.7372 | PSNR: 47.00 dB
+Time: 145.55s total | 2.578s per image
+
+--- Testing k=2250 pixels ---
+  Processed 10 images | Avg time per image: 2.560s
+  Processed 20 images | Avg time per image: 2.592s
+  Processed 30 images | Avg time per image: 2.579s
+  Processed 40 images | Avg time per image: 2.567s
+  Processed 50 images | Avg time per image: 2.565s
+Clean Acc: 94.00% | ASR: 87.23% | Adv Acc: 12.00%
+SSIM: 0.9906 | FID: 2.5334 | LPIPS: 0.0046
+L∞: 0.036264 | L2: 1.8560 | PSNR: 46.43 dB
+Time: 144.18s total | 2.565s per image
+
+--- Testing k=2570 pixels ---
+  Processed 10 images | Avg time per image: 2.605s
+  Processed 20 images | Avg time per image: 2.602s
+  Processed 30 images | Avg time per image: 2.581s
+  Processed 40 images | Avg time per image: 2.580s
+  Processed 50 images | Avg time per image: 2.579s
+Clean Acc: 94.00% | ASR: 93.62% | Adv Acc: 6.00%
+SSIM: 0.9894 | FID: 3.3241 | LPIPS: 0.0053
+L∞: 0.036300 | L2: 1.9844 | PSNR: 45.85 dB
+Time: 145.25s total | 2.579s per image
+
+--- Testing k=2890 pixels ---
+  Processed 10 images | Avg time per image: 2.554s
+  Processed 20 images | Avg time per image: 2.596s
+  Processed 30 images | Avg time per image: 2.578s
+  Processed 40 images | Avg time per image: 2.569s
+  Processed 50 images | Avg time per image: 2.572s
+Clean Acc: 94.00% | ASR: 93.62% | Adv Acc: 6.00%
+SSIM: 0.9883 | FID: 2.7817 | LPIPS: 0.0058
+L∞: 0.036281 | L2: 2.0970 | PSNR: 45.37 dB
+Time: 143.89s total | 2.572s per image
+
+--- Testing k=3530 pixels ---
+  Processed 10 images | Avg time per image: 2.575s
+  Processed 20 images | Avg time per image: 2.601s
+  Processed 30 images | Avg time per image: 2.580s
+  Processed 40 images | Avg time per image: 2.572s
+  Processed 50 images | Avg time per image: 2.574s
+Clean Acc: 94.00% | ASR: 100.00% | Adv Acc: 0.00%
+SSIM: 0.9860 | FID: 3.5504 | LPIPS: 0.0071
+L∞: 0.036290 | L2: 2.2999 | PSNR: 44.56 dB
+Time: 143.88s total | 2.574s per image
+
+>>> STOPPING CRITERIA MET at k=3530
+Plot saved to results_convnext_base_ccg_comprehensive.png
+
+============================================================
+TOTAL TIME FOR CONVNEXT_BASE: 1:14:36
+============================================================
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+
+======================================================================
+ABLATION STUDY for convnext_base (k=3530 pixels)
+======================================================================
+
+--- Config: Full (CCG + HighFreq) (mask=ccg, high_freq=True) ---
+ASR: 100.00% | SSIM: 0.9861 | LPIPS: 0.0069 | PSNR: 44.57 dB | FID: 3.3797 | Time: 144.10s
+
+--- Config: No CCG (Random mask) (mask=random, high_freq=True) ---
+ASR: 89.36% | SSIM: 0.9846 | LPIPS: 0.0051 | PSNR: 43.75 dB | FID: 0.8993 | Time: 141.20s
+
+--- Config: No CCG (No mask) (mask=none, high_freq=True) ---
+ASR: 100.00% | SSIM: 0.8668 | LPIPS: 0.0900 | PSNR: 33.93 dB | FID: 23.3759 | Time: 140.93s
+
+--- Config: No HighFreq (CCG only) (mask=ccg, high_freq=False) ---
+ASR: 100.00% | SSIM: 0.9844 | LPIPS: 0.0083 | PSNR: 44.11 dB | FID: 4.5832 | Time: 144.20s
+
+--- Config: Baseline (Vanilla PGD) (mask=none, high_freq=False) ---
+ASR: 100.00% | SSIM: 0.8559 | LPIPS: 0.0991 | PSNR: 33.59 dB | FID: 31.3260 | Time: 140.85s
+
+--- Component Impact (Δ vs Full method) for convnext_base ---/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=Inception_V3_Weights.IMAGENET1K_V1`. You can also use `weights=Inception_V3_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/kaggle/working/out_official/ablation/../../B_ablation.py:178: DeprecationWarning: The `disp` argument is deprecated and will be removed in SciPy 1.18.0.
+  covmean, _ = linalg.sqrtm(sigma1.dot(sigma2), disp=False)
+
+No CCG (Random mask)         | ΔASR: -10.64% | ΔSSIM: -0.0014 | ΔLPIPS: -0.0019
+No CCG (No mask)             | ΔASR: +0.00% | ΔSSIM: -0.1192 | ΔLPIPS: +0.0831
+No HighFreq (CCG only)       | ΔASR: +0.00% | ΔSSIM: -0.0017 | ΔLPIPS: +0.0014
+Baseline (Vanilla PGD)       | ΔASR: +0.00% | ΔSSIM: -0.1302 | ΔLPIPS: +0.0921
+Ablation plot saved to ablation_convnext_base.png
+
+======================================================================
+SEARCH STRATEGY ABLATION for convnext_base
+======================================================================
+
+>>> Running ADAPTIVE grid search...
+Loading InceptionV3 for FID calculation...
+Loading LPIPS model...
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+
+Running Adaptive Search for convnext_base...
+Method: CCG (Contrastive Counterfactual Generation) + High-Frequency Constraint
+
+--- Testing k=0 pixels ---
+  Processed 10 images | Avg time per image: 2.487s
+  Processed 20 images | Avg time per image: 2.522s
+  Processed 30 images | Avg time per image: 2.503s
+  Processed 40 images | Avg time per image: 2.493s
+  Processed 50 images | Avg time per image: 2.496s
+Clean Acc: 94.00% | ASR: 0.00% | Adv Acc: 94.00%
+SSIM: 1.0000 | FID: -0.0001 | LPIPS: 0.0000
+L∞: 0.000000 | L2: 0.0000 | PSNR: inf dB
+Time: 140.45s total | 2.496s per image
+
+--- Testing k=10 pixels ---
+  Processed 10 images | Avg time per image: 2.575s
+  Processed 20 images | Avg time per image: 2.601s
+  Processed 30 images | Avg time per image: 2.580s
+  Processed 40 images | Avg time per image: 2.571s
+  Processed 50 images | Avg time per image: 2.573s
+Clean Acc: 94.00% | ASR: 4.26% | Adv Acc: 90.00%
+SSIM: 0.9999 | FID: 0.0238 | LPIPS: 0.0000
+L∞: 0.031379 | L2: 0.1263 | PSNR: 70.03 dB
+Time: 144.26s total | 2.573s per image
+
+--- Testing k=60 pixels ---
+  Processed 10 images | Avg time per image: 2.579s
+  Processed 20 images | Avg time per image: 2.602s
+  Processed 30 images | Avg time per image: 2.577s
+  Processed 40 images | Avg time per image: 2.575s
+  Processed 50 images | Avg time per image: 2.577s
+Clean Acc: 94.00% | ASR: 6.38% | Adv Acc: 88.00%
+SSIM: 0.9997 | FID: 0.0819 | LPIPS: 0.0001
+L∞: 0.033617 | L2: 0.3131 | PSNR: 61.95 dB
+Time: 144.71s total | 2.577s per image
+
+--- Testing k=110 pixels ---
+  Processed 10 images | Avg time per image: 2.541s
+  Processed 20 images | Avg time per image: 2.592s
+  Processed 30 images | Avg time per image: 2.576s
+  Processed 40 images | Avg time per image: 2.569s
+  Processed 50 images | Avg time per image: 2.574s
+Clean Acc: 94.00% | ASR: 12.77% | Adv Acc: 82.00%
+SSIM: 0.9994 | FID: 0.1839 | LPIPS: 0.0002
+L∞: 0.034218 | L2: 0.4227 | PSNR: 59.33 dB
+Time: 144.51s total | 2.574s per image
+
+--- Testing k=160 pixels ---
+  Processed 10 images | Avg time per image: 2.557s
+  Processed 20 images | Avg time per image: 2.592s
+  Processed 30 images | Avg time per image: 2.576s
+  Processed 40 images | Avg time per image: 2.568s
+  Processed 50 images | Avg time per image: 2.571s
+Clean Acc: 94.00% | ASR: 19.15% | Adv Acc: 76.00%
+SSIM: 0.9992 | FID: 0.1732 | LPIPS: 0.0003
+L∞: 0.034578 | L2: 0.5107 | PSNR: 57.68 dB
+Time: 143.53s total | 2.571s per image
+
+--- Testing k=210 pixels ---
+  Processed 10 images | Avg time per image: 2.590s
+  Processed 20 images | Avg time per image: 2.599s
+  Processed 30 images | Avg time per image: 2.579s
+  Processed 40 images | Avg time per image: 2.575s
+  Processed 50 images | Avg time per image: 2.576s
+Clean Acc: 94.00% | ASR: 19.15% | Adv Acc: 76.00%
+SSIM: 0.9989 | FID: 0.2670 | LPIPS: 0.0004
+L∞: 0.035198 | L2: 0.5849 | PSNR: 56.50 dB
+Time: 144.54s total | 2.576s per image
+
+--- Testing k=310 pixels ---
+  Processed 10 images | Avg time per image: 2.556s
+  Processed 20 images | Avg time per image: 2.595s
+  Processed 30 images | Avg time per image: 2.578s
+  Processed 40 images | Avg time per image: 2.569s
+  Processed 50 images | Avg time per image: 2.572s
+Clean Acc: 94.00% | ASR: 31.91% | Adv Acc: 64.00%
+SSIM: 0.9984 | FID: 0.4210 | LPIPS: 0.0006
+L∞: 0.035405 | L2: 0.7127 | PSNR: 54.77 dB
+Time: 143.51s total | 2.572s per image
+
+--- Testing k=330 pixels ---
+  Processed 10 images | Avg time per image: 2.581s
+  Processed 20 images | Avg time per image: 2.602s
+  Processed 30 images | Avg time per image: 2.581s
+  Processed 40 images | Avg time per image: 2.572s
+  Processed 50 images | Avg time per image: 2.572s
+Clean Acc: 94.00% | ASR: 34.04% | Adv Acc: 62.00%
+SSIM: 0.9984 | FID: 0.4382 | LPIPS: 0.0006
+L∞: 0.035279 | L2: 0.7309 | PSNR: 54.56 dB
+Time: 143.94s total | 2.572s per image
+
+--- Testing k=350 pixels ---
+  Processed 10 images | Avg time per image: 2.585s
+  Processed 20 images | Avg time per image: 2.601s
+  Processed 30 images | Avg time per image: 2.579s
+  Processed 40 images | Avg time per image: 2.577s
+  Processed 50 images | Avg time per image: 2.577s
+Clean Acc: 94.00% | ASR: 34.04% | Adv Acc: 62.00%
+SSIM: 0.9983 | FID: 0.4567 | LPIPS: 0.0006
+L∞: 0.035333 | L2: 0.7550 | PSNR: 54.27 dB
+Time: 144.34s total | 2.577s per image
+
+--- Testing k=390 pixels ---
+  Processed 10 images | Avg time per image: 2.570s
+  Processed 20 images | Avg time per image: 2.591s
+  Processed 30 images | Avg time per image: 2.574s
+  Processed 40 images | Avg time per image: 2.568s
+  Processed 50 images | Avg time per image: 2.568s
+Clean Acc: 94.00% | ASR: 38.30% | Adv Acc: 58.00%
+SSIM: 0.9981 | FID: 0.5561 | LPIPS: 0.0007
+L∞: 0.035460 | L2: 0.7976 | PSNR: 53.80 dB
+Time: 144.10s total | 2.568s per image
+
+--- Testing k=430 pixels ---
+  Processed 10 images | Avg time per image: 2.583s
+  Processed 20 images | Avg time per image: 2.594s
+  Processed 30 images | Avg time per image: 2.574s
+  Processed 40 images | Avg time per image: 2.570s
+  Processed 50 images | Avg time per image: 2.570s
+Clean Acc: 94.00% | ASR: 42.55% | Adv Acc: 54.00%
+SSIM: 0.9979 | FID: 0.5904 | LPIPS: 0.0008
+L∞: 0.035461 | L2: 0.8342 | PSNR: 53.41 dB
+Time: 144.60s total | 2.570s per image
+
+--- Testing k=470 pixels ---
+  Processed 10 images | Avg time per image: 2.577s
+  Processed 20 images | Avg time per image: 2.603s
+  Processed 30 images | Avg time per image: 2.581s
+  Processed 40 images | Avg time per image: 2.574s
+  Processed 50 images | Avg time per image: 2.575s
+Clean Acc: 94.00% | ASR: 42.55% | Adv Acc: 54.00%
+SSIM: 0.9977 | FID: 0.7035 | LPIPS: 0.0009
+L∞: 0.035677 | L2: 0.8735 | PSNR: 53.00 dB
+Time: 144.56s total | 2.575s per image
+
+--- Testing k=550 pixels ---
+  Processed 10 images | Avg time per image: 2.567s
+  Processed 20 images | Avg time per image: 2.602s
+  Processed 30 images | Avg time per image: 2.579s
+  Processed 40 images | Avg time per image: 2.573s
+  Processed 50 images | Avg time per image: 2.577s
+Clean Acc: 94.00% | ASR: 53.19% | Adv Acc: 44.00%
+SSIM: 0.9974 | FID: 0.9421 | LPIPS: 0.0010
+L∞: 0.035819 | L2: 0.9451 | PSNR: 52.31 dB
+Time: 144.84s total | 2.577s per image
+
+--- Testing k=570 pixels ---
+  Processed 10 images | Avg time per image: 2.561s
+  Processed 20 images | Avg time per image: 2.595s
+  Processed 30 images | Avg time per image: 2.577s
+  Processed 40 images | Avg time per image: 2.569s
+  Processed 50 images | Avg time per image: 2.571s
+Clean Acc: 94.00% | ASR: 51.06% | Adv Acc: 46.00%
+SSIM: 0.9973 | FID: 0.9352 | LPIPS: 0.0011
+L∞: 0.035885 | L2: 0.9609 | PSNR: 52.17 dB
+Time: 144.19s total | 2.571s per image
+
+--- Testing k=610 pixels ---
+  Processed 10 images | Avg time per image: 2.565s
+  Processed 20 images | Avg time per image: 2.597s
+  Processed 30 images | Avg time per image: 2.578s
+  Processed 40 images | Avg time per image: 2.570s
+  Processed 50 images | Avg time per image: 2.573s
+Clean Acc: 94.00% | ASR: 51.06% | Adv Acc: 46.00%
+SSIM: 0.9971 | FID: 0.9875 | LPIPS: 0.0011
+L∞: 0.035835 | L2: 0.9934 | PSNR: 51.88 dB
+Time: 144.20s total | 2.573s per image
+
+--- Testing k=690 pixels ---
+  Processed 10 images | Avg time per image: 2.580s
+  Processed 20 images | Avg time per image: 2.602s
+  Processed 30 images | Avg time per image: 2.578s
+  Processed 40 images | Avg time per image: 2.575s
+  Processed 50 images | Avg time per image: 2.576s
+Clean Acc: 94.00% | ASR: 57.45% | Adv Acc: 40.00%
+SSIM: 0.9968 | FID: 1.1587 | LPIPS: 0.0013
+L∞: 0.035989 | L2: 1.0542 | PSNR: 51.36 dB
+Time: 144.53s total | 2.576s per image
+
+--- Testing k=770 pixels ---
+  Processed 10 images | Avg time per image: 2.559s
+  Processed 20 images | Avg time per image: 2.596s
+  Processed 30 images | Avg time per image: 2.579s
+  Processed 40 images | Avg time per image: 2.570s
+  Processed 50 images | Avg time per image: 2.572s
+Clean Acc: 94.00% | ASR: 55.32% | Adv Acc: 42.00%
+SSIM: 0.9964 | FID: 1.2614 | LPIPS: 0.0015
+L∞: 0.036002 | L2: 1.1129 | PSNR: 50.89 dB
+Time: 144.33s total | 2.572s per image
+
+--- Testing k=930 pixels ---
+  Processed 10 images | Avg time per image: 2.591s
+  Processed 20 images | Avg time per image: 2.596s
+  Processed 30 images | Avg time per image: 2.575s
+  Processed 40 images | Avg time per image: 2.569s
+  Processed 50 images | Avg time per image: 2.569s
+Clean Acc: 94.00% | ASR: 61.70% | Adv Acc: 36.00%
+SSIM: 0.9958 | FID: 1.1571 | LPIPS: 0.0017
+L∞: 0.036159 | L2: 1.2179 | PSNR: 50.10 dB
+Time: 144.07s total | 2.569s per image
+
+--- Testing k=1090 pixels ---
+  Processed 10 images | Avg time per image: 2.575s
+  Processed 20 images | Avg time per image: 2.599s
+  Processed 30 images | Avg time per image: 2.579s
+  Processed 40 images | Avg time per image: 2.571s
+  Processed 50 images | Avg time per image: 2.571s
+Clean Acc: 94.00% | ASR: 68.09% | Adv Acc: 30.00%
+SSIM: 0.9951 | FID: 1.3490 | LPIPS: 0.0022
+L∞: 0.036219 | L2: 1.3209 | PSNR: 49.39 dB
+Time: 144.28s total | 2.571s per image
+
+--- Testing k=1250 pixels ---
+  Processed 10 images | Avg time per image: 2.580s
+  Processed 20 images | Avg time per image: 2.603s
+  Processed 30 images | Avg time per image: 2.581s
+  Processed 40 images | Avg time per image: 2.576s
+  Processed 50 images | Avg time per image: 2.579s
+Clean Acc: 94.00% | ASR: 70.21% | Adv Acc: 28.00%
+SSIM: 0.9944 | FID: 1.6265 | LPIPS: 0.0025
+L∞: 0.036290 | L2: 1.4057 | PSNR: 48.85 dB
+Time: 144.87s total | 2.579s per image
+
+--- Testing k=1410 pixels ---
+  Processed 10 images | Avg time per image: 2.553s
+  Processed 20 images | Avg time per image: 2.590s
+  Processed 30 images | Avg time per image: 2.578s
+  Processed 40 images | Avg time per image: 2.567s
+  Processed 50 images | Avg time per image: 2.568s
+Clean Acc: 94.00% | ASR: 74.47% | Adv Acc: 24.00%
+SSIM: 0.9938 | FID: 2.1125 | LPIPS: 0.0029
+L∞: 0.036252 | L2: 1.4874 | PSNR: 48.36 dB
+Time: 144.09s total | 2.568s per image
+
+--- Testing k=1570 pixels ---
+  Processed 10 images | Avg time per image: 2.572s
+  Processed 20 images | Avg time per image: 2.600s
+  Processed 30 images | Avg time per image: 2.581s
+  Processed 40 images | Avg time per image: 2.572s
+  Processed 50 images | Avg time per image: 2.574s
+Clean Acc: 94.00% | ASR: 82.98% | Adv Acc: 16.00%
+SSIM: 0.9932 | FID: 2.1520 | LPIPS: 0.0032
+L∞: 0.036022 | L2: 1.5712 | PSNR: 47.88 dB
+Time: 144.10s total | 2.574s per image
+
+--- Testing k=1730 pixels ---
+  Processed 10 images | Avg time per image: 2.580s
+  Processed 20 images | Avg time per image: 2.599s
+  Processed 30 images | Avg time per image: 2.579s
+  Processed 40 images | Avg time per image: 2.573s
+  Processed 50 images | Avg time per image: 2.574s
+Clean Acc: 94.00% | ASR: 85.11% | Adv Acc: 14.00%
+SSIM: 0.9925 | FID: 2.0332 | LPIPS: 0.0036
+L∞: 0.036304 | L2: 1.6445 | PSNR: 47.48 dB
+Time: 144.12s total | 2.574s per image
+
+--- Testing k=1890 pixels ---
+  Processed 10 images | Avg time per image: 2.567s
+  Processed 20 images | Avg time per image: 2.595s
+  Processed 30 images | Avg time per image: 2.577s
+  Processed 40 images | Avg time per image: 2.569s
+  Processed 50 images | Avg time per image: 2.571s
+Clean Acc: 94.00% | ASR: 89.36% | Adv Acc: 10.00%
+SSIM: 0.9919 | FID: 2.2535 | LPIPS: 0.0038
+L∞: 0.036298 | L2: 1.7170 | PSNR: 47.11 dB
+Time: 144.37s total | 2.571s per image
+
+--- Testing k=2050 pixels ---
+  Processed 10 images | Avg time per image: 2.580s
+  Processed 20 images | Avg time per image: 2.596s
+  Processed 30 images | Avg time per image: 2.578s
+  Processed 40 images | Avg time per image: 2.571s
+  Processed 50 images | Avg time per image: 2.572s
+Clean Acc: 94.00% | ASR: 89.36% | Adv Acc: 10.00%
+SSIM: 0.9913 | FID: 2.6481 | LPIPS: 0.0043
+L∞: 0.036152 | L2: 1.7782 | PSNR: 46.80 dB
+Time: 144.35s total | 2.572s per image
+
+--- Testing k=2370 pixels ---
+  Processed 10 images | Avg time per image: 2.554s
+  Processed 20 images | Avg time per image: 2.599s
+  Processed 30 images | Avg time per image: 2.581s
+  Processed 40 images | Avg time per image: 2.571s
+  Processed 50 images | Avg time per image: 2.576s
+Clean Acc: 94.00% | ASR: 93.62% | Adv Acc: 6.00%
+SSIM: 0.9902 | FID: 2.6183 | LPIPS: 0.0048
+L∞: 0.036314 | L2: 1.9073 | PSNR: 46.19 dB
+Time: 144.00s total | 2.576s per image
+
+--- Testing k=2690 pixels ---
+  Processed 10 images | Avg time per image: 2.580s
+  Processed 20 images | Avg time per image: 2.598s
+  Processed 30 images | Avg time per image: 2.578s
+  Processed 40 images | Avg time per image: 2.569s
+  Processed 50 images | Avg time per image: 2.570s
+Clean Acc: 94.00% | ASR: 93.62% | Adv Acc: 6.00%
+SSIM: 0.9890 | FID: 2.8346 | LPIPS: 0.0055
+L∞: 0.036204 | L2: 2.0251 | PSNR: 45.67 dB
+Time: 144.01s total | 2.570s per image
+
+--- Testing k=3330 pixels ---
+  Processed 10 images | Avg time per image: 2.582s
+  Processed 20 images | Avg time per image: 2.599s
+  Processed 30 images | Avg time per image: 2.580s
+  Processed 40 images | Avg time per image: 2.573s
+  Processed 50 images | Avg time per image: 2.573s
+Clean Acc: 94.00% | ASR: 97.87% | Adv Acc: 2.00%
+SSIM: 0.9868 | FID: 3.3086 | LPIPS: 0.0067
+L∞: 0.036411 | L2: 2.2368 | PSNR: 44.80 dB
+Time: 143.67s total | 2.573s per image
+
+--- Testing k=3970 pixels ---
+  Processed 10 images | Avg time per image: 2.563s
+  Processed 20 images | Avg time per image: 2.596s
+  Processed 30 images | Avg time per image: 2.579s
+  Processed 40 images | Avg time per image: 2.570s
+  Processed 50 images | Avg time per image: 2.573s
+Clean Acc: 94.00% | ASR: 100.00% | Adv Acc: 0.00%
+SSIM: 0.9845 | FID: 3.9737 | LPIPS: 0.0079
+L∞: 0.036367 | L2: 2.4290 | PSNR: 44.09 dB
+Time: 144.18s total | 2.573s per image
+
+>>> STOPPING CRITERIA MET at k=3970
+
+>>> Running FIXED-STEP (non-adaptive) grid search...
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+
+Running FIXED-STEP (non-adaptive) Search for convnext_base...
+Method: CCG + High-Frequency Constraint | fixed_step=50
+
+--- [Fixed-Step] Testing k=0 pixels ---
+  Processed 10 images | Avg time per image: 2.484s
+  Processed 20 images | Avg time per image: 2.521s
+  Processed 30 images | Avg time per image: 2.505s
+  Processed 40 images | Avg time per image: 2.493s
+  Processed 50 images | Avg time per image: 2.495s
+Clean Acc: 94.00% | ASR: 0.00% | Adv Acc: 94.00% | SSIM: 1.0000 | Time: 140.09s
+
+--- [Fixed-Step] Testing k=50 pixels ---
+  Processed 10 images | Avg time per image: 2.600s
+  Processed 20 images | Avg time per image: 2.604s
+  Processed 30 images | Avg time per image: 2.583s
+  Processed 40 images | Avg time per image: 2.575s
+  Processed 50 images | Avg time per image: 2.577s
+Clean Acc: 94.00% | ASR: 6.38% | Adv Acc: 88.00% | SSIM: 0.9997 | Time: 144.18s
+
+--- [Fixed-Step] Testing k=100 pixels ---
+  Processed 10 images | Avg time per image: 2.569s
+  Processed 20 images | Avg time per image: 2.597s
+  Processed 30 images | Avg time per image: 2.576s
+  Processed 40 images | Avg time per image: 2.575s
+  Processed 50 images | Avg time per image: 2.576s
+Clean Acc: 94.00% | ASR: 12.77% | Adv Acc: 82.00% | SSIM: 0.9995 | Time: 144.59s
+
+--- [Fixed-Step] Testing k=150 pixels ---
+  Processed 10 images | Avg time per image: 2.563s
+  Processed 20 images | Avg time per image: 2.597s
+  Processed 30 images | Avg time per image: 2.579s
+  Processed 40 images | Avg time per image: 2.570s
+  Processed 50 images | Avg time per image: 2.572s
+Clean Acc: 94.00% | ASR: 14.89% | Adv Acc: 80.00% | SSIM: 0.9992 | Time: 143.92s
+
+--- [Fixed-Step] Testing k=200 pixels ---
+  Processed 10 images | Avg time per image: 2.587s
+  Processed 20 images | Avg time per image: 2.606s
+  Processed 30 images | Avg time per image: 2.582s
+  Processed 40 images | Avg time per image: 2.577s
+  Processed 50 images | Avg time per image: 2.579s
+Clean Acc: 94.00% | ASR: 19.15% | Adv Acc: 76.00% | SSIM: 0.9990 | Time: 144.67s
+
+--- [Fixed-Step] Testing k=250 pixels ---
+  Processed 10 images | Avg time per image: 2.562s
+  Processed 20 images | Avg time per image: 2.592s
+  Processed 30 images | Avg time per image: 2.576s
+  Processed 40 images | Avg time per image: 2.568s
+  Processed 50 images | Avg time per image: 2.569s
+Clean Acc: 94.00% | ASR: 25.53% | Adv Acc: 70.00% | SSIM: 0.9987 | Time: 144.74s
+
+--- [Fixed-Step] Testing k=300 pixels ---
+  Processed 10 images | Avg time per image: 2.578s
+  Processed 20 images | Avg time per image: 2.601s
+  Processed 30 images | Avg time per image: 2.582s
+  Processed 40 images | Avg time per image: 2.573s
+  Processed 50 images | Avg time per image: 2.574s
+Clean Acc: 94.00% | ASR: 31.91% | Adv Acc: 64.00% | SSIM: 0.9985 | Time: 144.74s
+
+--- [Fixed-Step] Testing k=350 pixels ---
+  Processed 10 images | Avg time per image: 2.581s
+  Processed 20 images | Avg time per image: 2.600s
+  Processed 30 images | Avg time per image: 2.581s
+  Processed 40 images | Avg time per image: 2.573s
+  Processed 50 images | Avg time per image: 2.574s
+Clean Acc: 94.00% | ASR: 38.30% | Adv Acc: 58.00% | SSIM: 0.9983 | Time: 144.41s
+
+--- [Fixed-Step] Testing k=400 pixels ---
+  Processed 10 images | Avg time per image: 2.574s
+  Processed 20 images | Avg time per image: 2.601s
+  Processed 30 images | Avg time per image: 2.580s
+  Processed 40 images | Avg time per image: 2.577s
+  Processed 50 images | Avg time per image: 2.577s
+Clean Acc: 94.00% | ASR: 40.43% | Adv Acc: 56.00% | SSIM: 0.9980 | Time: 144.79s
+
+--- [Fixed-Step] Testing k=450 pixels ---
+  Processed 10 images | Avg time per image: 2.561s
+  Processed 20 images | Avg time per image: 2.599s
+  Processed 30 images | Avg time per image: 2.578s
+  Processed 40 images | Avg time per image: 2.573s
+  Processed 50 images | Avg time per image: 2.577s
+Clean Acc: 94.00% | ASR: 42.55% | Adv Acc: 54.00% | SSIM: 0.9978 | Time: 144.52s
+
+--- [Fixed-Step] Testing k=500 pixels ---
+  Processed 10 images | Avg time per image: 2.548s
+  Processed 20 images | Avg time per image: 2.589s
+  Processed 30 images | Avg time per image: 2.578s
+  Processed 40 images | Avg time per image: 2.568s
+  Processed 50 images | Avg time per image: 2.569s
+Clean Acc: 94.00% | ASR: 46.81% | Adv Acc: 50.00% | SSIM: 0.9976 | Time: 144.19s
+
+--- [Fixed-Step] Testing k=550 pixels ---
+  Processed 10 images | Avg time per image: 2.600s
+  Processed 20 images | Avg time per image: 2.605s
+  Processed 30 images | Avg time per image: 2.583s
+  Processed 40 images | Avg time per image: 2.581s
+  Processed 50 images | Avg time per image: 2.581s
+Clean Acc: 94.00% | ASR: 53.19% | Adv Acc: 44.00% | SSIM: 0.9974 | Time: 144.73s
+
+--- [Fixed-Step] Testing k=600 pixels ---
+  Processed 10 images | Avg time per image: 2.551s
+  Processed 20 images | Avg time per image: 2.592s
+  Processed 30 images | Avg time per image: 2.577s
+  Processed 40 images | Avg time per image: 2.568s
+  Processed 50 images | Avg time per image: 2.572s
+Clean Acc: 94.00% | ASR: 53.19% | Adv Acc: 44.00% | SSIM: 0.9971 | Time: 144.49s
+
+--- [Fixed-Step] Testing k=650 pixels ---
+  Processed 10 images | Avg time per image: 2.578s
+  Processed 20 images | Avg time per image: 2.602s
+  Processed 30 images | Avg time per image: 2.581s
+  Processed 40 images | Avg time per image: 2.572s
+  Processed 50 images | Avg time per image: 2.575s
+Clean Acc: 94.00% | ASR: 55.32% | Adv Acc: 42.00% | SSIM: 0.9969 | Time: 144.51s
+
+--- [Fixed-Step] Testing k=700 pixels ---
+  Processed 10 images | Avg time per image: 2.568s
+  Processed 20 images | Avg time per image: 2.600s
+  Processed 30 images | Avg time per image: 2.580s
+  Processed 40 images | Avg time per image: 2.573s
+  Processed 50 images | Avg time per image: 2.576s
+Clean Acc: 94.00% | ASR: 57.45% | Adv Acc: 40.00% | SSIM: 0.9967 | Time: 144.43s
+
+--- [Fixed-Step] Testing k=750 pixels ---
+  Processed 10 images | Avg time per image: 2.559s
+  Processed 20 images | Avg time per image: 2.596s
+  Processed 30 images | Avg time per image: 2.580s
+  Processed 40 images | Avg time per image: 2.570s
+  Processed 50 images | Avg time per image: 2.569s
+Clean Acc: 94.00% | ASR: 57.45% | Adv Acc: 40.00% | SSIM: 0.9965 | Time: 144.24s
+
+--- [Fixed-Step] Testing k=800 pixels ---
+  Processed 10 images | Avg time per image: 2.586s
+  Processed 20 images | Avg time per image: 2.609s
+  Processed 30 images | Avg time per image: 2.585s
+  Processed 40 images | Avg time per image: 2.578s
+  Processed 50 images | Avg time per image: 2.581s
+Clean Acc: 94.00% | ASR: 57.45% | Adv Acc: 40.00% | SSIM: 0.9963 | Time: 144.96s
+
+--- [Fixed-Step] Testing k=850 pixels ---
+  Processed 10 images | Avg time per image: 2.562s
+  Processed 20 images | Avg time per image: 2.595s
+  Processed 30 images | Avg time per image: 2.577s
+  Processed 40 images | Avg time per image: 2.568s
+  Processed 50 images | Avg time per image: 2.571s
+Clean Acc: 94.00% | ASR: 59.57% | Adv Acc: 38.00% | SSIM: 0.9961 | Time: 144.12s
+
+--- [Fixed-Step] Testing k=900 pixels ---
+  Processed 10 images | Avg time per image: 2.584s
+  Processed 20 images | Avg time per image: 2.598s
+  Processed 30 images | Avg time per image: 2.576s
+  Processed 40 images | Avg time per image: 2.569s
+  Processed 50 images | Avg time per image: 2.569s
+Clean Acc: 94.00% | ASR: 63.83% | Adv Acc: 34.00% | SSIM: 0.9959 | Time: 144.47s
+
+--- [Fixed-Step] Testing k=950 pixels ---
+  Processed 10 images | Avg time per image: 2.574s
+  Processed 20 images | Avg time per image: 2.604s
+  Processed 30 images | Avg time per image: 2.582s
+  Processed 40 images | Avg time per image: 2.574s
+  Processed 50 images | Avg time per image: 2.577s
+Clean Acc: 94.00% | ASR: 59.57% | Adv Acc: 38.00% | SSIM: 0.9957 | Time: 143.73s
+
+--- [Fixed-Step] Testing k=1000 pixels ---
+  Processed 10 images | Avg time per image: 2.568s
+  Processed 20 images | Avg time per image: 2.598s
+  Processed 30 images | Avg time per image: 2.578s
+  Processed 40 images | Avg time per image: 2.571s
+  Processed 50 images | Avg time per image: 2.574s
+Clean Acc: 94.00% | ASR: 61.70% | Adv Acc: 36.00% | SSIM: 0.9955 | Time: 144.00s
+
+--- [Fixed-Step] Testing k=1050 pixels ---
+  Processed 10 images | Avg time per image: 2.575s
+  Processed 20 images | Avg time per image: 2.594s
+  Processed 30 images | Avg time per image: 2.576s
+  Processed 40 images | Avg time per image: 2.570s
+  Processed 50 images | Avg time per image: 2.570s
+Clean Acc: 94.00% | ASR: 68.09% | Adv Acc: 30.00% | SSIM: 0.9952 | Time: 143.96s
+
+--- [Fixed-Step] Testing k=1100 pixels ---
+  Processed 10 images | Avg time per image: 2.568s
+  Processed 20 images | Avg time per image: 2.600s
+  Processed 30 images | Avg time per image: 2.582s
+  Processed 40 images | Avg time per image: 2.571s
+  Processed 50 images | Avg time per image: 2.571s
+Clean Acc: 94.00% | ASR: 74.47% | Adv Acc: 24.00% | SSIM: 0.9950 | Time: 144.24s
+
+--- [Fixed-Step] Testing k=1150 pixels ---
+  Processed 10 images | Avg time per image: 2.589s
+  Processed 20 images | Avg time per image: 2.601s
+  Processed 30 images | Avg time per image: 2.581s
+  Processed 40 images | Avg time per image: 2.576s
+  Processed 50 images | Avg time per image: 2.577s
+Clean Acc: 94.00% | ASR: 72.34% | Adv Acc: 26.00% | SSIM: 0.9948 | Time: 144.20s
+
+--- [Fixed-Step] Testing k=1200 pixels ---
+  Processed 10 images | Avg time per image: 2.562s
+  Processed 20 images | Avg time per image: 2.598s
+  Processed 30 images | Avg time per image: 2.579s
+  Processed 40 images | Avg time per image: 2.574s
+  Processed 50 images | Avg time per image: 2.576s
+Clean Acc: 94.00% | ASR: 68.09% | Adv Acc: 30.00% | SSIM: 0.9947 | Time: 143.70s
+
+--- [Fixed-Step] Testing k=1250 pixels ---
+  Processed 10 images | Avg time per image: 2.559s
+  Processed 20 images | Avg time per image: 2.598s
+  Processed 30 images | Avg time per image: 2.578s
+  Processed 40 images | Avg time per image: 2.572s
+  Processed 50 images | Avg time per image: 2.577s
+Clean Acc: 94.00% | ASR: 70.21% | Adv Acc: 28.00% | SSIM: 0.9944 | Time: 144.21s
+
+--- [Fixed-Step] Testing k=1300 pixels ---/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=ViT_B_16_Weights.IMAGENET1K_V1`. You can also use `weights=ViT_B_16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=Inception_V3_Weights.IMAGENET1K_V1`. You can also use `weights=Inception_V3_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/kaggle/working/out_official/ablation/../../B_ablation.py:178: DeprecationWarning: The `disp` argument is deprecated and will be removed in SciPy 1.18.0.
+  covmean, _ = linalg.sqrtm(sigma1.dot(sigma2), disp=False)
+
+  Processed 10 images | Avg time per image: 2.555s
+  Processed 20 images | Avg time per image: 2.591s
+  Processed 30 images | Avg time per image: 2.576s
+  Processed 40 images | Avg time per image: 2.568s
+  Processed 50 images | Avg time per image: 2.570s
+Clean Acc: 94.00% | ASR: 74.47% | Adv Acc: 24.00% | SSIM: 0.9942 | Time: 143.84s
+
+--- [Fixed-Step] Testing k=1350 pixels ---
+  Processed 10 images | Avg time per image: 2.569s
+  Processed 20 images | Avg time per image: 2.599s
+  Processed 30 images | Avg time per image: 2.579s
+  Processed 40 images | Avg time per image: 2.571s
+  Processed 50 images | Avg time per image: 2.574s
+Clean Acc: 94.00% | ASR: 72.34% | Adv Acc: 26.00% | SSIM: 0.9940 | Time: 144.33s
+
+--- [Fixed-Step] Testing k=1400 pixels ---
+  Processed 10 images | Avg time per image: 2.572s
+  Processed 20 images | Avg time per image: 2.602s
+  Processed 30 images | Avg time per image: 2.583s
+  Processed 40 images | Avg time per image: 2.574s
+  Processed 50 images | Avg time per image: 2.577s
+Clean Acc: 94.00% | ASR: 78.72% | Adv Acc: 20.00% | SSIM: 0.9938 | Time: 144.51s
+
+--- [Fixed-Step] Testing k=1450 pixels ---
+  Processed 10 images | Avg time per image: 2.579s
+  Processed 20 images | Avg time per image: 2.602s
+  Processed 30 images | Avg time per image: 2.581s
+  Processed 40 images | Avg time per image: 2.573s
+  Processed 50 images | Avg time per image: 2.576s
+Clean Acc: 94.00% | ASR: 76.60% | Adv Acc: 22.00% | SSIM: 0.9936 | Time: 144.46s
+
+--- [Fixed-Step] Testing k=1500 pixels ---
+  Processed 10 images | Avg time per image: 2.577s
+  Processed 20 images | Avg time per image: 2.602s
+  Processed 30 images | Avg time per image: 2.581s
+  Processed 40 images | Avg time per image: 2.578s
+  Processed 50 images | Avg time per image: 2.580s
+Clean Acc: 94.00% | ASR: 76.60% | Adv Acc: 22.00% | SSIM: 0.9934 | Time: 144.79s
+
+--- [Fixed-Step] Testing k=1550 pixels ---
+  Processed 10 images | Avg time per image: 2.547s
+  Processed 20 images | Avg time per image: 2.589s
+  Processed 30 images | Avg time per image: 2.575s
+  Processed 40 images | Avg time per image: 2.567s
+  Processed 50 images | Avg time per image: 2.568s
+Clean Acc: 94.00% | ASR: 80.85% | Adv Acc: 18.00% | SSIM: 0.9933 | Time: 142.87s
+
+--- [Fixed-Step] Testing k=1600 pixels ---
+  Processed 10 images | Avg time per image: 2.596s
+  Processed 20 images | Avg time per image: 2.602s
+  Processed 30 images | Avg time per image: 2.581s
+  Processed 40 images | Avg time per image: 2.578s
+  Processed 50 images | Avg time per image: 2.578s
+Clean Acc: 94.00% | ASR: 80.85% | Adv Acc: 18.00% | SSIM: 0.9930 | Time: 144.42s
+
+--- [Fixed-Step] Testing k=1650 pixels ---
+  Processed 10 images | Avg time per image: 2.577s
+  Processed 20 images | Avg time per image: 2.600s
+  Processed 30 images | Avg time per image: 2.579s
+  Processed 40 images | Avg time per image: 2.573s
+  Processed 50 images | Avg time per image: 2.572s
+Clean Acc: 94.00% | ASR: 82.98% | Adv Acc: 16.00% | SSIM: 0.9929 | Time: 144.45s
+
+--- [Fixed-Step] Testing k=1700 pixels ---
+  Processed 10 images | Avg time per image: 2.570s
+  Processed 20 images | Avg time per image: 2.605s
+  Processed 30 images | Avg time per image: 2.582s
+  Processed 40 images | Avg time per image: 2.576s
+  Processed 50 images | Avg time per image: 2.581s
+Clean Acc: 94.00% | ASR: 78.72% | Adv Acc: 20.00% | SSIM: 0.9926 | Time: 144.63s
+
+--- [Fixed-Step] Testing k=1750 pixels ---
+  Processed 10 images | Avg time per image: 2.550s
+  Processed 20 images | Avg time per image: 2.598s
+  Processed 30 images | Avg time per image: 2.577s
+  Processed 40 images | Avg time per image: 2.569s
+  Processed 50 images | Avg time per image: 2.575s
+Clean Acc: 94.00% | ASR: 85.11% | Adv Acc: 14.00% | SSIM: 0.9925 | Time: 143.83s
+
+--- [Fixed-Step] Testing k=1800 pixels ---
+  Processed 10 images | Avg time per image: 2.561s
+  Processed 20 images | Avg time per image: 2.602s
+  Processed 30 images | Avg time per image: 2.581s
+  Processed 40 images | Avg time per image: 2.570s
+  Processed 50 images | Avg time per image: 2.575s
+Clean Acc: 94.00% | ASR: 78.72% | Adv Acc: 20.00% | SSIM: 0.9923 | Time: 143.12s
+
+--- [Fixed-Step] Testing k=1850 pixels ---
+  Processed 10 images | Avg time per image: 2.589s
+  Processed 20 images | Avg time per image: 2.604s
+  Processed 30 images | Avg time per image: 2.583s
+  Processed 40 images | Avg time per image: 2.581s
+  Processed 50 images | Avg time per image: 2.580s
+Clean Acc: 94.00% | ASR: 82.98% | Adv Acc: 16.00% | SSIM: 0.9921 | Time: 144.36s
+
+--- [Fixed-Step] Testing k=1900 pixels ---
+  Processed 10 images | Avg time per image: 2.546s
+  Processed 20 images | Avg time per image: 2.596s
+  Processed 30 images | Avg time per image: 2.578s
+  Processed 40 images | Avg time per image: 2.570s
+  Processed 50 images | Avg time per image: 2.574s
+Clean Acc: 94.00% | ASR: 85.11% | Adv Acc: 14.00% | SSIM: 0.9919 | Time: 143.96s
+
+--- [Fixed-Step] Testing k=1950 pixels ---
+  Processed 10 images | Avg time per image: 2.581s
+  Processed 20 images | Avg time per image: 2.602s
+  Processed 30 images | Avg time per image: 2.580s
+  Processed 40 images | Avg time per image: 2.575s
+  Processed 50 images | Avg time per image: 2.577s
+Clean Acc: 94.00% | ASR: 82.98% | Adv Acc: 16.00% | SSIM: 0.9917 | Time: 144.20s
+
+--- [Fixed-Step] Testing k=2000 pixels ---
+  Processed 10 images | Avg time per image: 2.575s
+  Processed 20 images | Avg time per image: 2.599s
+  Processed 30 images | Avg time per image: 2.579s
+  Processed 40 images | Avg time per image: 2.574s
+  Processed 50 images | Avg time per image: 2.576s
+Clean Acc: 94.00% | ASR: 85.11% | Adv Acc: 14.00% | SSIM: 0.9916 | Time: 143.75s
+
+--- Search Strategy Comparison for convnext_base ---
+Adaptive Grid Search                   | iterations:  29 | time: 4180.27s | best_k: 3970 | ASR: 100.00% | SSIM: 0.9845
+Fixed-Step Grid Search (No Adaptive)   | iterations:  41 | time: 5911.37s | best_k: None | ASR: 85.11% | SSIM: 0.9916
+
+Adaptive search was 1.41x the speed of fixed-step search (29 vs 41 iterations).
+Search strategy comparison plot saved to search_strategy_convnext_base.png
+
+======================================================================
+Loading vit_b16...
+======================================================================
+✓ vit_b16 loaded successfully
+  Total parameters: 86,567,656
+  Trainable parameters: 86,567,656
+Loading InceptionV3 for FID calculation...
+Loading LPIPS model...
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+
+Running Adaptive Search for vit_b16...
+Method: CCG (Contrastive Counterfactual Generation) + High-Frequency Constraint
+
+--- Testing k=0 pixels ---
+  Processed 10 images | Avg time per image: 1.929s
+  Processed 20 images | Avg time per image: 1.977s
+  Processed 30 images | Avg time per image: 1.977s
+  Processed 40 images | Avg time per image: 1.963s
+  Processed 50 images | Avg time per image: 1.957s
+Clean Acc: 88.00% | ASR: 0.00% | Adv Acc: 88.00%
+SSIM: 1.0000 | FID: -0.0001 | LPIPS: 0.0000
+L∞: 0.000000 | L2: 0.0000 | PSNR: inf dB
+Time: 112.43s total | 1.957s per image
+
+--- Testing k=10 pixels ---
+  Processed 10 images | Avg time per image: 2.014s
+  Processed 20 images | Avg time per image: 2.062s
+  Processed 30 images | Avg time per image: 2.046s
+  Processed 40 images | Avg time per image: 2.027s
+  Processed 50 images | Avg time per image: 2.021s
+Clean Acc: 88.00% | ASR: 4.55% | Adv Acc: 84.00%
+SSIM: 0.9999 | FID: 0.1188 | LPIPS: 0.0000
+L∞: 0.032332 | L2: 0.1536 | PSNR: 68.08 dB
+Time: 116.22s total | 2.021s per image
+
+--- Testing k=60 pixels ---
+  Processed 10 images | Avg time per image: 2.038s
+  Processed 20 images | Avg time per image: 2.075s
+  Processed 30 images | Avg time per image: 2.045s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.024s
+Clean Acc: 88.00% | ASR: 9.09% | Adv Acc: 80.00%
+SSIM: 0.9996 | FID: 0.2561 | LPIPS: 0.0001
+L∞: 0.037270 | L2: 0.3591 | PSNR: 60.69 dB
+Time: 116.24s total | 2.024s per image
+
+--- Testing k=110 pixels ---
+  Processed 10 images | Avg time per image: 2.037s
+  Processed 20 images | Avg time per image: 2.065s
+  Processed 30 images | Avg time per image: 2.040s
+  Processed 40 images | Avg time per image: 2.026s
+  Processed 50 images | Avg time per image: 2.026s
+Clean Acc: 88.00% | ASR: 15.91% | Adv Acc: 74.00%
+SSIM: 0.9994 | FID: 0.3486 | LPIPS: 0.0003
+L∞: 0.038426 | L2: 0.4854 | PSNR: 58.08 dB
+Time: 116.22s total | 2.026s per image
+
+--- Testing k=160 pixels ---
+  Processed 10 images | Avg time per image: 2.017s
+  Processed 20 images | Avg time per image: 2.056s
+  Processed 30 images | Avg time per image: 2.043s
+  Processed 40 images | Avg time per image: 2.027s
+  Processed 50 images | Avg time per image: 2.020s
+Clean Acc: 88.00% | ASR: 18.18% | Adv Acc: 72.00%
+SSIM: 0.9991 | FID: 0.4274 | LPIPS: 0.0004
+L∞: 0.038887 | L2: 0.5818 | PSNR: 56.50 dB
+Time: 116.06s total | 2.020s per image
+
+--- Testing k=210 pixels ---
+  Processed 10 images | Avg time per image: 2.042s
+  Processed 20 images | Avg time per image: 2.058s
+  Processed 30 images | Avg time per image: 2.036s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.023s
+Clean Acc: 88.00% | ASR: 18.18% | Adv Acc: 72.00%
+SSIM: 0.9988 | FID: 0.4951 | LPIPS: 0.0005
+L∞: 0.039375 | L2: 0.6665 | PSNR: 55.33 dB
+Time: 116.88s total | 2.023s per image
+
+--- Testing k=310 pixels ---
+  Processed 10 images | Avg time per image: 2.028s
+  Processed 20 images | Avg time per image: 2.058s
+  Processed 30 images | Avg time per image: 2.036s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.021s
+Clean Acc: 88.00% | ASR: 27.27% | Adv Acc: 64.00%
+SSIM: 0.9983 | FID: 0.7823 | LPIPS: 0.0008
+L∞: 0.039785 | L2: 0.8069 | PSNR: 53.66 dB
+Time: 116.86s total | 2.021s per image
+
+--- Testing k=410 pixels ---
+  Processed 10 images | Avg time per image: 2.020s
+  Processed 20 images | Avg time per image: 2.071s
+  Processed 30 images | Avg time per image: 2.044s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.023s
+Clean Acc: 88.00% | ASR: 27.27% | Adv Acc: 64.00%
+SSIM: 0.9978 | FID: 0.8661 | LPIPS: 0.0011
+L∞: 0.040235 | L2: 0.9261 | PSNR: 52.47 dB
+Time: 116.13s total | 2.023s per image
+
+--- Testing k=610 pixels ---
+  Processed 10 images | Avg time per image: 2.022s
+  Processed 20 images | Avg time per image: 2.054s
+  Processed 30 images | Avg time per image: 2.039s
+  Processed 40 images | Avg time per image: 2.025s
+  Processed 50 images | Avg time per image: 2.020s
+Clean Acc: 88.00% | ASR: 36.36% | Adv Acc: 56.00%
+SSIM: 0.9967 | FID: 1.3010 | LPIPS: 0.0019
+L∞: 0.040456 | L2: 1.1248 | PSNR: 50.78 dB
+Time: 115.87s total | 2.020s per image
+
+--- Testing k=810 pixels ---
+  Processed 10 images | Avg time per image: 2.006s
+  Processed 20 images | Avg time per image: 2.052s
+  Processed 30 images | Avg time per image: 2.043s
+  Processed 40 images | Avg time per image: 2.025s
+  Processed 50 images | Avg time per image: 2.017s
+Clean Acc: 88.00% | ASR: 40.91% | Adv Acc: 52.00%
+SSIM: 0.9957 | FID: 1.8403 | LPIPS: 0.0025
+L∞: 0.040505 | L2: 1.2958 | PSNR: 49.55 dB
+Time: 116.34s total | 2.017s per image
+
+--- Testing k=1010 pixels ---
+  Processed 10 images | Avg time per image: 2.028s
+  Processed 20 images | Avg time per image: 2.071s
+  Processed 30 images | Avg time per image: 2.043s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.021s
+Clean Acc: 88.00% | ASR: 40.91% | Adv Acc: 52.00%
+SSIM: 0.9948 | FID: 2.3359 | LPIPS: 0.0034
+L∞: 0.040593 | L2: 1.4317 | PSNR: 48.68 dB
+Time: 116.41s total | 2.021s per image
+
+--- Testing k=1410 pixels ---
+  Processed 10 images | Avg time per image: 2.041s
+  Processed 20 images | Avg time per image: 2.066s
+  Processed 30 images | Avg time per image: 2.039s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.024s
+Clean Acc: 88.00% | ASR: 45.45% | Adv Acc: 48.00%
+SSIM: 0.9929 | FID: 2.7959 | LPIPS: 0.0048
+L∞: 0.040745 | L2: 1.6757 | PSNR: 47.31 dB
+Time: 116.39s total | 2.024s per image
+
+--- Testing k=1810 pixels ---
+  Processed 10 images | Avg time per image: 2.015s
+  Processed 20 images | Avg time per image: 2.054s
+  Processed 30 images | Avg time per image: 2.042s
+  Processed 40 images | Avg time per image: 2.025s
+  Processed 50 images | Avg time per image: 2.020s
+Clean Acc: 88.00% | ASR: 61.36% | Adv Acc: 34.00%
+SSIM: 0.9912 | FID: 3.6417 | LPIPS: 0.0061
+L∞: 0.040708 | L2: 1.8746 | PSNR: 46.34 dB
+Time: 115.33s total | 2.020s per image
+
+--- Testing k=1830 pixels ---
+  Processed 10 images | Avg time per image: 2.022s
+  Processed 20 images | Avg time per image: 2.062s
+  Processed 30 images | Avg time per image: 2.045s
+  Processed 40 images | Avg time per image: 2.027s
+  Processed 50 images | Avg time per image: 2.020s
+Clean Acc: 88.00% | ASR: 61.36% | Adv Acc: 34.00%
+SSIM: 0.9912 | FID: 4.0089 | LPIPS: 0.0062
+L∞: 0.040872 | L2: 1.8855 | PSNR: 46.29 dB
+Time: 115.98s total | 2.020s per image
+
+--- Testing k=1870 pixels ---
+  Processed 10 images | Avg time per image: 2.014s
+  Processed 20 images | Avg time per image: 2.064s
+  Processed 30 images | Avg time per image: 2.044s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.020s
+Clean Acc: 88.00% | ASR: 59.09% | Adv Acc: 36.00%
+SSIM: 0.9910 | FID: 4.0277 | LPIPS: 0.0066
+L∞: 0.040763 | L2: 1.9046 | PSNR: 46.20 dB
+Time: 116.00s total | 2.020s per image
+
+--- Testing k=1950 pixels ---
+  Processed 10 images | Avg time per image: 2.041s
+  Processed 20 images | Avg time per image: 2.065s
+  Processed 30 images | Avg time per image: 2.039s
+  Processed 40 images | Avg time per image: 2.025s
+  Processed 50 images | Avg time per image: 2.025s
+Clean Acc: 88.00% | ASR: 59.09% | Adv Acc: 36.00%
+SSIM: 0.9906 | FID: 4.0495 | LPIPS: 0.0064
+L∞: 0.040896 | L2: 1.9420 | PSNR: 46.03 dB
+Time: 116.52s total | 2.025s per image
+
+--- Testing k=2110 pixels ---
+  Processed 10 images | Avg time per image: 2.015s
+  Processed 20 images | Avg time per image: 2.056s
+  Processed 30 images | Avg time per image: 2.041s
+  Processed 40 images | Avg time per image: 2.025s
+  Processed 50 images | Avg time per image: 2.020s
+Clean Acc: 88.00% | ASR: 70.45% | Adv Acc: 26.00%
+SSIM: 0.9899 | FID: 4.8391 | LPIPS: 0.0070
+L∞: 0.040925 | L2: 2.0161 | PSNR: 45.71 dB
+Time: 116.19s total | 2.020s per image
+
+--- Testing k=2130 pixels ---
+  Processed 10 images | Avg time per image: 2.018s
+  Processed 20 images | Avg time per image: 2.070s
+  Processed 30 images | Avg time per image: 2.043s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.023s
+Clean Acc: 88.00% | ASR: 72.73% | Adv Acc: 24.00%
+SSIM: 0.9898 | FID: 4.3372 | LPIPS: 0.0070
+L∞: 0.040849 | L2: 2.0225 | PSNR: 45.68 dB
+Time: 117.52s total | 2.023s per image
+
+--- Testing k=2150 pixels ---
+  Processed 10 images | Avg time per image: 2.031s
+  Processed 20 images | Avg time per image: 2.061s
+  Processed 30 images | Avg time per image: 2.038s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.023s
+Clean Acc: 88.00% | ASR: 75.00% | Adv Acc: 22.00%
+SSIM: 0.9899 | FID: 4.3828 | LPIPS: 0.0072
+L∞: 0.040754 | L2: 2.0244 | PSNR: 45.67 dB
+Time: 117.76s total | 2.023s per image
+
+--- Testing k=2170 pixels ---
+  Processed 10 images | Avg time per image: 2.030s
+  Processed 20 images | Avg time per image: 2.057s
+  Processed 30 images | Avg time per image: 2.038s
+  Processed 40 images | Avg time per image: 2.025s
+  Processed 50 images | Avg time per image: 2.022s
+Clean Acc: 88.00% | ASR: 61.36% | Adv Acc: 34.00%
+SSIM: 0.9897 | FID: 4.8418 | LPIPS: 0.0078
+L∞: 0.040653 | L2: 2.0400 | PSNR: 45.61 dB
+Time: 117.53s total | 2.022s per image
+
+--- Testing k=2210 pixels ---
+  Processed 10 images | Avg time per image: 2.020s
+  Processed 20 images | Avg time per image: 2.053s
+  Processed 30 images | Avg time per image: 2.039s
+  Processed 40 images | Avg time per image: 2.025s
+  Processed 50 images | Avg time per image: 2.021s
+Clean Acc: 88.00% | ASR: 77.27% | Adv Acc: 20.00%
+SSIM: 0.9895 | FID: 4.2598 | LPIPS: 0.0073
+L∞: 0.040755 | L2: 2.0568 | PSNR: 45.54 dB
+Time: 116.28s total | 2.021s per image
+
+--- Testing k=2230 pixels ---
+  Processed 10 images | Avg time per image: 2.006s
+  Processed 20 images | Avg time per image: 2.052s
+  Processed 30 images | Avg time per image: 2.043s
+  Processed 40 images | Avg time per image: 2.025s
+  Processed 50 images | Avg time per image: 2.017s
+Clean Acc: 88.00% | ASR: 77.27% | Adv Acc: 20.00%
+SSIM: 0.9895 | FID: 4.1709 | LPIPS: 0.0077
+L∞: 0.040743 | L2: 2.0610 | PSNR: 45.52 dB
+Time: 116.49s total | 2.017s per image
+
+--- Testing k=2270 pixels ---
+  Processed 10 images | Avg time per image: 2.012s
+  Processed 20 images | Avg time per image: 2.054s
+  Processed 30 images | Avg time per image: 2.039s
+  Processed 40 images | Avg time per image: 2.022s
+  Processed 50 images | Avg time per image: 2.017s
+Clean Acc: 88.00% | ASR: 77.27% | Adv Acc: 20.00%
+SSIM: 0.9893 | FID: 4.7940 | LPIPS: 0.0078
+L∞: 0.040821 | L2: 2.0842 | PSNR: 45.42 dB
+Time: 116.19s total | 2.017s per image
+
+--- Testing k=2350 pixels ---
+  Processed 10 images | Avg time per image: 2.023s
+  Processed 20 images | Avg time per image: 2.059s
+  Processed 30 images | Avg time per image: 2.039s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.020s
+Clean Acc: 88.00% | ASR: 79.55% | Adv Acc: 18.00%
+SSIM: 0.9890 | FID: 4.4640 | LPIPS: 0.0078
+L∞: 0.040901 | L2: 2.1116 | PSNR: 45.31 dB
+Time: 116.63s total | 2.020s per image
+
+--- Testing k=2430 pixels ---
+  Processed 10 images | Avg time per image: 2.025s
+  Processed 20 images | Avg time per image: 2.058s
+  Processed 30 images | Avg time per image: 2.039s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.021s
+Clean Acc: 88.00% | ASR: 75.00% | Adv Acc: 22.00%
+SSIM: 0.9886 | FID: 4.6782 | LPIPS: 0.0082
+L∞: 0.040823 | L2: 2.1508 | PSNR: 45.15 dB
+Time: 117.30s total | 2.021s per image
+
+--- Testing k=2590 pixels ---
+  Processed 10 images | Avg time per image: 2.024s
+  Processed 20 images | Avg time per image: 2.058s
+  Processed 30 images | Avg time per image: 2.038s
+  Processed 40 images | Avg time per image: 2.022s
+  Processed 50 images | Avg time per image: 2.019s
+Clean Acc: 88.00% | ASR: 79.55% | Adv Acc: 18.00%
+SSIM: 0.9880 | FID: 4.9147 | LPIPS: 0.0086
+L∞: 0.040786 | L2: 2.2089 | PSNR: 44.92 dB
+Time: 116.63s total | 2.019s per image
+
+--- Testing k=2750 pixels ---
+  Processed 10 images | Avg time per image: 2.032s
+  Processed 20 images | Avg time per image: 2.062s
+  Processed 30 images | Avg time per image: 2.040s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.022s
+Clean Acc: 88.00% | ASR: 79.55% | Adv Acc: 18.00%
+SSIM: 0.9873 | FID: 5.3965 | LPIPS: 0.0093
+L∞: 0.040838 | L2: 2.2718 | PSNR: 44.67 dB
+Time: 116.81s total | 2.022s per image
+
+--- Testing k=3070 pixels ---
+  Processed 10 images | Avg time per image: 2.026s
+  Processed 20 images | Avg time per image: 2.060s
+  Processed 30 images | Avg time per image: 2.040s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.022s
+Clean Acc: 88.00% | ASR: 88.64% | Adv Acc: 10.00%
+SSIM: 0.9860 | FID: 6.4647 | LPIPS: 0.0103
+L∞: 0.040870 | L2: 2.3906 | PSNR: 44.23 dB
+Time: 117.00s total | 2.022s per image
+
+--- Testing k=3390 pixels ---
+  Processed 10 images | Avg time per image: 2.029s
+  Processed 20 images | Avg time per image: 2.059s
+  Processed 30 images | Avg time per image: 2.038s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.021s
+Clean Acc: 88.00% | ASR: 86.36% | Adv Acc: 12.00%
+SSIM: 0.9847 | FID: 6.6084 | LPIPS: 0.0115
+L∞: 0.040835 | L2: 2.5025 | PSNR: 43.83 dB
+Time: 116.53s total | 2.021s per image
+
+--- Testing k=4030 pixels ---
+  Processed 10 images | Avg time per image: 2.026s
+  Processed 20 images | Avg time per image: 2.063s
+  Processed 30 images | Avg time per image: 2.047s
+  Processed 40 images | Avg time per image: 2.028s
+  Processed 50 images | Avg time per image: 2.026s
+Clean Acc: 88.00% | ASR: 90.91% | Adv Acc: 8.00%
+SSIM: 0.9822 | FID: 9.8644 | LPIPS: 0.0145
+L∞: 0.040775 | L2: 2.7123 | PSNR: 43.13 dB
+Time: 117.57s total | 2.026s per image
+
+--- Testing k=4670 pixels ---
+  Processed 10 images | Avg time per image: 2.044s
+  Processed 20 images | Avg time per image: 2.077s
+  Processed 30 images | Avg time per image: 2.044s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.023s
+Clean Acc: 88.00% | ASR: 90.91% | Adv Acc: 8.00%
+SSIM: 0.9799 | FID: 7.4294 | LPIPS: 0.0165
+L∞: 0.040583 | L2: 2.8804 | PSNR: 42.60 dB
+Time: 117.03s total | 2.023s per image
+
+--- Testing k=5670 pixels ---
+  Processed 10 images | Avg time per image: 2.040s
+  Processed 20 images | Avg time per image: 2.064s
+  Processed 30 images | Avg time per image: 2.040s
+  Processed 40 images | Avg time per image: 2.025s
+  Processed 50 images | Avg time per image: 2.024s
+Clean Acc: 88.00% | ASR: 95.45% | Adv Acc: 4.00%
+SSIM: 0.9763 | FID: 9.2422 | LPIPS: 0.0205
+L∞: 0.040655 | L2: 3.1482 | PSNR: 41.83 dB
+Time: 116.88s total | 2.024s per image
+
+--- Testing k=6670 pixels ---
+  Processed 10 images | Avg time per image: 2.029s
+  Processed 20 images | Avg time per image: 2.064s
+  Processed 30 images | Avg time per image: 2.042s
+  Processed 40 images | Avg time per image: 2.025s
+  Processed 50 images | Avg time per image: 2.021s
+Clean Acc: 88.00% | ASR: 95.45% | Adv Acc: 4.00%
+SSIM: 0.9728 | FID: 9.7001 | LPIPS: 0.0236
+L∞: 0.040647 | L2: 3.3826 | PSNR: 41.20 dB
+Time: 116.24s total | 2.021s per image
+
+--- Testing k=7670 pixels ---
+  Processed 10 images | Avg time per image: 2.033s
+  Processed 20 images | Avg time per image: 2.063s
+  Processed 30 images | Avg time per image: 2.040s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.022s
+Clean Acc: 88.00% | ASR: 97.73% | Adv Acc: 2.00%
+SSIM: 0.9694 | FID: 10.7320 | LPIPS: 0.0271
+L∞: 0.040701 | L2: 3.5961 | PSNR: 40.67 dB
+Time: 118.16s total | 2.022s per image
+
+--- Testing k=8670 pixels ---
+  Processed 10 images | Avg time per image: 2.024s
+  Processed 20 images | Avg time per image: 2.062s
+  Processed 30 images | Avg time per image: 2.041s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.020s
+Clean Acc: 88.00% | ASR: 97.73% | Adv Acc: 2.00%
+SSIM: 0.9661 | FID: 12.1709 | LPIPS: 0.0300
+L∞: 0.040662 | L2: 3.7880 | PSNR: 40.22 dB
+Time: 116.22s total | 2.020s per image
+
+--- Testing k=9670 pixels ---
+  Processed 10 images | Avg time per image: 2.028s
+  Processed 20 images | Avg time per image: 2.059s
+  Processed 30 images | Avg time per image: 2.038s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.022s
+Clean Acc: 88.00% | ASR: 97.73% | Adv Acc: 2.00%
+SSIM: 0.9631 | FID: 11.6679 | LPIPS: 0.0328
+L∞: 0.040700 | L2: 3.9635 | PSNR: 39.82 dB
+Time: 116.86s total | 2.022s per image
+
+--- Testing k=10670 pixels ---
+  Processed 10 images | Avg time per image: 2.034s
+  Processed 20 images | Avg time per image: 2.063s
+  Processed 30 images | Avg time per image: 2.039s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.021s
+Clean Acc: 88.00% | ASR: 97.73% | Adv Acc: 2.00%
+SSIM: 0.9600 | FID: 13.5344 | LPIPS: 0.0363
+L∞: 0.040510 | L2: 4.1397 | PSNR: 39.44 dB
+Time: 116.36s total | 2.021s per image
+
+--- Testing k=11670 pixels ---
+  Processed 10 images | Avg time per image: 2.030s
+  Processed 20 images | Avg time per image: 2.063s
+  Processed 30 images | Avg time per image: 2.040s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.021s
+Clean Acc: 88.00% | ASR: 97.73% | Adv Acc: 2.00%
+SSIM: 0.9569 | FID: 16.0461 | LPIPS: 0.0405
+L∞: 0.040396 | L2: 4.3038 | PSNR: 39.11 dB
+Time: 116.22s total | 2.021s per image
+
+--- Testing k=12670 pixels ---
+  Processed 10 images | Avg time per image: 2.035s
+  Processed 20 images | Avg time per image: 2.063s
+  Processed 30 images | Avg time per image: 2.040s
+  Processed 40 images | Avg time per image: 2.025s
+  Processed 50 images | Avg time per image: 2.023s
+Clean Acc: 88.00% | ASR: 100.00% | Adv Acc: 0.00%/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=Inception_V3_Weights.IMAGENET1K_V1`. You can also use `weights=Inception_V3_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/kaggle/working/out_official/ablation/../../B_ablation.py:178: DeprecationWarning: The `disp` argument is deprecated and will be removed in SciPy 1.18.0.
+  covmean, _ = linalg.sqrtm(sigma1.dot(sigma2), disp=False)
+
+SSIM: 0.9541 | FID: 14.0847 | LPIPS: 0.0425
+L∞: 0.040297 | L2: 4.4458 | PSNR: 38.82 dB
+Time: 116.94s total | 2.023s per image
+
+>>> STOPPING CRITERIA MET at k=12670
+Plot saved to results_vit_b16_ccg_comprehensive.png
+
+============================================================
+TOTAL TIME FOR VIT_B16: 1:15:44
+============================================================
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+
+======================================================================
+ABLATION STUDY for vit_b16 (k=12670 pixels)
+======================================================================
+
+--- Config: Full (CCG + HighFreq) (mask=ccg, high_freq=True) ---
+ASR: 97.73% | SSIM: 0.9539 | LPIPS: 0.0436 | PSNR: 38.79 dB | FID: 16.7716 | Time: 117.14s
+
+--- Config: No CCG (Random mask) (mask=random, high_freq=True) ---
+ASR: 100.00% | SSIM: 0.9366 | LPIPS: 0.0504 | PSNR: 37.68 dB | FID: 6.9520 | Time: 113.66s
+
+--- Config: No CCG (No mask) (mask=none, high_freq=True) ---
+ASR: 100.00% | SSIM: 0.8608 | LPIPS: 0.1383 | PSNR: 33.56 dB | FID: 35.8593 | Time: 114.13s
+
+--- Config: No HighFreq (CCG only) (mask=ccg, high_freq=False) ---
+ASR: 100.00% | SSIM: 0.9511 | LPIPS: 0.0464 | PSNR: 38.37 dB | FID: 19.1612 | Time: 116.10s
+
+--- Config: Baseline (Vanilla PGD) (mask=none, high_freq=False) ---
+ASR: 100.00% | SSIM: 0.8553 | LPIPS: 0.1451 | PSNR: 33.13 dB | FID: 47.0523 | Time: 113.95s
+
+--- Component Impact (Δ vs Full method) for vit_b16 ---
+No CCG (Random mask)         | ΔASR: +2.27% | ΔSSIM: -0.0173 | ΔLPIPS: +0.0069
+No CCG (No mask)             | ΔASR: +2.27% | ΔSSIM: -0.0930 | ΔLPIPS: +0.0947
+No HighFreq (CCG only)       | ΔASR: +2.27% | ΔSSIM: -0.0027 | ΔLPIPS: +0.0029
+Baseline (Vanilla PGD)       | ΔASR: +2.27% | ΔSSIM: -0.0986 | ΔLPIPS: +0.1016
+Ablation plot saved to ablation_vit_b16.png
+
+======================================================================
+SEARCH STRATEGY ABLATION for vit_b16
+======================================================================
+
+>>> Running ADAPTIVE grid search...
+Loading InceptionV3 for FID calculation...
+Loading LPIPS model...
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+
+Running Adaptive Search for vit_b16...
+Method: CCG (Contrastive Counterfactual Generation) + High-Frequency Constraint
+
+--- Testing k=0 pixels ---
+  Processed 10 images | Avg time per image: 1.958s
+  Processed 20 images | Avg time per image: 1.998s
+  Processed 30 images | Avg time per image: 1.979s
+  Processed 40 images | Avg time per image: 1.962s
+  Processed 50 images | Avg time per image: 1.958s
+Clean Acc: 88.00% | ASR: 0.00% | Adv Acc: 88.00%
+SSIM: 1.0000 | FID: -0.0001 | LPIPS: 0.0000
+L∞: 0.000000 | L2: 0.0000 | PSNR: inf dB
+Time: 113.79s total | 1.958s per image
+
+--- Testing k=10 pixels ---
+  Processed 10 images | Avg time per image: 2.024s
+  Processed 20 images | Avg time per image: 2.059s
+  Processed 30 images | Avg time per image: 2.038s
+  Processed 40 images | Avg time per image: 2.021s
+  Processed 50 images | Avg time per image: 2.019s
+Clean Acc: 88.00% | ASR: 4.55% | Adv Acc: 84.00%
+SSIM: 0.9999 | FID: 0.1190 | LPIPS: 0.0000
+L∞: 0.032048 | L2: 0.1528 | PSNR: 68.13 dB
+Time: 116.88s total | 2.019s per image
+
+--- Testing k=60 pixels ---
+  Processed 10 images | Avg time per image: 2.028s
+  Processed 20 images | Avg time per image: 2.061s
+  Processed 30 images | Avg time per image: 2.039s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.020s
+Clean Acc: 88.00% | ASR: 9.09% | Adv Acc: 80.00%
+SSIM: 0.9996 | FID: 0.2539 | LPIPS: 0.0001
+L∞: 0.037381 | L2: 0.3597 | PSNR: 60.68 dB
+Time: 117.71s total | 2.020s per image
+
+--- Testing k=110 pixels ---
+  Processed 10 images | Avg time per image: 2.029s
+  Processed 20 images | Avg time per image: 2.061s
+  Processed 30 images | Avg time per image: 2.038s
+  Processed 40 images | Avg time per image: 2.022s
+  Processed 50 images | Avg time per image: 2.020s
+Clean Acc: 88.00% | ASR: 15.91% | Adv Acc: 74.00%
+SSIM: 0.9994 | FID: 0.3526 | LPIPS: 0.0003
+L∞: 0.038608 | L2: 0.4840 | PSNR: 58.10 dB
+Time: 117.35s total | 2.020s per image
+
+--- Testing k=160 pixels ---
+  Processed 10 images | Avg time per image: 2.028s
+  Processed 20 images | Avg time per image: 2.065s
+  Processed 30 images | Avg time per image: 2.042s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.021s
+Clean Acc: 88.00% | ASR: 18.18% | Adv Acc: 72.00%
+SSIM: 0.9991 | FID: 0.4137 | LPIPS: 0.0004
+L∞: 0.039036 | L2: 0.5829 | PSNR: 56.49 dB
+Time: 117.39s total | 2.021s per image
+
+--- Testing k=210 pixels ---
+  Processed 10 images | Avg time per image: 2.033s
+  Processed 20 images | Avg time per image: 2.064s
+  Processed 30 images | Avg time per image: 2.041s
+  Processed 40 images | Avg time per image: 2.025s
+  Processed 50 images | Avg time per image: 2.021s
+Clean Acc: 88.00% | ASR: 18.18% | Adv Acc: 72.00%
+SSIM: 0.9988 | FID: 0.4730 | LPIPS: 0.0005
+L∞: 0.039484 | L2: 0.6673 | PSNR: 55.31 dB
+Time: 117.19s total | 2.021s per image
+
+--- Testing k=310 pixels ---
+  Processed 10 images | Avg time per image: 2.027s
+  Processed 20 images | Avg time per image: 2.061s
+  Processed 30 images | Avg time per image: 2.039s
+  Processed 40 images | Avg time per image: 2.022s
+  Processed 50 images | Avg time per image: 2.019s
+Clean Acc: 88.00% | ASR: 25.00% | Adv Acc: 66.00%
+SSIM: 0.9983 | FID: 0.7606 | LPIPS: 0.0008
+L∞: 0.039905 | L2: 0.8086 | PSNR: 53.65 dB
+Time: 117.06s total | 2.019s per image
+
+--- Testing k=410 pixels ---
+  Processed 10 images | Avg time per image: 2.033s
+  Processed 20 images | Avg time per image: 2.062s
+  Processed 30 images | Avg time per image: 2.037s
+  Processed 40 images | Avg time per image: 2.021s
+  Processed 50 images | Avg time per image: 2.019s
+Clean Acc: 88.00% | ASR: 29.55% | Adv Acc: 62.00%
+SSIM: 0.9978 | FID: 0.8863 | LPIPS: 0.0011
+L∞: 0.040182 | L2: 0.9259 | PSNR: 52.47 dB
+Time: 116.56s total | 2.019s per image
+
+--- Testing k=510 pixels ---
+  Processed 10 images | Avg time per image: 2.029s
+  Processed 20 images | Avg time per image: 2.060s
+  Processed 30 images | Avg time per image: 2.038s
+  Processed 40 images | Avg time per image: 2.022s
+  Processed 50 images | Avg time per image: 2.019s
+Clean Acc: 88.00% | ASR: 36.36% | Adv Acc: 56.00%
+SSIM: 0.9972 | FID: 1.0605 | LPIPS: 0.0015
+L∞: 0.040287 | L2: 1.0323 | PSNR: 51.52 dB
+Time: 116.97s total | 2.019s per image
+
+--- Testing k=610 pixels ---
+  Processed 10 images | Avg time per image: 2.031s
+  Processed 20 images | Avg time per image: 2.062s
+  Processed 30 images | Avg time per image: 2.039s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.021s
+Clean Acc: 88.00% | ASR: 38.64% | Adv Acc: 54.00%
+SSIM: 0.9967 | FID: 1.2850 | LPIPS: 0.0019
+L∞: 0.040505 | L2: 1.1259 | PSNR: 50.77 dB
+Time: 116.68s total | 2.021s per image
+
+--- Testing k=710 pixels ---
+  Processed 10 images | Avg time per image: 2.036s
+  Processed 20 images | Avg time per image: 2.065s
+  Processed 30 images | Avg time per image: 2.041s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.021s
+Clean Acc: 88.00% | ASR: 38.64% | Adv Acc: 54.00%
+SSIM: 0.9962 | FID: 1.6204 | LPIPS: 0.0022
+L∞: 0.040498 | L2: 1.2111 | PSNR: 50.14 dB
+Time: 116.83s total | 2.021s per image
+
+--- Testing k=910 pixels ---
+  Processed 10 images | Avg time per image: 2.027s
+  Processed 20 images | Avg time per image: 2.061s
+  Processed 30 images | Avg time per image: 2.039s
+  Processed 40 images | Avg time per image: 2.022s
+  Processed 50 images | Avg time per image: 2.019s
+Clean Acc: 88.00% | ASR: 40.91% | Adv Acc: 52.00%
+SSIM: 0.9952 | FID: 2.1481 | LPIPS: 0.0028
+L∞: 0.040629 | L2: 1.3649 | PSNR: 49.10 dB
+Time: 116.19s total | 2.019s per image
+
+--- Testing k=1110 pixels ---
+  Processed 10 images | Avg time per image: 2.029s
+  Processed 20 images | Avg time per image: 2.061s
+  Processed 30 images | Avg time per image: 2.038s
+  Processed 40 images | Avg time per image: 2.022s
+  Processed 50 images | Avg time per image: 2.019s
+Clean Acc: 88.00% | ASR: 40.91% | Adv Acc: 52.00%
+SSIM: 0.9943 | FID: 2.2934 | LPIPS: 0.0037
+L∞: 0.040558 | L2: 1.4989 | PSNR: 48.28 dB
+Time: 116.96s total | 2.019s per image
+
+--- Testing k=1510 pixels ---
+  Processed 10 images | Avg time per image: 2.028s
+  Processed 20 images | Avg time per image: 2.060s
+  Processed 30 images | Avg time per image: 2.038s
+  Processed 40 images | Avg time per image: 2.022s
+  Processed 50 images | Avg time per image: 2.020s
+Clean Acc: 88.00% | ASR: 54.55% | Adv Acc: 40.00%
+SSIM: 0.9925 | FID: 2.9811 | LPIPS: 0.0051
+L∞: 0.040689 | L2: 1.7262 | PSNR: 47.05 dB
+Time: 116.52s total | 2.020s per image
+
+--- Testing k=1530 pixels ---
+  Processed 10 images | Avg time per image: 2.029s
+  Processed 20 images | Avg time per image: 2.063s
+  Processed 30 images | Avg time per image: 2.040s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.021s
+Clean Acc: 88.00% | ASR: 52.27% | Adv Acc: 42.00%
+SSIM: 0.9924 | FID: 3.2411 | LPIPS: 0.0052
+L∞: 0.040717 | L2: 1.7377 | PSNR: 47.00 dB
+Time: 116.71s total | 2.021s per image
+
+--- Testing k=1570 pixels ---
+  Processed 10 images | Avg time per image: 2.028s
+  Processed 20 images | Avg time per image: 2.063s
+  Processed 30 images | Avg time per image: 2.038s
+  Processed 40 images | Avg time per image: 2.022s
+  Processed 50 images | Avg time per image: 2.022s
+Clean Acc: 88.00% | ASR: 52.27% | Adv Acc: 42.00%
+SSIM: 0.9923 | FID: 3.1471 | LPIPS: 0.0052
+L∞: 0.040630 | L2: 1.7551 | PSNR: 46.91 dB
+Time: 116.61s total | 2.022s per image
+
+--- Testing k=1650 pixels ---
+  Processed 10 images | Avg time per image: 2.014s
+  Processed 20 images | Avg time per image: 2.055s
+  Processed 30 images | Avg time per image: 2.038s
+  Processed 40 images | Avg time per image: 2.022s
+  Processed 50 images | Avg time per image: 2.019s
+Clean Acc: 88.00% | ASR: 61.36% | Adv Acc: 34.00%
+SSIM: 0.9920 | FID: 3.3782 | LPIPS: 0.0055
+L∞: 0.040725 | L2: 1.7927 | PSNR: 46.73 dB
+Time: 116.95s total | 2.019s per image
+
+--- Testing k=1730 pixels ---
+  Processed 10 images | Avg time per image: 2.030s
+  Processed 20 images | Avg time per image: 2.061s
+  Processed 30 images | Avg time per image: 2.039s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.021s
+Clean Acc: 88.00% | ASR: 56.82% | Adv Acc: 38.00%
+SSIM: 0.9916 | FID: 3.5380 | LPIPS: 0.0058
+L∞: 0.040733 | L2: 1.8326 | PSNR: 46.54 dB
+Time: 116.99s total | 2.021s per image
+
+--- Testing k=1890 pixels ---
+  Processed 10 images | Avg time per image: 2.027s
+  Processed 20 images | Avg time per image: 2.062s
+  Processed 30 images | Avg time per image: 2.040s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.020s
+Clean Acc: 88.00% | ASR: 63.64% | Adv Acc: 32.00%
+SSIM: 0.9910 | FID: 3.8386 | LPIPS: 0.0066
+L∞: 0.040812 | L2: 1.9086 | PSNR: 46.19 dB
+Time: 116.79s total | 2.020s per image
+
+--- Testing k=2050 pixels ---
+  Processed 10 images | Avg time per image: 2.031s
+  Processed 20 images | Avg time per image: 2.061s
+  Processed 30 images | Avg time per image: 2.039s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.020s
+Clean Acc: 88.00% | ASR: 65.91% | Adv Acc: 30.00%
+SSIM: 0.9902 | FID: 4.4245 | LPIPS: 0.0069
+L∞: 0.040710 | L2: 1.9871 | PSNR: 45.84 dB
+Time: 116.90s total | 2.020s per image
+
+--- Testing k=2210 pixels ---
+  Processed 10 images | Avg time per image: 2.031s
+  Processed 20 images | Avg time per image: 2.065s
+  Processed 30 images | Avg time per image: 2.041s
+  Processed 40 images | Avg time per image: 2.025s
+  Processed 50 images | Avg time per image: 2.022s
+Clean Acc: 88.00% | ASR: 77.27% | Adv Acc: 20.00%
+SSIM: 0.9895 | FID: 4.6846 | LPIPS: 0.0077
+L∞: 0.040905 | L2: 2.0615 | PSNR: 45.51 dB
+Time: 116.42s total | 2.022s per image
+
+--- Testing k=2230 pixels ---
+  Processed 10 images | Avg time per image: 2.023s
+  Processed 20 images | Avg time per image: 2.059s
+  Processed 30 images | Avg time per image: 2.039s
+  Processed 40 images | Avg time per image: 2.022s
+  Processed 50 images | Avg time per image: 2.020s
+Clean Acc: 88.00% | ASR: 72.73% | Adv Acc: 24.00%
+SSIM: 0.9894 | FID: 4.6983 | LPIPS: 0.0076
+L∞: 0.040631 | L2: 2.0686 | PSNR: 45.48 dB
+Time: 116.25s total | 2.020s per image
+
+--- Testing k=2270 pixels ---
+  Processed 10 images | Avg time per image: 2.026s
+  Processed 20 images | Avg time per image: 2.059s
+  Processed 30 images | Avg time per image: 2.039s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.021s
+Clean Acc: 88.00% | ASR: 70.45% | Adv Acc: 26.00%
+SSIM: 0.9893 | FID: 4.3449 | LPIPS: 0.0077
+L∞: 0.040821 | L2: 2.0820 | PSNR: 45.43 dB
+Time: 117.11s total | 2.021s per image
+
+--- Testing k=2350 pixels ---
+  Processed 10 images | Avg time per image: 2.036s
+  Processed 20 images | Avg time per image: 2.060s
+  Processed 30 images | Avg time per image: 2.036s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.023s
+Clean Acc: 88.00% | ASR: 72.73% | Adv Acc: 24.00%
+SSIM: 0.9890 | FID: 4.6053 | LPIPS: 0.0081
+L∞: 0.040647 | L2: 2.1083 | PSNR: 45.32 dB
+Time: 118.29s total | 2.023s per image
+
+--- Testing k=2430 pixels ---
+  Processed 10 images | Avg time per image: 2.011s
+  Processed 20 images | Avg time per image: 2.048s
+  Processed 30 images | Avg time per image: 2.041s
+  Processed 40 images | Avg time per image: 2.026s
+  Processed 50 images | Avg time per image: 2.020s
+Clean Acc: 88.00% | ASR: 75.00% | Adv Acc: 22.00%
+SSIM: 0.9886 | FID: 4.9885 | LPIPS: 0.0083
+L∞: 0.040775 | L2: 2.1509 | PSNR: 45.15 dB
+Time: 117.60s total | 2.020s per image
+
+--- Testing k=2510 pixels ---
+  Processed 10 images | Avg time per image: 2.030s
+  Processed 20 images | Avg time per image: 2.056s
+  Processed 30 images | Avg time per image: 2.037s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.020s
+Clean Acc: 88.00% | ASR: 79.55% | Adv Acc: 18.00%
+SSIM: 0.9883 | FID: 5.0454 | LPIPS: 0.0087
+L∞: 0.040839 | L2: 2.1809 | PSNR: 45.03 dB
+Time: 118.32s total | 2.020s per image
+
+--- Testing k=2590 pixels ---
+  Processed 10 images | Avg time per image: 2.008s
+  Processed 20 images | Avg time per image: 2.052s
+  Processed 30 images | Avg time per image: 2.041s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.017s
+Clean Acc: 88.00% | ASR: 81.82% | Adv Acc: 16.00%
+SSIM: 0.9879 | FID: 5.1335 | LPIPS: 0.0089
+L∞: 0.040852 | L2: 2.2137 | PSNR: 44.90 dB
+Time: 117.57s total | 2.017s per image
+
+--- Testing k=2670 pixels ---
+  Processed 10 images | Avg time per image: 2.020s
+  Processed 20 images | Avg time per image: 2.069s
+  Processed 30 images | Avg time per image: 2.044s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.023s
+Clean Acc: 88.00% | ASR: 84.09% | Adv Acc: 14.00%
+SSIM: 0.9876 | FID: 5.0089 | LPIPS: 0.0092
+L∞: 0.040787 | L2: 2.2422 | PSNR: 44.79 dB
+Time: 118.05s total | 2.023s per image
+
+--- Testing k=2750 pixels ---
+  Processed 10 images | Avg time per image: 2.022s
+  Processed 20 images | Avg time per image: 2.054s
+  Processed 30 images | Avg time per image: 2.038s
+  Processed 40 images | Avg time per image: 2.025s
+  Processed 50 images | Avg time per image: 2.020s
+Clean Acc: 88.00% | ASR: 77.27% | Adv Acc: 20.00%
+SSIM: 0.9872 | FID: 5.5813 | LPIPS: 0.0094
+L∞: 0.040861 | L2: 2.2777 | PSNR: 44.65 dB
+Time: 118.45s total | 2.020s per image
+
+--- Testing k=2910 pixels ---
+  Processed 10 images | Avg time per image: 2.011s
+  Processed 20 images | Avg time per image: 2.057s
+  Processed 30 images | Avg time per image: 2.044s
+  Processed 40 images | Avg time per image: 2.027s
+  Processed 50 images | Avg time per image: 2.020s
+Clean Acc: 88.00% | ASR: 77.27% | Adv Acc: 20.00%
+SSIM: 0.9866 | FID: 5.5918 | LPIPS: 0.0098
+L∞: 0.040989 | L2: 2.3346 | PSNR: 44.43 dB
+Time: 118.57s total | 2.020s per image
+
+--- Testing k=3230 pixels ---
+  Processed 10 images | Avg time per image: 2.041s
+  Processed 20 images | Avg time per image: 2.059s
+  Processed 30 images | Avg time per image: 2.037s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.022s
+Clean Acc: 88.00% | ASR: 81.82% | Adv Acc: 16.00%
+SSIM: 0.9853 | FID: 5.9215 | LPIPS: 0.0111
+L∞: 0.040880 | L2: 2.4559 | PSNR: 43.99 dB
+Time: 118.64s total | 2.022s per image
+
+--- Testing k=3550 pixels ---
+  Processed 10 images | Avg time per image: 2.012s
+  Processed 20 images | Avg time per image: 2.058s
+  Processed 30 images | Avg time per image: 2.043s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.017s
+Clean Acc: 88.00% | ASR: 93.18% | Adv Acc: 6.00%
+SSIM: 0.9841 | FID: 6.7532 | LPIPS: 0.0123
+L∞: 0.040922 | L2: 2.5570 | PSNR: 43.64 dB
+Time: 117.08s total | 2.017s per image
+
+--- Testing k=3570 pixels ---
+  Processed 10 images | Avg time per image: 2.032s
+  Processed 20 images | Avg time per image: 2.069s
+  Processed 30 images | Avg time per image: 2.039s
+  Processed 40 images | Avg time per image: 2.021s
+  Processed 50 images | Avg time per image: 2.022s
+Clean Acc: 88.00% | ASR: 81.82% | Adv Acc: 16.00%
+SSIM: 0.9840 | FID: 6.7571 | LPIPS: 0.0125
+L∞: 0.040863 | L2: 2.5670 | PSNR: 43.61 dB
+Time: 116.63s total | 2.022s per image
+
+--- Testing k=3610 pixels ---
+  Processed 10 images | Avg time per image: 2.026s
+  Processed 20 images | Avg time per image: 2.065s
+  Processed 30 images | Avg time per image: 2.037s
+  Processed 40 images | Avg time per image: 2.021s
+  Processed 50 images | Avg time per image: 2.025s
+Clean Acc: 88.00% | ASR: 84.09% | Adv Acc: 14.00%
+SSIM: 0.9838 | FID: 6.6641 | LPIPS: 0.0125
+L∞: 0.040852 | L2: 2.5770 | PSNR: 43.57 dB
+Time: 115.56s total | 2.025s per image
+
+--- Testing k=3650 pixels ---
+  Processed 10 images | Avg time per image: 2.012s
+  Processed 20 images | Avg time per image: 2.049s
+  Processed 30 images | Avg time per image: 2.039s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.018s
+Clean Acc: 88.00% | ASR: 81.82% | Adv Acc: 16.00%
+SSIM: 0.9836 | FID: 6.6771 | LPIPS: 0.0126
+L∞: 0.040809 | L2: 2.5911 | PSNR: 43.53 dB
+Time: 116.98s total | 2.018s per image
+
+--- Testing k=3730 pixels ---
+  Processed 10 images | Avg time per image: 2.041s
+  Processed 20 images | Avg time per image: 2.064s
+  Processed 30 images | Avg time per image: 2.038s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.023s
+Clean Acc: 88.00% | ASR: 81.82% | Adv Acc: 16.00%
+SSIM: 0.9835 | FID: 6.9736 | LPIPS: 0.0131
+L∞: 0.040655 | L2: 2.6059 | PSNR: 43.48 dB
+Time: 117.52s total | 2.023s per image
+
+--- Testing k=3890 pixels ---
+  Processed 10 images | Avg time per image: 2.008s
+  Processed 20 images | Avg time per image: 2.059s
+  Processed 30 images | Avg time per image: 2.043s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.018s
+Clean Acc: 88.00% | ASR: 90.91% | Adv Acc: 8.00%
+SSIM: 0.9828 | FID: 6.4444 | LPIPS: 0.0134
+L∞: 0.040723 | L2: 2.6606 | PSNR: 43.30 dB
+Time: 116.86s total | 2.018s per image
+
+--- Testing k=4050 pixels ---
+  Processed 10 images | Avg time per image: 2.031s
+  Processed 20 images | Avg time per image: 2.061s
+  Processed 30 images | Avg time per image: 2.040s
+  Processed 40 images | Avg time per image: 2.025s
+  Processed 50 images | Avg time per image: 2.021s
+Clean Acc: 88.00% | ASR: 90.91% | Adv Acc: 8.00%
+SSIM: 0.9820 | FID: 7.3343 | LPIPS: 0.0142
+L∞: 0.040791 | L2: 2.7214 | PSNR: 43.10 dB
+Time: 116.49s total | 2.021s per image
+
+--- Testing k=4370 pixels ---
+  Processed 10 images | Avg time per image: 2.013s
+  Processed 20 images | Avg time per image: 2.064s
+  Processed 30 images | Avg time per image: 2.042s
+  Processed 40 images | Avg time per image: 2.022s
+  Processed 50 images | Avg time per image: 2.018s
+Clean Acc: 88.00% | ASR: 95.45% | Adv Acc: 4.00%
+SSIM: 0.9809 | FID: 7.3856 | LPIPS: 0.0155
+L∞: 0.040857 | L2: 2.8143 | PSNR: 42.81 dB
+Time: 116.60s total | 2.018s per image
+
+--- Testing k=4690 pixels ---
+  Processed 10 images | Avg time per image: 2.048s
+  Processed 20 images | Avg time per image: 2.072s
+  Processed 30 images | Avg time per image: 2.040s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.028s
+Clean Acc: 88.00% | ASR: 88.64% | Adv Acc: 10.00%
+SSIM: 0.9798 | FID: 8.0167 | LPIPS: 0.0164
+L∞: 0.040743 | L2: 2.8903 | PSNR: 42.57 dB
+Time: 117.37s total | 2.028s per image
+
+--- Testing k=5330 pixels ---
+  Processed 10 images | Avg time per image: 2.000s
+  Processed 20 images | Avg time per image: 2.046s
+  Processed 30 images | Avg time per image: 2.040s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.017s
+Clean Acc: 88.00% | ASR: 93.18% | Adv Acc: 6.00%
+SSIM: 0.9772 | FID: 9.6561 | LPIPS: 0.0195
+L∞: 0.040811 | L2: 3.0772 | PSNR: 42.03 dB
+Time: 116.09s total | 2.017s per image
+
+>>> Running FIXED-STEP (non-adaptive) grid search...
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+
+Running FIXED-STEP (non-adaptive) Search for vit_b16...
+Method: CCG + High-Frequency Constraint | fixed_step=50
+
+--- [Fixed-Step] Testing k=0 pixels ---
+  Processed 10 images | Avg time per image: 1.974s
+  Processed 20 images | Avg time per image: 2.008s
+  Processed 30 images | Avg time per image: 1.979s
+  Processed 40 images | Avg time per image: 1.960s
+  Processed 50 images | Avg time per image: 1.962s
+Clean Acc: 88.00% | ASR: 0.00% | Adv Acc: 88.00% | SSIM: 1.0000 | Time: 113.77s
+
+--- [Fixed-Step] Testing k=50 pixels ---
+  Processed 10 images | Avg time per image: 2.024s
+  Processed 20 images | Avg time per image: 2.068s
+  Processed 30 images | Avg time per image: 2.040s
+  Processed 40 images | Avg time per image: 2.021s
+  Processed 50 images | Avg time per image: 2.022s
+Clean Acc: 88.00% | ASR: 6.82% | Adv Acc: 82.00% | SSIM: 0.9997 | Time: 116.00s
+
+--- [Fixed-Step] Testing k=100 pixels ---
+  Processed 10 images | Avg time per image: 2.030s
+  Processed 20 images | Avg time per image: 2.056s
+  Processed 30 images | Avg time per image: 2.035s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.023s
+Clean Acc: 88.00% | ASR: 15.91% | Adv Acc: 74.00% | SSIM: 0.9994 | Time: 117.60s
+
+--- [Fixed-Step] Testing k=150 pixels ---
+  Processed 10 images | Avg time per image: 2.023s
+  Processed 20 images | Avg time per image: 2.064s
+  Processed 30 images | Avg time per image: 2.037s
+  Processed 40 images | Avg time per image: 2.020s
+  Processed 50 images | Avg time per image: 2.023s
+Clean Acc: 88.00% | ASR: 18.18% | Adv Acc: 72.00% | SSIM: 0.9991 | Time: 116.23s
+
+--- [Fixed-Step] Testing k=200 pixels ---
+  Processed 10 images | Avg time per image: 2.013s
+  Processed 20 images | Avg time per image: 2.048s
+  Processed 30 images | Avg time per image: 2.037s
+  Processed 40 images | Avg time per image: 2.025s
+  Processed 50 images | Avg time per image: 2.019s
+Clean Acc: 88.00% | ASR: 18.18% | Adv Acc: 72.00% | SSIM: 0.9989 | Time: 116.92s
+
+--- [Fixed-Step] Testing k=250 pixels ---
+  Processed 10 images | Avg time per image: 2.002s
+  Processed 20 images | Avg time per image: 2.050s
+  Processed 30 images | Avg time per image: 2.042s
+  Processed 40 images | Avg time per image: 2.025s
+  Processed 50 images | Avg time per image: 2.016s
+Clean Acc: 88.00% | ASR: 22.73% | Adv Acc: 68.00% | SSIM: 0.9986 | Time: 116.53s
+
+--- [Fixed-Step] Testing k=300 pixels ---
+  Processed 10 images | Avg time per image: 2.038s
+  Processed 20 images | Avg time per image: 2.071s
+  Processed 30 images | Avg time per image: 2.039s
+  Processed 40 images | Avg time per image: 2.021s
+  Processed 50 images | Avg time per image: 2.024s
+Clean Acc: 88.00% | ASR: 25.00% | Adv Acc: 66.00% | SSIM: 0.9983 | Time: 116.89s
+
+--- [Fixed-Step] Testing k=350 pixels ---
+  Processed 10 images | Avg time per image: 2.018s
+  Processed 20 images | Avg time per image: 2.053s
+  Processed 30 images | Avg time per image: 2.036s
+  Processed 40 images | Avg time per image: 2.022s
+  Processed 50 images | Avg time per image: 2.019s
+Clean Acc: 88.00% | ASR: 31.82% | Adv Acc: 60.00% | SSIM: 0.9981 | Time: 117.16s
+
+--- [Fixed-Step] Testing k=400 pixels ---
+  Processed 10 images | Avg time per image: 2.010s
+  Processed 20 images | Avg time per image: 2.050s
+  Processed 30 images | Avg time per image: 2.038s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.017s
+Clean Acc: 88.00% | ASR: 31.82% | Adv Acc: 60.00% | SSIM: 0.9978 | Time: 116.47s
+
+--- [Fixed-Step] Testing k=450 pixels ---
+  Processed 10 images | Avg time per image: 2.015s
+  Processed 20 images | Avg time per image: 2.064s
+  Processed 30 images | Avg time per image: 2.040s
+  Processed 40 images | Avg time per image: 2.019s
+  Processed 50 images | Avg time per image: 2.017s
+Clean Acc: 88.00% | ASR: 36.36% | Adv Acc: 56.00% | SSIM: 0.9975 | Time: 116.57s
+
+--- [Fixed-Step] Testing k=500 pixels ---
+  Processed 10 images | Avg time per image: 2.031s
+  Processed 20 images | Avg time per image: 2.068s
+  Processed 30 images | Avg time per image: 2.041s
+  Processed 40 images | Avg time per image: 2.022s
+  Processed 50 images | Avg time per image: 2.021s
+Clean Acc: 88.00% | ASR: 36.36% | Adv Acc: 56.00% | SSIM: 0.9973 | Time: 117.38s
+
+--- [Fixed-Step] Testing k=550 pixels ---
+  Processed 10 images | Avg time per image: 2.027s
+  Processed 20 images | Avg time per image: 2.063s
+  Processed 30 images | Avg time per image: 2.042s
+  Processed 40 images | Avg time per image: 2.025s
+  Processed 50 images | Avg time per image: 2.020s
+Clean Acc: 88.00% | ASR: 36.36% | Adv Acc: 56.00% | SSIM: 0.9970 | Time: 117.24s
+
+--- [Fixed-Step] Testing k=600 pixels ---
+  Processed 10 images | Avg time per image: 2.043s
+  Processed 20 images | Avg time per image: 2.073s
+  Processed 30 images | Avg time per image: 2.041s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.026s
+Clean Acc: 88.00% | ASR: 38.64% | Adv Acc: 54.00% | SSIM: 0.9968 | Time: 118.59s
+
+--- [Fixed-Step] Testing k=650 pixels ---
+  Processed 10 images | Avg time per image: 2.013s
+  Processed 20 images | Avg time per image: 2.049s
+  Processed 30 images | Avg time per image: 2.036s
+  Processed 40 images | Avg time per image: 2.022s
+  Processed 50 images | Avg time per image: 2.017s
+Clean Acc: 88.00% | ASR: 38.64% | Adv Acc: 54.00% | SSIM: 0.9965 | Time: 117.44s
+
+--- [Fixed-Step] Testing k=700 pixels ---
+  Processed 10 images | Avg time per image: 1.999s
+  Processed 20 images | Avg time per image: 2.047s
+  Processed 30 images | Avg time per image: 2.040s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.015s
+Clean Acc: 88.00% | ASR: 38.64% | Adv Acc: 54.00% | SSIM: 0.9963 | Time: 116.10s
+
+--- [Fixed-Step] Testing k=750 pixels ---
+  Processed 10 images | Avg time per image: 2.017s
+  Processed 20 images | Avg time per image: 2.062s
+  Processed 30 images | Avg time per image: 2.042s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.019s
+Clean Acc: 88.00% | ASR: 38.64% | Adv Acc: 54.00% | SSIM: 0.9960 | Time: 116.87s
+
+--- [Fixed-Step] Testing k=800 pixels ---
+  Processed 10 images | Avg time per image: 2.016s
+  Processed 20 images | Avg time per image: 2.059s
+  Processed 30 images | Avg time per image: 2.041s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.019s
+Clean Acc: 88.00% | ASR: 38.64% | Adv Acc: 54.00% | SSIM: 0.9957 | Time: 116.17s
+
+--- [Fixed-Step] Testing k=850 pixels ---
+  Processed 10 images | Avg time per image: 2.018s
+  Processed 20 images | Avg time per image: 2.057s
+  Processed 30 images | Avg time per image: 2.041s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.018s
+Clean Acc: 88.00% | ASR: 40.91% | Adv Acc: 52.00% | SSIM: 0.9955 | Time: 116.01s
+
+--- [Fixed-Step] Testing k=900 pixels ---
+  Processed 10 images | Avg time per image: 2.042s
+  Processed 20 images | Avg time per image: 2.063s
+  Processed 30 images | Avg time per image: 2.037s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.023s
+Clean Acc: 88.00% | ASR: 43.18% | Adv Acc: 50.00% | SSIM: 0.9953 | Time: 116.06s
+
+--- [Fixed-Step] Testing k=950 pixels ---
+  Processed 10 images | Avg time per image: 2.009s
+  Processed 20 images | Avg time per image: 2.053s
+  Processed 30 images | Avg time per image: 2.041s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.018s
+Clean Acc: 88.00% | ASR: 40.91% | Adv Acc: 52.00% | SSIM: 0.9950 | Time: 116.39s
+
+--- [Fixed-Step] Testing k=1000 pixels ---
+  Processed 10 images | Avg time per image: 2.036s
+  Processed 20 images | Avg time per image: 2.070s
+  Processed 30 images | Avg time per image: 2.042s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.025s
+Clean Acc: 88.00% | ASR: 43.18% | Adv Acc: 50.00% | SSIM: 0.9948 | Time: 116.28s
+
+--- [Fixed-Step] Testing k=1050 pixels ---
+  Processed 10 images | Avg time per image: 2.016s
+  Processed 20 images | Avg time per image: 2.055s
+  Processed 30 images | Avg time per image: 2.042s
+  Processed 40 images | Avg time per image: 2.026s
+  Processed 50 images | Avg time per image: 2.020s
+Clean Acc: 88.00% | ASR: 43.18% | Adv Acc: 50.00% | SSIM: 0.9945 | Time: 116.09s
+
+--- [Fixed-Step] Testing k=1100 pixels ---
+  Processed 10 images | Avg time per image: 2.023s
+  Processed 20 images | Avg time per image: 2.066s
+  Processed 30 images | Avg time per image: 2.045s
+  Processed 40 images | Avg time per image: 2.025s
+  Processed 50 images | Avg time per image: 2.020s
+Clean Acc: 88.00% | ASR: 43.18% | Adv Acc: 50.00% | SSIM: 0.9943 | Time: 116.22s
+
+--- [Fixed-Step] Testing k=1150 pixels ---
+  Processed 10 images | Avg time per image: 2.048s
+  Processed 20 images | Avg time per image: 2.075s
+  Processed 30 images | Avg time per image: 2.043s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.024s
+Clean Acc: 88.00% | ASR: 47.73% | Adv Acc: 46.00% | SSIM: 0.9941 | Time: 116.66s
+
+--- [Fixed-Step] Testing k=1200 pixels ---
+  Processed 10 images | Avg time per image: 2.032s
+  Processed 20 images | Avg time per image: 2.058s
+  Processed 30 images | Avg time per image: 2.035s
+  Processed 40 images | Avg time per image: 2.022s
+  Processed 50 images | Avg time per image: 2.021s
+Clean Acc: 88.00% | ASR: 43.18% | Adv Acc: 50.00% | SSIM: 0.9939 | Time: 116.02s
+
+--- [Fixed-Step] Testing k=1250 pixels ---
+  Processed 10 images | Avg time per image: 2.011s
+  Processed 20 images | Avg time per image: 2.056s
+  Processed 30 images | Avg time per image: 2.042s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.018s
+Clean Acc: 88.00% | ASR: 43.18% | Adv Acc: 50.00% | SSIM: 0.9937 | Time: 116.11s
+
+--- [Fixed-Step] Testing k=1300 pixels ---
+  Processed 10 images | Avg time per image: 2.046s
+  Processed 20 images | Avg time per image: 2.071s
+  Processed 30 images | Avg time per image: 2.039s
+  Processed 40 images | Avg time per image: 2.022s
+  Processed 50 images | Avg time per image: 2.028s
+Clean Acc: 88.00% | ASR: 43.18% | Adv Acc: 50.00% | SSIM: 0.9934 | Time: 116.93s
+
+--- [Fixed-Step] Testing k=1350 pixels ---
+  Processed 10 images | Avg time per image: 2.008s
+  Processed 20 images | Avg time per image: 2.044s
+  Processed 30 images | Avg time per image: 2.035s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.017s
+Clean Acc: 88.00% | ASR: 50.00% | Adv Acc: 44.00% | SSIM: 0.9932 | Time: 116.40s
+
+--- [Fixed-Step] Testing k=1400 pixels ---
+  Processed 10 images | Avg time per image: 2.014s
+  Processed 20 images | Avg time per image: 2.048s
+  Processed 30 images | Avg time per image: 2.038s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.018s
+Clean Acc: 88.00% | ASR: 52.27% | Adv Acc: 42.00% | SSIM: 0.9930 | Time: 116.24s
+
+--- [Fixed-Step] Testing k=1450 pixels ---
+  Processed 10 images | Avg time per image: 2.004s
+  Processed 20 images | Avg time per image: 2.048s
+  Processed 30 images | Avg time per image: 2.039s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.016s
+Clean Acc: 88.00% | ASR: 52.27% | Adv Acc: 42.00% | SSIM: 0.9928 | Time: 115.86s
+
+--- [Fixed-Step] Testing k=1500 pixels ---
+  Processed 10 images | Avg time per image: 2.019s
+  Processed 20 images | Avg time per image: 2.061s
+  Processed 30 images | Avg time per image: 2.039s
+  Processed 40 images | Avg time per image: 2.020s
+  Processed 50 images | Avg time per image: 2.020s
+Clean Acc: 88.00% | ASR: 47.73% | Adv Acc: 46.00% | SSIM: 0.9926 | Time: 116.67s
+
+--- [Fixed-Step] Testing k=1550 pixels ---
+  Processed 10 images | Avg time per image: 2.019s
+  Processed 20 images | Avg time per image: 2.050s
+  Processed 30 images | Avg time per image: 2.039s
+  Processed 40 images | Avg time per image: 2.025s
+  Processed 50 images | Avg time per image: 2.020s
+Clean Acc: 88.00% | ASR: 50.00% | Adv Acc: 44.00% | SSIM: 0.9924 | Time: 116.59s
+
+--- [Fixed-Step] Testing k=1600 pixels ---
+  Processed 10 images | Avg time per image: 2.009s
+  Processed 20 images | Avg time per image: 2.045s
+  Processed 30 images | Avg time per image: 2.038s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.017s
+Clean Acc: 88.00% | ASR: 50.00% | Adv Acc: 44.00% | SSIM: 0.9921 | Time: 116.65s
+
+--- [Fixed-Step] Testing k=1650 pixels ---
+  Processed 10 images | Avg time per image: 2.035s
+  Processed 20 images | Avg time per image: 2.065s
+  Processed 30 images | Avg time per image: 2.036s
+  Processed 40 images | Avg time per image: 2.020s
+  Processed 50 images | Avg time per image: 2.025s
+Clean Acc: 88.00% | ASR: 54.55% | Adv Acc: 40.00% | SSIM: 0.9919 | Time: 115.87s
+
+--- [Fixed-Step] Testing k=1700 pixels ---
+  Processed 10 images | Avg time per image: 2.014s
+  Processed 20 images | Avg time per image: 2.048s
+  Processed 30 images | Avg time per image: 2.031s
+  Processed 40 images | Avg time per image: 2.020s
+  Processed 50 images | Avg time per image: 2.019s
+Clean Acc: 88.00% | ASR: 54.55% | Adv Acc: 40.00% | SSIM: 0.9917 | Time: 115.87s
+
+--- [Fixed-Step] Testing k=1750 pixels ---
+  Processed 10 images | Avg time per image: 2.017s
+  Processed 20 images | Avg time per image: 2.052s
+  Processed 30 images | Avg time per image: 2.040s
+  Processed 40 images | Avg time per image: 2.026s
+  Processed 50 images | Avg time per image: 2.021s
+Clean Acc: 88.00% | ASR: 63.64% | Adv Acc: 32.00% | SSIM: 0.9915 | Time: 116.08s
+
+--- [Fixed-Step] Testing k=1800 pixels ---
+  Processed 10 images | Avg time per image: 2.019s
+  Processed 20 images | Avg time per image: 2.067s
+  Processed 30 images | Avg time per image: 2.044s
+  Processed 40 images | Avg time per image: 2.024s
+  Processed 50 images | Avg time per image: 2.018s
+Clean Acc: 88.00% | ASR: 59.09% | Adv Acc: 36.00% | SSIM: 0.9913 | Time: 116.32s
+
+--- [Fixed-Step] Testing k=1850 pixels ---
+  Processed 10 images | Avg time per image: 2.050s
+  Processed 20 images | Avg time per image: 2.075s
+  Processed 30 images | Avg time per image: 2.041s
+  Processed 40 images | Avg time per image: 2.022s
+  Processed 50 images | Avg time per image: 2.021s
+Clean Acc: 88.00% | ASR: 63.64% | Adv Acc: 32.00% | SSIM: 0.9911 | Time: 116.46s
+
+--- [Fixed-Step] Testing k=1900 pixels ---
+  Processed 10 images | Avg time per image: 2.040s
+  Processed 20 images | Avg time per image: 2.070s
+  Processed 30 images | Avg time per image: 2.040s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.025s
+Clean Acc: 88.00% | ASR: 56.82% | Adv Acc: 38.00% | SSIM: 0.9909 | Time: 116.36s
+
+--- [Fixed-Step] Testing k=1950 pixels ---
+  Processed 10 images | Avg time per image: 2.030s
+  Processed 20 images | Avg time per image: 2.067s
+  Processed 30 images | Avg time per image: 2.040s
+  Processed 40 images | Avg time per image: 2.023s
+  Processed 50 images | Avg time per image: 2.024s
+Clean Acc: 88.00% | ASR: 61.36% | Adv Acc: 34.00% | SSIM: 0.9907 | Time: 116.40s
+
+--- [Fixed-Step] Testing k=2000 pixels ---
+  Processed 10 images | Avg time per image: 2.005s
+  Processed 20 images | Avg time per image: 2.046s
+  Processed 30 images | Avg time per image: 2.037s
+  Processed 40 images | Avg time per image: 2.021s
+  Processed 50 images | Avg time per image: 2.017s
+Clean Acc: 88.00% | ASR: 63.64% | Adv Acc: 32.00% | SSIM: 0.9904 | Time: 115.90s
+
+--- Search Strategy Comparison for vit_b16 ---
+Adaptive Grid Search                   | iterations:  41 | time: 4798.51s | best_k: None | ASR: 93.18% | SSIM: 0.9772
+Fixed-Step Grid Search (No Adaptive)   | iterations:  41 | time: 4775.33s | best_k: None | ASR: 63.64% | SSIM: 0.9904
+
+Adaptive search was 1.00x the speed of fixed-step search (41 vs 41 iterations).
+Search strategy comparison plot saved to search_strategy_vit_b16.png
+
+======================================================================================================================================================
+FINAL COMPARISON: CCG + High-Frequency Attack WITH COMPREHENSIVE METRICS
+======================================================================================================================================================
+    Model        K  Clean%  Adv%  ASR%   SSIM    FID   LPIPS     L∞      L2    PSNR Time/Img
+convnext_base     0 94.00  94.00   0.00 1.0000 -0.0001 0.0000 0.000000 0.0000   inf  2.520s 
+convnext_base    10 94.00  90.00   4.26 0.9999  0.0244 0.0000 0.031584 0.1311 69.57  2.574s 
+convnext_base    60 94.00  86.00   8.51 0.9997  0.0950 0.0001 0.033584 0.3094 62.06  2.575s 
+convnext_base   110 94.00  80.00  14.89 0.9994  0.1368 0.0002 0.034130 0.4235 59.31  2.577s 
+convnext_base   160 94.00  76.00  19.15 0.9992  0.1514 0.0003 0.034619 0.5072 57.74  2.571s 
+convnext_base   210 94.00  76.00  19.15 0.9989  0.2508 0.0004 0.035161 0.5861 56.48  2.577s 
+convnext_base   310 94.00  64.00  31.91 0.9984  0.3990 0.0006 0.035315 0.7133 54.76  2.571s 
+convnext_base   330 94.00  62.00  34.04 0.9984  0.4105 0.0007 0.035381 0.7326 54.54  2.574s 
+convnext_base   350 94.00  60.00  36.17 0.9983  0.4648 0.0006 0.035315 0.7525 54.31  2.578s 
+convnext_base   370 94.00  56.00  40.43 0.9982  0.5616 0.0007 0.035422 0.7776 54.02  2.574s 
+convnext_base   390 94.00  58.00  38.30 0.9981  0.5219 0.0007 0.035529 0.7952 53.83  2.581s 
+convnext_base   430 94.00  56.00  40.43 0.9979  0.6109 0.0008 0.035517 0.8360 53.39  2.571s 
+convnext_base   470 94.00  52.00  44.68 0.9977  0.7003 0.0009 0.035812 0.8732 53.01  2.574s 
+convnext_base   510 94.00  48.00  48.94 0.9975  0.7807 0.0010 0.035768 0.9104 52.64  2.580s 
+convnext_base   550 94.00  42.00  55.32 0.9974  0.9959 0.0011 0.035932 0.9471 52.30  2.573s 
+convnext_base   590 94.00  44.00  53.19 0.9972  0.9001 0.0011 0.035812 0.9771 52.02  2.574s 
+convnext_base   670 94.00  40.00  57.45 0.9968  0.9402 0.0013 0.036005 1.0404 51.48  2.578s 
+convnext_base   750 94.00  40.00  57.45 0.9965  1.1620 0.0015 0.035917 1.1013 50.98  2.577s 
+convnext_base   910 94.00  36.00  61.70 0.9958  1.3717 0.0018 0.036071 1.2088 50.17  2.570s 
+convnext_base  1070 94.00  26.00  72.34 0.9952  1.3475 0.0021 0.036082 1.3041 49.51  2.581s 
+convnext_base  1090 94.00  28.00  70.21 0.9951  1.4120 0.0023 0.036267 1.3179 49.41  2.574s 
+convnext_base  1130 94.00  28.00  70.21 0.9950  1.5489 0.0023 0.036349 1.3364 49.29  2.569s 
+convnext_base  1210 94.00  26.00  72.34 0.9946  1.8027 0.0024 0.036207 1.3883 48.96  2.578s 
+convnext_base  1290 94.00  26.00  72.34 0.9943  1.4956 0.0026 0.036276 1.4310 48.69  2.574s 
+convnext_base  1450 94.00  22.00  76.60 0.9937  1.8015 0.0030 0.036142 1.5070 48.24  2.578s 
+convnext_base  1610 94.00  22.00  76.60 0.9930  2.3168 0.0034 0.036235 1.5838 47.81  2.574s 
+convnext_base  1930 94.00  16.00  82.98 0.9918  2.6514 0.0039 0.036344 1.7372 47.00  2.578s 
+convnext_base  2250 94.00  12.00  87.23 0.9906  2.5334 0.0046 0.036264 1.8560 46.43  2.565s 
+convnext_base  2570 94.00   6.00  93.62 0.9894  3.3241 0.0053 0.036300 1.9844 45.85  2.579s 
+convnext_base  2890 94.00   6.00  93.62 0.9883  2.7817 0.0058 0.036281 2.0970 45.37  2.572s 
+convnext_base  3530 94.00   0.00 100.00 0.9860  3.5504 0.0071 0.036290 2.2999 44.56  2.574s 
+      vit_b16     0 88.00  88.00   0.00 1.0000 -0.0001 0.0000 0.000000 0.0000   inf  1.957s 
+      vit_b16    10 88.00  84.00   4.55 0.9999  0.1188 0.0000 0.032332 0.1536 68.08  2.021s 
+      vit_b16    60 88.00  80.00   9.09 0.9996  0.2561 0.0001 0.037270 0.3591 60.69  2.024s 
+      vit_b16   110 88.00  74.00  15.91 0.9994  0.3486 0.0003 0.038426 0.4854 58.08  2.026s 
+      vit_b16   160 88.00  72.00  18.18 0.9991  0.4274 0.0004 0.038887 0.5818 56.50  2.020s 
+      vit_b16   210 88.00  72.00  18.18 0.9988  0.4951 0.0005 0.039375 0.6665 55.33  2.023s 
+      vit_b16   310 88.00  64.00  27.27 0.9983  0.7823 0.0008 0.039785 0.8069 53.66  2.021s 
+      vit_b16   410 88.00  64.00  27.27 0.9978  0.8661 0.0011 0.040235 0.9261 52.47  2.023s 
+      vit_b16   610 88.00  56.00  36.36 0.9967  1.3010 0.0019 0.040456 1.1248 50.78  2.020s 
+      vit_b16   810 88.00  52.00  40.91 0.9957  1.8403 0.0025 0.040505 1.2958 49.55  2.017s 
+      vit_b16  1010 88.00  52.00  40.91 0.9948  2.3359 0.0034 0.040593 1.4317 48.68  2.021s 
+      vit_b16  1410 88.00  48.00  45.45 0.9929  2.7959 0.0048 0.040745 1.6757 47.31  2.024s 
+      vit_b16  1810 88.00  34.00  61.36 0.9912  3.6417 0.0061 0.040708 1.8746 46.34  2.020s 
+      vit_b16  1830 88.00  34.00  61.36 0.9912  4.0089 0.0062 0.040872 1.8855 46.29  2.020s 
+      vit_b16  1870 88.00  36.00  59.09 0.9910  4.0277 0.0066 0.040763 1.9046 46.20  2.020s 
+      vit_b16  1950 88.00  36.00  59.09 0.9906  4.0495 0.0064 0.040896 1.9420 46.03  2.025s 
+      vit_b16  2110 88.00  26.00  70.45 0.9899  4.8391 0.0070 0.040925 2.0161 45.71  2.020s 
+      vit_b16  2130 88.00  24.00  72.73 0.9898  4.3372 0.0070 0.040849 2.0225 45.68  2.023s 
+      vit_b16  2150 88.00  22.00  75.00 0.9899  4.3828 0.0072 0.040754 2.0244 45.67  2.023s 
+      vit_b16  2170 88.00  34.00  61.36 0.9897  4.8418 0.0078 0.040653 2.0400 45.61  2.022s 
+      vit_b16  2210 88.00  20.00  77.27 0.9895  4.2598 0.0073 0.040755 2.0568 45.54  2.021s 
+      vit_b16  2230 88.00  20.00  77.27 0.9895  4.1709 0.0077 0.040743 2.0610 45.52  2.017s 
+      vit_b16  2270 88.00  20.00  77.27 0.9893  4.7940 0.0078 0.040821 2.0842 45.42  2.017s 
+      vit_b16  2350 88.00  18.00  79.55 0.9890  4.4640 0.0078 0.040901 2.1116 45.31  2.020s 
+      vit_b16  2430 88.00  22.00  75.00 0.9886  4.6782 0.0082 0.040823 2.1508 45.15  2.021s 
+      vit_b16  2590 88.00  18.00  79.55 0.9880  4.9147 0.0086 0.040786 2.2089 44.92  2.019s 
+      vit_b16  2750 88.00  18.00  79.55 0.9873  5.3965 0.0093 0.040838 2.2718 44.67  2.022s 
+      vit_b16  3070 88.00  10.00  88.64 0.9860  6.4647 0.0103 0.040870 2.3906 44.23  2.022s 
+      vit_b16  3390 88.00  12.00  86.36 0.9847  6.6084 0.0115 0.040835 2.5025 43.83  2.021s 
+      vit_b16  4030 88.00   8.00  90.91 0.9822  9.8644 0.0145 0.040775 2.7123 43.13  2.026s 
+      vit_b16  4670 88.00   8.00  90.91 0.9799  7.4294 0.0165 0.040583 2.8804 42.60  2.023s 
+      vit_b16  5670 88.00   4.00  95.45 0.9763  9.2422 0.0205 0.040655 3.1482 41.83  2.024s 
+      vit_b16  6670 88.00   4.00  95.45 0.9728  9.7001 0.0236 0.040647 3.3826 41.20  2.021s 
+      vit_b16  7670 88.00   2.00  97.73 0.9694 10.7320 0.0271 0.040701 3.5961 40.67  2.022s 
+      vit_b16  8670 88.00   2.00  97.73 0.9661 12.1709 0.0300 0.040662 3.7880 40.22  2.020s 
+      vit_b16  9670 88.00   2.00  97.73 0.9631 11.6679 0.0328 0.040700 3.9635 39.82  2.022s 
+      vit_b16 10670 88.00   2.00  97.73 0.9600 13.5344 0.0363 0.040510 4.1397 39.44  2.021s 
+      vit_b16 11670 88.00   2.00  97.73 0.9569 16.0461 0.0405 0.040396 4.3038 39.11  2.021s 
+      vit_b16 12670 88.00   0.00 100.00 0.9541 14.0847 0.0425 0.040297 4.4458 38.82  2.023s 
+
+------------------------------------------------------------------------------------------------------------------------------------------------------
+MODEL TIMING SUMMARY
+------------------------------------------------------------------------------------------------------------------------------------------------------
+
+CONVNEXT_BASE:
+  Best Result: k=3530 | ASR: 100.00% | SSIM: 0.9860
+  Metrics: LPIPS: 0.0071 | L∞: 0.036290 | L2: 2.2999 | PSNR: 44.56 dB
+  Total Model Time: 1:14:36 (4476.05s)
+  Average Time per K-value: 144.39s
+
+VIT_B16:
+  Best Result: k=12670 | ASR: 100.00% | SSIM: 0.9541
+  Metrics: LPIPS: 0.0425 | L∞: 0.040297 | L2: 4.4458 | PSNR: 38.82 dB
+  Total Model Time: 1:15:44 (4544.15s)
+  Average Time per K-value: 116.52s
+
+✓ Results exported to 'attack_results_comprehensive.csv'
+
+======================================================================================================================================================
+TOTAL EXECUTION TIME FOR ALL MODELS: 8:19:41 (29981.15s)
+======================================================================================================================================================
+
+======================================================================================================================================================
+AGGREGATE STATISTICS ACROSS ALL MODELS
+======================================================================================================================================================
+
+Attack Success Rate (ASR):
+  Mean: 58.86% | Median: 61.53%
+  Min: 0.00% | Max: 100.00%
+
+Image Quality Metrics:
+  SSIM  - Mean: 0.9906 | Median: 0.9940
+  LPIPS - Mean: 0.0070 | Median: 0.0032
+  PSNR  - Mean: inf dB | Median: 48.46 dB
+
+------------------------------------------------------------------------------------------------------------------------------------------------------
+BEST CONFIGURATIONS PER MODEL
+------------------------------------------------------------------------------------------------------------------------------------------------------
+
+CONVNEXT_BASE - Best with SSIM>0.90:
+  k=3530, ASR=100.00%, SSIM=0.9860, LPIPS=0.0071, PSNR=44.56 dB
+
+CONVNEXT_BASE - Highest Quality with ASR>50%:
+  k=550, ASR=55.32%, SSIM=0.9974, LPIPS=0.0011, PSNR=52.30 dB
+
+VIT_B16 - Best with SSIM>0.90:
+  k=12670, ASR=100.00%, SSIM=0.9541, LPIPS=0.0425, PSNR=38.82 dB
+
+VIT_B16 - Highest Quality with ASR>50%:
+  k=1810, ASR=61.36%, SSIM=0.9912, LPIPS=0.0061, PSNR=46.34 dB
+
+======================================================================================================================================================
+ABLATION STUDY SUMMARY (component impact)
+======================================================================================================================================================
+    Model             Config          CCG_used  HighFreq_used    K   ASR%   SSIM    FID   LPIPS     L∞      L2    PSNR Time/Img
+convnext_base  Full (CCG + HighFreq)    True        True       3530 100.00 0.9861  3.3797 0.0069 0.036401 2.2976 44.57  2.569s 
+convnext_base   No CCG (Random mask)   False        True       3530  89.36 0.9846  0.8993 0.0051 0.035400 2.5306 43.75  2.503s 
+convnext_base       No CCG (No mask)   False        True       3530 100.00 0.8668 23.3759 0.0900 0.038084 7.8092 33.93  2.497s 
+convnext_base No HighFreq (CCG only)    True       False       3530 100.00 0.9844  4.5832 0.0083 0.031373 2.4219 44.11  2.568s 
+convnext_base Baseline (Vanilla PGD)   False       False       3530 100.00 0.8559 31.3260 0.0991 0.031373 8.1153 33.59  2.496s 
+      vit_b16  Full (CCG + HighFreq)    True        True      12670  97.73 0.9539 16.7716 0.0436 0.040291 4.4615 38.79  2.021s 
+      vit_b16   No CCG (Random mask)   False        True      12670 100.00 0.9366  6.9520 0.0504 0.039912 5.0748 37.68  1.960s 
+      vit_b16       No CCG (No mask)   False        True      12670 100.00 0.8608 35.8593 0.1383 0.041200 8.1574 33.56  1.961s 
+      vit_b16 No HighFreq (CCG only)    True       False      12670 100.00 0.9511 19.1612 0.0464 0.031373 4.6828 38.37  2.018s 
+      vit_b16 Baseline (Vanilla PGD)   False       False      12670 100.00 0.8553 47.0523 0.1451 0.031373 8.5598 33.13  1.957s 
+
+✓ Ablation results exported to 'ablation_results.csv'
+
+======================================================================================================================================================
+SEARCH STRATEGY ABLATION SUMMARY (adaptive vs fixed-step grid search)
+======================================================================================================================================================
+    Model                   Strategy                Adaptive_used  Iterations Total_Time_s  Best_K Final_ASR% Final_SSIM
+convnext_base                 Adaptive Grid Search      True           29       4180.27     3970.0   100.00     0.9845  
+convnext_base Fixed-Step Grid Search (No Adaptive)     False           41       5911.37        NaN    85.11     0.9916  
+      vit_b16                 Adaptive Grid Search      True           41       4798.51        NaN    93.18     0.9772  
+      vit_b16 Fixed-Step Grid Search (No Adaptive)     False           41       4775.33        NaN    63.64     0.9904  
+
+✓ Search strategy ablation exported to 'search_strategy_ablation.csv'
+
+======================================================================================================================================================
+EXECUTION COMPLETE!
+======================================================================================================================================================
+
+Generated files:
+  - attack_results_comprehensive.csv
+  - results_convnext_base_ccg_comprehensive.png
+  - results_vit_b16_ccg_comprehensive.png
+  - ablation_results.csv
+  - ablation_convnext_base.png
+  - ablation_vit_b16.png
+  - search_strategy_ablation.csv
+  - search_strategy_convnext_base.png
+  - search_strategy_vit_b16.png
+

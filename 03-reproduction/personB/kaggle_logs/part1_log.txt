@@ -1,0 +1,201 @@
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+DATA = /kaggle/input/datasets/ifigotin/imagenetmini-1000/imagenet-mini/val | classes = 1000 | images = 3923 | working dir = /kaggle/working
+[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+bigframes 2.51.0 requires google-cloud-bigquery-storage<3.0.0,>=2.30.0, which is not installed.
+docker 7.2.0 requires requests>=2.26.0, but you have requests 2.25.1 which is incompatible.
+jupyterlab-server 2.28.1 requires requests>=2.31, but you have requests 2.25.1 which is incompatible.
+id 1.6.1 requires urllib3<3,>=2, but you have urllib3 1.26.20 which is incompatible.
+nilearn 0.14.1 requires requests>=2.33.0, but you have requests 2.25.1 which is incompatible.
+tuf 7.0.1 requires urllib3~=2.0, but you have urllib3 1.26.20 which is incompatible.
+ydata-profiling 4.18.4 requires requests<3,>=2.32.0, but you have requests 2.25.1 which is incompatible.
+google-colab 1.0.0 requires jupyter-server==2.20.0, but you have jupyter-server 2.12.5 which is incompatible.
+google-colab 1.0.0 requires pandas==2.2.3, but you have pandas 2.3.3 which is incompatible.
+google-colab 1.0.0 requires requests==2.32.4, but you have requests 2.25.1 which is incompatible.
+pysal 25.7 requires requests>=2.27, but you have requests 2.25.1 which is incompatible.
+moviepy 1.0.3 requires decorator<5.0,>=4.0.2, but you have decorator 5.3.1 which is incompatible.
+cudf-cu13 26.6.0 requires pyarrow<24,>=19.0.0, but you have pyarrow 26.0.1 which is incompatible.
+bigframes 2.51.0 requires requests>=2.27.1, but you have requests 2.25.1 which is incompatible.
+tweepy 4.17.0 requires requests<3,>=2.27.0, but you have requests 2.25.1 which is incompatible.
+yfinance 0.2.66 requires requests>=2.31, but you have requests 2.25.1 which is incompatible.
+blobfile 3.3.0 requires urllib3>=2, but you have urllib3 1.26.20 which is incompatible.
+sphinx 8.2.3 requires requests>=2.30.0, but you have requests 2.25.1 which is incompatible.
+google-genai 2.12.1 requires requests<3.0.0,>=2.28.1, but you have requests 2.25.1 which is incompatible.
+httpx2 2.16.0 requires idna>=3.18, but you have idna 2.10 which is incompatible.
+libpysal 4.14.1 requires requests>=2.32.0, but you have requests 2.25.1 which is incompatible.
+google-adk 2.7.1 requires requests<3,>=2.32.4, but you have requests 2.25.1 which is incompatible.[0m[31m
+[0mMon Dec  7 01:19:02 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |
+| N/A   46C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |
+| N/A   47C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+[33m327b40d[m[33m ([m[1;36mHEAD[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mmain[m[33m)[m Update README.md
+3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0] 2.11.0+cu130 0.26.0+cu130
+This run executes PART 1
+------------------------------------------------------------------------------------------------------------------------------------------------------
+MODEL TIMING SUMMARY
+------------------------------------------------------------------------------------------------------------------------------------------------------
+
+CONVNEXT_BASE:
+  Best Result: k=3960 | ASR: 100.00% | SSIM: 0.9846
+  Metrics: LPIPS: 0.0080 | L∞: 0.036360 | L2: 2.4195 | PSNR: 44.12 dB
+  Total Model Time: 1:14:35 (4475.99s)
+  Average Time per K-value: 144.39s
+
+VIT_B16:
+  Best Result: k=14450 | ASR: 100.00% | SSIM: 0.9484
+  Metrics: LPIPS: 0.0484 | L∞: 0.040146 | L2: 4.7131 | PSNR: 38.32 dB
+  Total Model Time: 1:19:54 (4794.68s)
+  Average Time per K-value: 116.94s
+
+✓ Results exported to 'attack_results_comprehensive.csv'
+
+======================================================================================================================================================
+TOTAL EXECUTION TIME FOR ALL MODELS: 2:34:40 (9280.24s)
+======================================================================================================================================================
+
+======================================================================================================================================================
+AGGREGATE STATISTICS ACROSS ALL MODELS
+======================================================================================================================================================
+
+Attack Success Rate (ASR):
+  Mean: 60.90% | Median: 67.05%
+  Min: 0.00% | Max: 100.00%
+
+Image Quality Metrics:
+  SSIM  - Mean: 0.9888 | Median: 0.9933
+  LPIPS - Mean: 0.0087 | Median: 0.0036
+  PSNR  - Mean: inf dB | Median: 47.79 dB
+
+------------------------------------------------------------------------------------------------------------------------------------------------------
+BEST CONFIGURATIONS PER MODEL
+------------------------------------------------------------------------------------------------------------------------------------------------------
+
+CONVNEXT_BASE - Best with SSIM>0.90:
+  k=3960, ASR=100.00%, SSIM=0.9846, LPIPS=0.0080, PSNR=44.12 dB
+
+CONVNEXT_BASE - Highest Quality with ASR>50%:
+  k=510, ASR=51.06%, SSIM=0.9976, LPIPS=0.0009, PSNR=52.65 dB
+
+VIT_B16 - Best with SSIM>0.90:
+  k=14450, ASR=100.00%, SSIM=0.9484, LPIPS=0.0484, PSNR=38.32 dB
+
+VIT_B16 - Highest Quality with ASR>50%:
+  k=1910, ASR=61.36%, SSIM=0.9908, LPIPS=0.0066, PSNR=46.13 dB
+
+======================================================================================================================================================
+EXECUTION COMPLETE!
+======================================================================================================================================================
+
+Generated files:
+  - attack_results_comprehensive.csv
+  - results_convnext_base_ccg_comprehensive.png
+  - results_vit_b16_ccg_comprehensive.png
+
+  Average Time per K-value: 116.52s
+
+✓ Results exported to 'attack_results_comprehensive.csv'
+
+======================================================================================================================================================
+TOTAL EXECUTION TIME FOR ALL MODELS: 8:19:41 (29981.15s)
+======================================================================================================================================================
+
+======================================================================================================================================================
+AGGREGATE STATISTICS ACROSS ALL MODELS
+======================================================================================================================================================
+
+Attack Success Rate (ASR):
+  Mean: 58.86% | Median: 61.53%
+  Min: 0.00% | Max: 100.00%
+
+Image Quality Metrics:
+  SSIM  - Mean: 0.9906 | Median: 0.9940
+  LPIPS - Mean: 0.0070 | Median: 0.0032
+  PSNR  - Mean: inf dB | Median: 48.46 dB
+
+------------------------------------------------------------------------------------------------------------------------------------------------------
+BEST CONFIGURATIONS PER MODEL
+------------------------------------------------------------------------------------------------------------------------------------------------------
+
+CONVNEXT_BASE - Best with SSIM>0.90:
+  k=3530, ASR=100.00%, SSIM=0.9860, LPIPS=0.0071, PSNR=44.56 dB
+
+CONVNEXT_BASE - Highest Quality with ASR>50%:
+  k=550, ASR=55.32%, SSIM=0.9974, LPIPS=0.0011, PSNR=52.30 dB
+
+VIT_B16 - Best with SSIM>0.90:
+  k=12670, ASR=100.00%, SSIM=0.9541, LPIPS=0.0425, PSNR=38.82 dB
+
+VIT_B16 - Highest Quality with ASR>50%:
+  k=1810, ASR=61.36%, SSIM=0.9912, LPIPS=0.0061, PSNR=46.34 dB
+
+======================================================================================================================================================
+ABLATION STUDY SUMMARY (component impact)
+======================================================================================================================================================
+    Model             Config          CCG_used  HighFreq_used    K   ASR%   SSIM    FID   LPIPS     L∞      L2    PSNR Time/Img
+convnext_base  Full (CCG + HighFreq)    True        True       3530 100.00 0.9861  3.3797 0.0069 0.036401 2.2976 44.57  2.569s 
+convnext_base   No CCG (Random mask)   False        True       3530  89.36 0.9846  0.8993 0.0051 0.035400 2.5306 43.75  2.503s 
+convnext_base       No CCG (No mask)   False        True       3530 100.00 0.8668 23.3759 0.0900 0.038084 7.8092 33.93  2.497s 
+convnext_base No HighFreq (CCG only)    True       False       3530 100.00 0.9844  4.5832 0.0083 0.031373 2.4219 44.11  2.568s 
+convnext_base Baseline (Vanilla PGD)   False       False       3530 100.00 0.8559 31.3260 0.0991 0.031373 8.1153 33.59  2.496s 
+      vit_b16  Full (CCG + HighFreq)    True        True      12670  97.73 0.9539 16.7716 0.0436 0.040291 4.4615 38.79  2.021s 
+      vit_b16   No CCG (Random mask)   False        True      12670 100.00 0.9366  6.9520 0.0504 0.039912 5.0748 37.68  1.960s 
+      vit_b16       No CCG (No mask)   False        True      12670 100.00 0.8608 35.8593 0.1383 0.041200 8.1574 33.56  1.961s 
+      vit_b16 No HighFreq (CCG only)    True       False      12670 100.00 0.9511 19.1612 0.0464 0.031373 4.6828 38.37  2.018s 
+      vit_b16 Baseline (Vanilla PGD)   False       False      12670 100.00 0.8553 47.0523 0.1451 0.031373 8.5598 33.13  1.957s 
+
+✓ Ablation results exported to 'ablation_results.csv'
+
+======================================================================================================================================================
+SEARCH STRATEGY ABLATION SUMMARY (adaptive vs fixed-step grid search)
+======================================================================================================================================================
+    Model                   Strategy                Adaptive_used  Iterations Total_Time_s  Best_K Final_ASR% Final_SSIM
+convnext_base                 Adaptive Grid Search      True           29       4180.27     3970.0   100.00     0.9845  
+convnext_base Fixed-Step Grid Search (No Adaptive)     False           41       5911.37        NaN    85.11     0.9916  
+      vit_b16                 Adaptive Grid Search      True           41       4798.51        NaN    93.18     0.9772  
+      vit_b16 Fixed-Step Grid Search (No Adaptive)     False           41       4775.33        NaN    63.64     0.9904  
+
+✓ Search strategy ablation exported to 'search_strategy_ablation.csv'
+
+======================================================================================================================================================
+EXECUTION COMPLETE!
+======================================================================================================================================================
+
+Generated files:
+  - attack_results_comprehensive.csv
+  - results_convnext_base_ccg_comprehensive.png
+  - results_vit_b16_ccg_comprehensive.png
+  - ablation_results.csv
+  - ablation_convnext_base.png
+  - ablation_vit_b16.png
+  - search_strategy_ablation.csv
+  - search_strategy_convnext_base.png
+  - search_strategy_vit_b16.png
+
