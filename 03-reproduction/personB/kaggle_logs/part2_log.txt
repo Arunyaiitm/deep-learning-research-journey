@@ -1,0 +1,1566 @@
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+DATA = /kaggle/input/imagenetmini-1000/imagenet-mini/val | classes = 1000 | images = 3923 | working dir = /kaggle/working
+[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+bigframes 2.51.0 requires google-cloud-bigquery-storage<3.0.0,>=2.30.0, which is not installed.
+docker 7.2.0 requires requests>=2.26.0, but you have requests 2.25.1 which is incompatible.
+jupyterlab-server 2.28.1 requires requests>=2.31, but you have requests 2.25.1 which is incompatible.
+id 1.6.1 requires urllib3<3,>=2, but you have urllib3 1.26.20 which is incompatible.
+nilearn 0.14.1 requires requests>=2.33.0, but you have requests 2.25.1 which is incompatible.
+tuf 7.0.1 requires urllib3~=2.0, but you have urllib3 1.26.20 which is incompatible.
+ydata-profiling 4.18.4 requires requests<3,>=2.32.0, but you have requests 2.25.1 which is incompatible.
+google-colab 1.0.0 requires jupyter-server==2.20.0, but you have jupyter-server 2.12.5 which is incompatible.
+google-colab 1.0.0 requires pandas==2.2.3, but you have pandas 2.3.3 which is incompatible.
+google-colab 1.0.0 requires requests==2.32.4, but you have requests 2.25.1 which is incompatible.
+pysal 25.7 requires requests>=2.27, but you have requests 2.25.1 which is incompatible.
+moviepy 1.0.3 requires decorator<5.0,>=4.0.2, but you have decorator 5.3.1 which is incompatible.
+cudf-cu13 26.6.0 requires pyarrow<24,>=19.0.0, but you have pyarrow 26.0.1 which is incompatible.
+bigframes 2.51.0 requires requests>=2.27.1, but you have requests 2.25.1 which is incompatible.
+tweepy 4.17.0 requires requests<3,>=2.27.0, but you have requests 2.25.1 which is incompatible.
+yfinance 0.2.66 requires requests>=2.31, but you have requests 2.25.1 which is incompatible.
+blobfile 3.3.0 requires urllib3>=2, but you have urllib3 1.26.20 which is incompatible.
+sphinx 8.2.3 requires requests>=2.30.0, but you have requests 2.25.1 which is incompatible.
+google-genai 2.12.1 requires requests<3.0.0,>=2.28.1, but you have requests 2.25.1 which is incompatible.
+httpx2 2.16.0 requires idna>=3.18, but you have idna 2.10 which is incompatible.
+libpysal 4.14.1 requires requests>=2.32.0, but you have requests 2.25.1 which is incompatible.
+google-adk 2.7.1 requires requests<3,>=2.32.4, but you have requests 2.25.1 which is incompatible.[0m[31m
+[0mSun Dec  6 20:53:59 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |
+| N/A   48C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |
+| N/A   47C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+[33m327b40d[m[33m ([m[1;36mHEAD[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mmain[m[33m)[m Update README.md
+3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0] 2.11.0+cu130 0.26.0+cu130
+This run executes PART 2
+Writing cocogen_repro/core.py
+Writing cocogen_repro/run.py
+Writing cocogen_repro/baselines.py
+Writing k1_official_protocol.json
+Writing k2_corrected_main.json
+Writing k3_ablations.json
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Downloading: "https://download.pytorch.org/models/alexnet-owt-7be5be79.pth" to /root/.cache/torch/hub/checkpoints/alexnet-owt-7be5be79.pth
+  0%|                                                | 0.00/233M [00:00<?, ?B/s]  4%|█▋                                      | 10.0M/233M [00:00<00:02, 105MB/s] 15%|█████▊                                  | 34.1M/233M [00:00<00:01, 192MB/s] 25%|█████████▉                              | 58.0M/233M [00:00<00:00, 218MB/s] 35%|██████████████                          | 81.9M/233M [00:00<00:00, 231MB/s] 45%|██████████████████▌                      | 106M/233M [00:00<00:00, 238MB/s] 55%|██████████████████████▋                  | 129M/233M [00:00<00:00, 239MB/s] 65%|██████████████████████████▋              | 152M/233M [00:00<00:00, 240MB/s] 75%|██████████████████████████████▊          | 175M/233M [00:00<00:00, 240MB/s] 85%|██████████████████████████████████▊      | 198M/233M [00:00<00:00, 236MB/s] 95%|███████████████████████████████████████  | 222M/233M [00:01<00:00, 240MB/s]100%|█████████████████████████████████████████| 233M/233M [00:01<00:00, 232MB/s]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Downloading: "https://huggingface.co/chaofengc/IQA-PyTorch-Weights/resolve/main/musiq_koniq_ckpt-e95806b9.pth" to /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+
+  0%|                                                | 0.00/104M [00:00<?, ?B/s]  0%|                                         | 128k/104M [00:00<12:43, 142kB/s] 17%|██████▊                                | 18.1M/104M [00:01<00:03, 25.4MB/s] 35%|█████████████▌                         | 35.9M/104M [00:01<00:01, 51.3MB/s] 52%|████████████████████▏                  | 53.8M/104M [00:01<00:00, 76.7MB/s] 69%|██████████████████████████▊            | 71.2M/104M [00:01<00:00, 99.1MB/s] 86%|██████████████████████████████████▌     | 89.4M/104M [00:01<00:00, 120MB/s]100%|████████████████████████████████████████| 104M/104M [00:01<00:00, 72.2MB/s]
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+Downloading: "https://github.com/toshas/torch-fidelity/releases/download/v0.2.0/weights-inception-2015-12-05-6726825d.pth" to /root/.cache/torch/hub/checkpoints/weights-inception-2015-12-05-6726825d.pth
+  0%|                                               | 0.00/91.2M [00:00<?, ?B/s]  9%|███▍                                  | 8.12M/91.2M [00:00<00:01, 85.1MB/s] 43%|████████████████▉                      | 39.5M/91.2M [00:00<00:00, 228MB/s] 71%|███████████████████████████▋           | 64.8M/91.2M [00:00<00:00, 245MB/s] 99%|██████████████████████████████████████▌| 90.1M/91.2M [00:00<00:00, 252MB/s]100%|███████████████████████████████████████| 91.2M/91.2M [00:00<00:00, 236MB/s]
+Downloading: "https://download.pytorch.org/models/convnext_base-6075fbad.pth" to /root/.cache/torch/hub/checkpoints/convnext_base-6075fbad.pth
+  0%|                                                | 0.00/338M [00:00<?, ?B/s]  2%|▊                                      | 6.88M/338M [00:00<00:04, 71.9MB/s]  7%|██▉                                     | 25.0M/338M [00:00<00:02, 141MB/s] 14%|█████▍                                  | 45.9M/338M [00:00<00:01, 176MB/s] 20%|███████▉                                | 67.0M/338M [00:00<00:01, 193MB/s] 26%|██████████▍                             | 88.5M/338M [00:00<00:01, 205MB/s] 32%|█████████████▏                           | 109M/338M [00:00<00:01, 209MB/s] 38%|███████████████▊                         | 130M/338M [00:00<00:01, 211MB/s] 44%|██████████████████▏                      | 150M/338M [00:00<00:00, 212MB/s] 51%|████████████████████▋                    | 171M/338M [00:00<00:00, 212MB/s] 57%|███████████████████████▎                 | 192M/338M [00:01<00:00, 215MB/s] 63%|█████████████████████████▊               | 213M/338M [00:01<00:00, 217MB/s] 69%|████████████████████████████▍            | 234M/338M [00:01<00:00, 218MB/s] 75%|██████████████████████████████▉          | 255M/338M [00:01<00:00, 218MB/s] 82%|█████████████████████████████████▍       | 276M/338M [00:01<00:00, 218MB/s] 88%|████████████████████████████████████     | 298M/338M [00:01<00:00, 221MB/s] 94%|██████████████████████████████████████▋  | 319M/338M [00:01<00:00, 219MB/s]100%|█████████████████████████████████████████| 338M/338M [00:01<00:00, 209MB/s]
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 32/1000  7s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 64/1000  9s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 96/1000  11s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 128/1000  13s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 160/1000  15s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 192/1000  17s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 224/1000  19s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 256/1000  21s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 288/1000  23s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 320/1000  25s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 352/1000  27s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 384/1000  29s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 416/1000  31s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 448/1000  33s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 480/1000  35s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 512/1000  37s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 544/1000  39s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 576/1000  41s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 608/1000  43s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 640/1000  45s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 672/1000  47s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 704/1000  49s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 736/1000  51s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 768/1000  53s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 800/1000  55s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 832/1000  57s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 864/1000  59s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 896/1000  62s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 928/1000  64s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 960/1000  66s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 992/1000  68s
+clean_raw01__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 1000/1000  69s
+DONE {"n_images": 1000, "n_clean_correct": 838, "clean_acc": 83.8, "asr": 0.0, "asr_8bit": 0.0, "psnr": NaN, "ssim": 1.0, "linf255": 0.0, "l2": 0.0, "l0_pix_any": 0.0, "l0_pix_8bit": 0.0, "l0_entries_any": 0.0, "lpips": 0.0, "musiq": 55.1761, "fid": -0.0, "id": "clean_raw01", "attack": "clean", "normalize": false, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 1000, "cfg": {}, "seconds": 68.7908, "sec_per_img": 0.0688}
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 32/1000  37s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 64/1000  73s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 96/1000  108s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 128/1000  144s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 160/1000  179s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 192/1000  215s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 224/1000  251s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 256/1000  287s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 288/1000  323s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 320/1000  358s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 352/1000  394s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 384/1000  430s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 416/1000  466s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 448/1000  502s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 480/1000  537s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 512/1000  573s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 544/1000  609s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 576/1000  645s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 608/1000  681s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 640/1000  717s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 672/1000  753s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 704/1000  788s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 736/1000  824s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 768/1000  860s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 800/1000  896s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 832/1000  932s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 864/1000  968s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 896/1000  1004s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 928/1000  1040s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 960/1000  1075s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 992/1000  1111s
+repo_raw01_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 1000/1000  1121s
+DONE {"n_images": 1000, "n_clean_correct": 838, "clean_acc": 83.8, "asr": 60.3819, "asr_8bit": 60.5012, "psnr": 49.6268, "ssim": 0.9958, "linf255": 9.2832, "l2": 1.2855, "l0_pix_any": 50118.5692, "l0_pix_8bit": 2142.5525, "l0_entries_any": 148908.8974, "lpips": 0.0015, "musiq": 54.7235, "fid": 2.1971, "id": "repo_raw01_k1000", "attack": "repo", "normalize": false, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 1000, "cfg": {"k": 1000}, "seconds": 1120.94, "sec_per_img": 1.1209}
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 32/1000  36s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 64/1000  71s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 96/1000  107s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 128/1000  143s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 160/1000  179s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 192/1000  215s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 224/1000  251s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 256/1000  286s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 288/1000  322s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 320/1000  358s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 352/1000  394s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 384/1000  429s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 416/1000  465s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 448/1000  501s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 480/1000  537s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 512/1000  572s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 544/1000  608s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 576/1000  644s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 608/1000  680s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 640/1000  716s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 672/1000  752s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 704/1000  787s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 736/1000  823s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 768/1000  859s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 800/1000  895s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 832/1000  931s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 864/1000  967s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 896/1000  1002s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 928/1000  1038s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 960/1000  1074s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 992/1000  1110s
+repo_raw01_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 1000/1000  1119s
+DONE {"n_images": 1000, "n_clean_correct": 838, "clean_acc": 83.8, "asr": 88.3055, "asr_8bit": 88.7828, "psnr": 46.631, "ssim": 0.992, "linf255": 9.3606, "l2": 1.8131, "l0_pix_any": 50113.7721, "l0_pix_8bit": 3924.8043, "l0_entries_any": 149225.3496, "lpips": 0.0034, "musiq": 54.3476, "fid": 3.7066, "id": "repo_raw01_k2040", "attack": "repo", "normalize": false, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 1000, "cfg": {"k": 2040}, "seconds": 1119.384, "sec_per_img": 1.1194}
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 32/1000  36s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 64/1000  72s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 96/1000  107s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 128/1000  143s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 160/1000  179s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 192/1000  215s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 224/1000  250s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 256/1000  286s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 288/1000  322s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 320/1000  358s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 352/1000  394s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 384/1000  430s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 416/1000  465s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 448/1000  501s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 480/1000  537s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 512/1000  572s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 544/1000  608s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 576/1000  644s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 608/1000  680s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 640/1000  716s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 672/1000  752s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 704/1000  787s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 736/1000  823s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 768/1000  859s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 800/1000  895s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 832/1000  931s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 864/1000  966s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 896/1000  1002s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 928/1000  1038s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 960/1000  1074s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 992/1000  1109s
+repo_raw01_k3000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 1000/1000  1119s
+DONE {"n_images": 1000, "n_clean_correct": 838, "clean_acc": 83.8, "asr": 97.0167, "asr_8bit": 97.0167, "psnr": 45.0566, "ssim": 0.9888, "linf255": 9.3626, "l2": 2.1723, "l0_pix_any": 50113.4678, "l0_pix_8bit": 5337.3831, "l0_entries_any": 149346.6778, "lpips": 0.0051, "musiq": 54.056, "fid": 4.8267, "id": "repo_raw01_k3000", "attack": "repo", "normalize": false, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 1000, "cfg": {"k": 3000}, "seconds": 1119.0264, "sec_per_img": 1.119}
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 32/1000  36s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 64/1000  72s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 96/1000  107s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 128/1000  143s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 160/1000  179s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 192/1000  215s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 224/1000  250s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 256/1000  286s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 288/1000  322s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 320/1000  358s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 352/1000  394s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 384/1000  429s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 416/1000  465s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 448/1000  501s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 480/1000  537s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 512/1000  572s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 544/1000  608s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 576/1000  644s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 608/1000  680s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 640/1000  715s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 672/1000  751s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 704/1000  787s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 736/1000  823s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 768/1000  859s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 800/1000  894s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 832/1000  930s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 864/1000  966s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 896/1000  1002s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 928/1000  1037s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 960/1000  1073s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 992/1000  1109s
+repo_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 1000/1000  1119s
+DONE {"n_images": 1000, "n_clean_correct": 838, "clean_acc": 83.8, "asr": 99.7613, "asr_8bit": 99.7613, "psnr": 43.6073, "ssim": 0.9847, "linf255": 9.3356, "l2": 2.5655, "l0_pix_any": 50108.3556, "l0_pix_8bit": 7125.2076, "l0_entries_any": 149433.6062, "lpips": 0.0074, "musiq": 53.7232, "fid": 6.2587, "id": "repo_raw01_k4310", "attack": "repo", "normalize": false, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 1000, "cfg": {"k": 4310}, "seconds": 1118.5531, "sec_per_img": 1.1186}
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 32/1000  36s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 64/1000  72s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 96/1000  107s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 128/1000  143s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 160/1000  179s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 192/1000  215s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 224/1000  251s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 256/1000  286s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 288/1000  322s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 320/1000  358s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 352/1000  394s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 384/1000  429s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 416/1000  465s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 448/1000  501s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 480/1000  537s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 512/1000  573s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 544/1000  609s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 576/1000  644s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 608/1000  680s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 640/1000  716s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 672/1000  752s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 704/1000  788s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 736/1000  823s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 768/1000  859s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 800/1000  895s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 832/1000  931s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 864/1000  967s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 896/1000  1002s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 928/1000  1038s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 960/1000  1074s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 992/1000  1110s
+repo_raw01_k6000__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 1000/1000  1119s
+DONE {"n_images": 1000, "n_clean_correct": 838, "clean_acc": 83.8, "asr": 100.0, "asr_8bit": 100.0, "psnr": 42.292, "ssim": 0.9797, "linf255": 9.3433, "l2": 2.984, "l0_pix_any": 50101.7255, "l0_pix_8bit": 9307.2959, "l0_entries_any": 149504.6301, "lpips": 0.0104, "musiq": 53.4369, "fid": 7.7733, "id": "repo_raw01_k6000", "attack": "repo", "normalize": false, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 1000, "cfg": {"k": 6000}, "seconds": 1119.222, "sec_per_img": 1.1192}
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 32/1000  35s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 64/1000  71s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 96/1000  107s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 128/1000  143s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 160/1000  179s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 192/1000  214s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 224/1000  250s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 256/1000  286s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 288/1000  322s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 320/1000  358s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 352/1000  393s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 384/1000  429s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 416/1000  465s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 448/1000  500s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 480/1000  536s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 512/1000  572s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 544/1000  608s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 576/1000  644s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 608/1000  679s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 640/1000  715s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 672/1000  751s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 704/1000  787s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 736/1000  823s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 768/1000  859s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 800/1000  894s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 832/1000  930s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 864/1000  966s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 896/1000  1002s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 928/1000  1037s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 960/1000  1073s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 992/1000  1109s
+repo_raw01_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 1000/1000  1119s
+DONE {"n_images": 1000, "n_clean_correct": 838, "clean_acc": 83.8, "asr": 100.0, "asr_8bit": 100.0, "psnr": 40.3932, "ssim": 0.9698, "linf255": 9.3341, "l2": 3.7119, "l0_pix_any": 50094.4284, "l0_pix_8bit": 13759.4212, "l0_entries_any": 149581.469, "lpips": 0.0165, "musiq": 52.6922, "fid": 10.936, "id": "repo_raw01_k9700", "attack": "repo", "normalize": false, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 1000, "cfg": {"k": 9700}, "seconds": 1118.6729, "sec_per_img": 1.1187}
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 32/1000  35s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 64/1000  71s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 96/1000  107s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 128/1000  143s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 160/1000  179s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 192/1000  214s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 224/1000  250s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 256/1000  286s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 288/1000  322s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 320/1000  357s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 352/1000  393s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 384/1000  429s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 416/1000  465s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 448/1000  500s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 480/1000  536s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 512/1000  572s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 544/1000  608s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 576/1000  644s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 608/1000  680s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 640/1000  715s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 672/1000  751s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 704/1000  787s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 736/1000  823s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 768/1000  858s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 800/1000  894s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 832/1000  930s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 864/1000  966s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 896/1000  1001s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 928/1000  1037s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 960/1000  1073s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 992/1000  1109s
+paperraw_raw01_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n1000: 1000/1000  1118s
+DONE {"n_images": 1000, "n_clean_correct": 838, "clean_acc": 83.8, "asr": 4.4153, "asr_8bit": 0.2387, "psnr": 83.8671, "ssim": 1.0, "linf255": 0.5068, "l2": 0.0255, "l0_pix_any": 48859.8652, "l0_pix_8bit": 3.2458, "l0_entries_any": 118871.8711, "lpips": 0.0, "musiq": 55.1781, "fid": 0.3687, "id": "paperraw_raw01_k4310", "attack": "paper", "normalize": false, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 1000, "cfg": {"k": 4310, "step": "raw"}, "seconds": 1118.3368, "sec_per_img": 1.1183}
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+Downloading: "https://download.pytorch.org/models/vit_b_16-c867db91.pth" to /root/.cache/torch/hub/checkpoints/vit_b_16-c867db91.pth
+  0%|                                                | 0.00/330M [00:00<?, ?B/s]  3%|█                                      | 9.38M/330M [00:00<00:03, 97.8MB/s] 10%|████                                    | 33.2M/330M [00:00<00:01, 187MB/s] 17%|██████▉                                 | 56.9M/330M [00:00<00:01, 214MB/s] 24%|█████████▋                              | 80.5M/330M [00:00<00:01, 227MB/s] 31%|████████████▉                            | 104M/330M [00:00<00:01, 234MB/s] 39%|███████████████▉                         | 128M/330M [00:00<00:00, 240MB/s] 46%|██████████████████▉                      | 152M/330M [00:00<00:00, 243MB/s] 53%|█████████████████████▊                   | 175M/330M [00:00<00:00, 243MB/s] 60%|████████████████████████▋                | 199M/330M [00:00<00:00, 245MB/s] 67%|███████████████████████████▋             | 223M/330M [00:01<00:00, 246MB/s] 75%|██████████████████████████████▌          | 246M/330M [00:01<00:00, 245MB/s] 82%|█████████████████████████████████▌       | 270M/330M [00:01<00:00, 247MB/s] 89%|████████████████████████████████████▍    | 294M/330M [00:01<00:00, 247MB/s] 96%|███████████████████████████████████████▍ | 318M/330M [00:01<00:00, 249MB/s]100%|█████████████████████████████████████████| 330M/330M [00:01<00:00, 238MB/s]
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 32/1000  2s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 64/1000  5s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 96/1000  7s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 128/1000  9s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 160/1000  11s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 192/1000  13s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 224/1000  16s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 256/1000  18s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 288/1000  20s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 320/1000  22s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 352/1000  25s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 384/1000  27s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 416/1000  30s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 448/1000  32s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 480/1000  34s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 512/1000  37s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 544/1000  39s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 576/1000  42s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 608/1000  44s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 640/1000  46s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 672/1000  49s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 704/1000  51s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 736/1000  54s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 768/1000  56s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 800/1000  58s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 832/1000  61s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 864/1000  63s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 896/1000  65s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 928/1000  68s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 960/1000  70s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 992/1000  72s
+clean_raw01__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 1000/1000  73s
+DONE {"n_images": 1000, "n_clean_correct": 802, "clean_acc": 80.2, "asr": 0.0, "asr_8bit": 0.0, "psnr": NaN, "ssim": 1.0, "linf255": 0.0, "l2": 0.0, "l0_pix_any": 0.0, "l0_pix_8bit": 0.0, "l0_entries_any": 0.0, "lpips": 0.0, "musiq": 55.3445, "fid": -0.0, "id": "clean_raw01", "attack": "clean", "normalize": false, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 1000, "cfg": {}, "seconds": 72.9744, "sec_per_img": 0.073}
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 32/1000  44s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 64/1000  89s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 96/1000  134s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 128/1000  180s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 160/1000  225s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 192/1000  270s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 224/1000  315s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 256/1000  359s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 288/1000  404s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 320/1000  450s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 352/1000  495s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 384/1000  540s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 416/1000  585s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 448/1000  630s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 480/1000  675s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 512/1000  720s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 544/1000  765s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 576/1000  810s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 608/1000  855s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 640/1000  900s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 672/1000  945s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 704/1000  990s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 736/1000  1035s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 768/1000  1080s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 800/1000  1125s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 832/1000  1170s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 864/1000  1215s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 896/1000  1260s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 928/1000  1305s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 960/1000  1350s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 992/1000  1395s
+repo_raw01_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 1000/1000  1416s
+DONE {"n_images": 1000, "n_clean_correct": 802, "clean_acc": 80.2, "asr": 43.3915, "asr_8bit": 43.3915, "psnr": 48.6701, "ssim": 0.9952, "linf255": 10.355, "l2": 1.4336, "l0_pix_any": 50122.0012, "l0_pix_8bit": 3657.8778, "l0_entries_any": 149365.0012, "lpips": 0.0027, "musiq": 54.8404, "fid": 2.0975, "id": "repo_raw01_k1000", "attack": "repo", "normalize": false, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 1000, "cfg": {"k": 1000}, "seconds": 1416.2653, "sec_per_img": 1.4163}
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 32/1000  45s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 64/1000  90s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 96/1000  135s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 128/1000  180s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 160/1000  225s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 192/1000  270s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 224/1000  315s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 256/1000  360s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 288/1000  405s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 320/1000  450s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 352/1000  495s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 384/1000  540s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 416/1000  585s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 448/1000  630s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 480/1000  675s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 512/1000  720s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 544/1000  765s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 576/1000  810s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 608/1000  855s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 640/1000  900s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 672/1000  945s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 704/1000  990s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 736/1000  1035s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 768/1000  1080s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 800/1000  1125s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 832/1000  1171s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 864/1000  1216s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 896/1000  1261s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 928/1000  1306s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 960/1000  1350s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 992/1000  1395s
+repo_raw01_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 1000/1000  1416s
+DONE {"n_images": 1000, "n_clean_correct": 802, "clean_acc": 80.2, "asr": 63.3416, "asr_8bit": 63.217, "psnr": 45.6958, "ssim": 0.9909, "linf255": 10.4124, "l2": 2.0191, "l0_pix_any": 50118.3379, "l0_pix_8bit": 6757.4302, "l0_entries_any": 149534.4601, "lpips": 0.0058, "musiq": 54.51, "fid": 3.6306, "id": "repo_raw01_k2040", "attack": "repo", "normalize": false, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 1000, "cfg": {"k": 2040}, "seconds": 1416.2713, "sec_per_img": 1.4163}
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 32/1000  45s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 64/1000  90s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 96/1000  135s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 128/1000  179s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 160/1000  224s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 192/1000  269s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 224/1000  314s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 256/1000  359s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 288/1000  404s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 320/1000  449s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 352/1000  494s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 384/1000  539s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 416/1000  584s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 448/1000  629s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 480/1000  674s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 512/1000  719s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 544/1000  764s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 576/1000  809s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 608/1000  854s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 640/1000  899s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 672/1000  944s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 704/1000  989s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 736/1000  1034s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 768/1000  1079s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 800/1000  1124s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 832/1000  1170s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 864/1000  1215s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 896/1000  1260s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 928/1000  1305s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 960/1000  1350s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 992/1000  1395s
+repo_raw01_k3000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 1000/1000  1416s
+DONE {"n_images": 1000, "n_clean_correct": 802, "clean_acc": 80.2, "asr": 76.1845, "asr_8bit": 76.1845, "psnr": 44.1428, "ssim": 0.9873, "linf255": 10.426, "l2": 2.414, "l0_pix_any": 50116.2893, "l0_pix_8bit": 9226.3279, "l0_entries_any": 149597.5711, "lpips": 0.0087, "musiq": 54.1895, "fid": 4.7014, "id": "repo_raw01_k3000", "attack": "repo", "normalize": false, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 1000, "cfg": {"k": 3000}, "seconds": 1415.6652, "sec_per_img": 1.4157}
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 32/1000  45s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 64/1000  90s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 96/1000  135s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 128/1000  180s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 160/1000  225s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 192/1000  270s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 224/1000  315s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 256/1000  360s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 288/1000  405s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 320/1000  450s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 352/1000  495s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 384/1000  540s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 416/1000  585s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 448/1000  630s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 480/1000  675s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 512/1000  720s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 544/1000  765s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 576/1000  810s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 608/1000  855s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 640/1000  900s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 672/1000  945s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 704/1000  990s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 736/1000  1035s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 768/1000  1080s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 800/1000  1125s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 832/1000  1170s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 864/1000  1215s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 896/1000  1260s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 928/1000  1305s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 960/1000  1350s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 992/1000  1395s
+repo_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 1000/1000  1416s
+DONE {"n_images": 1000, "n_clean_correct": 802, "clean_acc": 80.2, "asr": 87.7805, "asr_8bit": 87.7805, "psnr": 42.6869, "ssim": 0.9828, "linf255": 10.4386, "l2": 2.8532, "l0_pix_any": 50115.116, "l0_pix_8bit": 12211.5262, "l0_entries_any": 149643.1209, "lpips": 0.0126, "musiq": 53.8693, "fid": 5.8986, "id": "repo_raw01_k4310", "attack": "repo", "normalize": false, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 1000, "cfg": {"k": 4310}, "seconds": 1416.2586, "sec_per_img": 1.4163}
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 32/1000  45s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 64/1000  90s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 96/1000  135s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 128/1000  180s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 160/1000  225s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 192/1000  270s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 224/1000  315s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 256/1000  360s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 288/1000  405s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 320/1000  450s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 352/1000  495s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 384/1000  540s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 416/1000  585s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 448/1000  630s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 480/1000  675s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 512/1000  720s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 544/1000  766s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 576/1000  811s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 608/1000  856s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 640/1000  901s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 672/1000  945s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 704/1000  990s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 736/1000  1035s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 768/1000  1080s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 800/1000  1125s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 832/1000  1170s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 864/1000  1215s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 896/1000  1260s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 928/1000  1305s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 960/1000  1349s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 992/1000  1394s
+repo_raw01_k6000__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 1000/1000  1415s
+DONE {"n_images": 1000, "n_clean_correct": 802, "clean_acc": 80.2, "asr": 95.2618, "asr_8bit": 95.3865, "psnr": 41.3946, "ssim": 0.9774, "linf255": 10.4156, "l2": 3.3094, "l0_pix_any": 50111.1222, "l0_pix_8bit": 15570.1272, "l0_entries_any": 149674.9501, "lpips": 0.0174, "musiq": 53.5184, "fid": 7.3283, "id": "repo_raw01_k6000", "attack": "repo", "normalize": false, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 1000, "cfg": {"k": 6000}, "seconds": 1415.04, "sec_per_img": 1.415}
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 32/1000  45s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 64/1000  90s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 96/1000  135s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 128/1000  180s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 160/1000  225s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 192/1000  270s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 224/1000  315s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 256/1000  360s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 288/1000  405s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 320/1000  450s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 352/1000  495s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 384/1000  540s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 416/1000  585s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 448/1000  630s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 480/1000  675s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 512/1000  720s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 544/1000  765s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 576/1000  810s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 608/1000  855s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 640/1000  900s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 672/1000  945s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 704/1000  990s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 736/1000  1035s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 768/1000  1080s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 800/1000  1125s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 832/1000  1170s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 864/1000  1215s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 896/1000  1260s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 928/1000  1305s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 960/1000  1350s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 992/1000  1396s
+repo_raw01_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 1000/1000  1416s
+DONE {"n_images": 1000, "n_clean_correct": 802, "clean_acc": 80.2, "asr": 98.2544, "asr_8bit": 98.2544, "psnr": 39.6091, "ssim": 0.9673, "linf255": 10.3572, "l2": 4.0629, "l0_pix_any": 50104.7182, "l0_pix_8bit": 21514.3778, "l0_entries_any": 149702.1322, "lpips": 0.0268, "musiq": 52.8721, "fid": 9.8162, "id": "repo_raw01_k9700", "attack": "repo", "normalize": false, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 1000, "cfg": {"k": 9700}, "seconds": 1416.2847, "sec_per_img": 1.4163}
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 32/1000  45s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 64/1000  90s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 96/1000  135s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 128/1000  180s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 160/1000  225s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 192/1000  270s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 224/1000  315s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 256/1000  360s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 288/1000  405s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 320/1000  450s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 352/1000  495s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 384/1000  540s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 416/1000  585s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 448/1000  630s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 480/1000  675s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 512/1000  720s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 544/1000  765s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 576/1000  810s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 608/1000  855s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 640/1000  900s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 672/1000  945s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 704/1000  990s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 736/1000  1035s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 768/1000  1080s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 800/1000  1125s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 832/1000  1170s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 864/1000  1215s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 896/1000  1260s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 928/1000  1305s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 960/1000  1350s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 992/1000  1395s
+paperraw_raw01_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n1000: 1000/1000  1416s
+DONE {"n_images": 1000, "n_clean_correct": 802, "clean_acc": 80.2, "asr": 2.4938, "asr_8bit": 0.1247, "psnr": 84.2172, "ssim": 1.0, "linf255": 0.4837, "l2": 0.0245, "l0_pix_any": 49937.1259, "l0_pix_8bit": 3.3329, "l0_entries_any": 136936.581, "lpips": 0.0, "musiq": 55.3447, "fid": 0.2892, "id": "paperraw_raw01_k4310", "attack": "paper", "normalize": false, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 1000, "cfg": {"k": 4310, "step": "raw"}, "seconds": 1415.6822, "sec_per_img": 1.4157}
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+clean__convnext_base-IMAGENET1K_V1__s0_o0_n200: 32/200  3s
+clean__convnext_base-IMAGENET1K_V1__s0_o0_n200: 64/200  5s
+clean__convnext_base-IMAGENET1K_V1__s0_o0_n200: 96/200  7s
+clean__convnext_base-IMAGENET1K_V1__s0_o0_n200: 128/200  9s
+clean__convnext_base-IMAGENET1K_V1__s0_o0_n200: 160/200  11s
+clean__convnext_base-IMAGENET1K_V1__s0_o0_n200: 192/200  13s
+clean__convnext_base-IMAGENET1K_V1__s0_o0_n200: 200/200  14s
+DONE {"n_images": 200, "n_clean_correct": 163, "clean_acc": 81.5, "asr": 0.0, "asr_8bit": 0.0, "psnr": NaN, "ssim": 1.0, "linf255": 0.0, "l2": 0.0, "l0_pix_any": 0.0, "l0_pix_8bit": 0.0, "l0_entries_any": 0.0, "lpips": 0.0, "musiq": 53.5622, "fid": -0.0001, "id": "clean", "attack": "clean", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 200, "cfg": {}, "seconds": 14.3223, "sec_per_img": 0.0716}
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n200: 32/200  37s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n200: 64/200  73s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n200: 96/200  108s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n200: 128/200  145s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n200: 160/200  180s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n200: 192/200  216s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n200: 200/200  226s
+DONE {"n_images": 200, "n_clean_correct": 163, "clean_acc": 81.5, "asr": 1.8405, "asr_8bit": 0.6135, "psnr": 84.3019, "ssim": 1.0, "linf255": 0.4687, "l2": 0.0243, "l0_pix_any": 48509.7791, "l0_pix_8bit": 2.9264, "l0_entries_any": 117998.9325, "lpips": 0.0, "musiq": 53.5617, "fid": 0.7889, "id": "paper_raw_k4310", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 200, "cfg": {"k": 4310, "step": "raw"}, "seconds": 225.8299, "sec_per_img": 1.1291}
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n200: 32/200  35s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n200: 64/200  71s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n200: 96/200  107s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n200: 128/200  143s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n200: 160/200  178s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n200: 192/200  214s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o0_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 163, "clean_acc": 81.5, "asr": 64.4172, "asr_8bit": 64.4172, "psnr": 47.3828, "ssim": 0.9925, "linf255": 8.0, "l2": 1.6611, "l0_pix_any": 49964.6319, "l0_pix_8bit": 6831.9325, "l0_entries_any": 148857.8282, "lpips": 0.0026, "musiq": 52.8466, "fid": 6.8094, "id": "paper_sign_k1000", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 200, "cfg": {"k": 1000, "step": "sign"}, "seconds": 223.9007, "sec_per_img": 1.1195}
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n200: 32/200  35s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n200: 64/200  71s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n200: 96/200  107s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n200: 128/200  143s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n200: 160/200  178s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n200: 192/200  214s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o0_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 163, "clean_acc": 81.5, "asr": 92.638, "asr_8bit": 92.638, "psnr": 44.1104, "ssim": 0.9848, "linf255": 8.0, "l2": 2.4206, "l0_pix_any": 49951.184, "l0_pix_8bit": 13230.7178, "l0_entries_any": 148917.5828, "lpips": 0.006, "musiq": 52.2679, "fid": 10.7325, "id": "paper_sign_k2040", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 200, "cfg": {"k": 2040, "step": "sign"}, "seconds": 223.8176, "sec_per_img": 1.1191}
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n200: 32/200  36s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n200: 64/200  71s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n200: 96/200  107s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n200: 128/200  143s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n200: 160/200  179s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n200: 192/200  215s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 163, "clean_acc": 81.5, "asr": 100.0, "asr_8bit": 99.3865, "psnr": 40.6656, "ssim": 0.9688, "linf255": 8.0, "l2": 3.5981, "l0_pix_any": 49943.6933, "l0_pix_8bit": 25414.4908, "l0_entries_any": 148904.6994, "lpips": 0.0141, "musiq": 51.318, "fid": 18.534, "id": "paper_sign_k4310", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 200, "cfg": {"k": 4310, "step": "sign"}, "seconds": 224.4195, "sec_per_img": 1.1221}
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n200: 32/200  35s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n200: 64/200  71s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n200: 96/200  107s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n200: 128/200  143s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n200: 160/200  179s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n200: 192/200  215s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o0_n200: 200/200  225s
+DONE {"n_images": 200, "n_clean_correct": 163, "clean_acc": 81.5, "asr": 100.0, "asr_8bit": 100.0, "psnr": 36.9536, "ssim": 0.934, "linf255": 8.0, "l2": 5.5157, "l0_pix_any": 49904.092, "l0_pix_8bit": 42224.6319, "l0_entries_any": 148802.184, "lpips": 0.0332, "musiq": 50.0528, "fid": 31.4927, "id": "paper_sign_k9700", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 200, "cfg": {"k": 9700, "step": "sign"}, "seconds": 224.6694, "sec_per_img": 1.1233}
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n200: 32/200  36s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n200: 64/200  71s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n200: 96/200  107s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n200: 128/200  143s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n200: 160/200  179s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n200: 192/200  215s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o0_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 163, "clean_acc": 81.5, "asr": 98.1595, "asr_8bit": 98.1595, "psnr": 43.7885, "ssim": 0.9839, "linf255": 9.4209, "l2": 2.5152, "l0_pix_any": 50004.3865, "l0_pix_8bit": 7682.8528, "l0_entries_any": 148745.8344, "lpips": 0.0061, "musiq": 52.1846, "fid": 12.5146, "id": "repo_k4310", "attack": "repo", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 200, "cfg": {"k": 4310}, "seconds": 224.344, "sec_per_img": 1.1217}
+pgd__convnext_base-IMAGENET1K_V1__s0_o0_n200: 32/200  34s
+pgd__convnext_base-IMAGENET1K_V1__s0_o0_n200: 64/200  69s
+pgd__convnext_base-IMAGENET1K_V1__s0_o0_n200: 96/200  103s
+pgd__convnext_base-IMAGENET1K_V1__s0_o0_n200: 128/200  138s
+pgd__convnext_base-IMAGENET1K_V1__s0_o0_n200: 160/200  173s
+pgd__convnext_base-IMAGENET1K_V1__s0_o0_n200: 192/200  207s
+pgd__convnext_base-IMAGENET1K_V1__s0_o0_n200: 200/200  217s
+DONE {"n_images": 200, "n_clean_correct": 163, "clean_acc": 81.5, "asr": 100.0, "asr_8bit": 100.0, "psnr": 33.5047, "ssim": 0.8771, "linf255": 8.0, "l2": 8.1975, "l0_pix_any": 50115.5706, "l0_pix_8bit": 50105.8405, "l0_entries_any": 139108.908, "lpips": 0.0719, "musiq": 48.1419, "fid": 68.0768, "id": "pgd", "attack": "pgd", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 200, "cfg": {}, "seconds": 216.5111, "sec_per_img": 1.0826}
+mim__convnext_base-IMAGENET1K_V1__s0_o0_n200: 32/200  34s
+mim__convnext_base-IMAGENET1K_V1__s0_o0_n200: 64/200  69s
+mim__convnext_base-IMAGENET1K_V1__s0_o0_n200: 96/200  103s
+mim__convnext_base-IMAGENET1K_V1__s0_o0_n200: 128/200  138s
+mim__convnext_base-IMAGENET1K_V1__s0_o0_n200: 160/200  172s
+mim__convnext_base-IMAGENET1K_V1__s0_o0_n200: 192/200  207s
+mim__convnext_base-IMAGENET1K_V1__s0_o0_n200: 200/200  216s
+DONE {"n_images": 200, "n_clean_correct": 163, "clean_acc": 81.5, "asr": 100.0, "asr_8bit": 100.0, "psnr": 30.5548, "ssim": 0.7963, "linf255": 8.0, "l2": 11.5144, "l0_pix_any": 50028.0675, "l0_pix_8bit": 50028.0675, "l0_entries_any": 147438.3006, "lpips": 0.1359, "musiq": 45.7316, "fid": 91.5302, "id": "mim", "attack": "mim", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 200, "cfg": {}, "seconds": 216.3532, "sec_per_img": 1.0818}
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+clean__convnext_base-IMAGENET1K_V1__s0_o200_n200: 32/200  3s
+clean__convnext_base-IMAGENET1K_V1__s0_o200_n200: 64/200  5s
+clean__convnext_base-IMAGENET1K_V1__s0_o200_n200: 96/200  7s
+clean__convnext_base-IMAGENET1K_V1__s0_o200_n200: 128/200  9s
+clean__convnext_base-IMAGENET1K_V1__s0_o200_n200: 160/200  11s
+clean__convnext_base-IMAGENET1K_V1__s0_o200_n200: 192/200  14s
+clean__convnext_base-IMAGENET1K_V1__s0_o200_n200: 200/200  14s
+DONE {"n_images": 200, "n_clean_correct": 170, "clean_acc": 85.0, "asr": 0.0, "asr_8bit": 0.0, "psnr": NaN, "ssim": 1.0, "linf255": 0.0, "l2": 0.0, "l0_pix_any": 0.0, "l0_pix_8bit": 0.0, "l0_entries_any": 0.0, "lpips": 0.0, "musiq": 54.0889, "fid": -0.0001, "id": "clean", "attack": "clean", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {}, "seconds": 14.4215, "sec_per_img": 0.0721}
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o200_n200: 32/200  37s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o200_n200: 64/200  73s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o200_n200: 96/200  108s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o200_n200: 128/200  144s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o200_n200: 160/200  180s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o200_n200: 192/200  216s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o200_n200: 200/200  226s
+DONE {"n_images": 200, "n_clean_correct": 170, "clean_acc": 85.0, "asr": 1.7647, "asr_8bit": 0.5882, "psnr": 84.0723, "ssim": 1.0, "linf255": 0.5016, "l2": 0.0251, "l0_pix_any": 48748.8941, "l0_pix_8bit": 4.3294, "l0_entries_any": 118666.4059, "lpips": 0.0, "musiq": 54.0903, "fid": 0.7447, "id": "paper_raw_k4310", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": 4310, "step": "raw"}, "seconds": 225.5623, "sec_per_img": 1.1278}
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o200_n200: 32/200  36s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o200_n200: 64/200  71s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o200_n200: 96/200  107s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o200_n200: 128/200  143s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o200_n200: 160/200  179s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o200_n200: 192/200  214s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o200_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 170, "clean_acc": 85.0, "asr": 69.4118, "asr_8bit": 68.2353, "psnr": 47.2849, "ssim": 0.9922, "linf255": 8.0, "l2": 1.6788, "l0_pix_any": 50087.3353, "l0_pix_8bit": 6643.1529, "l0_entries_any": 149539.6765, "lpips": 0.0029, "musiq": 53.3924, "fid": 6.9189, "id": "paper_sign_k1000", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": 1000, "step": "sign"}, "seconds": 224.119, "sec_per_img": 1.1206}
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o200_n200: 32/200  35s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o200_n200: 64/200  71s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o200_n200: 96/200  107s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o200_n200: 128/200  143s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o200_n200: 160/200  178s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o200_n200: 192/200  214s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o200_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 170, "clean_acc": 85.0, "asr": 95.2941, "asr_8bit": 95.2941, "psnr": 44.0281, "ssim": 0.9843, "linf255": 8.0, "l2": 2.4418, "l0_pix_any": 50081.3294, "l0_pix_8bit": 12996.7176, "l0_entries_any": 149629.4882, "lpips": 0.0068, "musiq": 52.8238, "fid": 11.854, "id": "paper_sign_k2040", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": 2040, "step": "sign"}, "seconds": 223.7993, "sec_per_img": 1.119}
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o200_n200: 32/200  35s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o200_n200: 64/200  71s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o200_n200: 96/200  107s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o200_n200: 128/200  143s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o200_n200: 160/200  179s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o200_n200: 192/200  214s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o200_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 170, "clean_acc": 85.0, "asr": 100.0, "asr_8bit": 100.0, "psnr": 40.6037, "ssim": 0.9677, "linf255": 8.0, "l2": 3.6212, "l0_pix_any": 50069.4353, "l0_pix_8bit": 25340.2294, "l0_entries_any": 149638.7294, "lpips": 0.0155, "musiq": 51.9117, "fid": 19.9284, "id": "paper_sign_k4310", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": 4310, "step": "sign"}, "seconds": 224.0763, "sec_per_img": 1.1204}
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o200_n200: 32/200  35s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o200_n200: 64/200  72s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o200_n200: 96/200  107s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o200_n200: 128/200  143s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o200_n200: 160/200  179s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o200_n200: 192/200  215s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o200_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 170, "clean_acc": 85.0, "asr": 100.0, "asr_8bit": 100.0, "psnr": 36.9089, "ssim": 0.9318, "linf255": 8.0, "l2": 5.5401, "l0_pix_any": 50046.9647, "l0_pix_8bit": 42322.8765, "l0_entries_any": 149600.2941, "lpips": 0.0368, "musiq": 50.4176, "fid": 33.2274, "id": "paper_sign_k9700", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": 9700, "step": "sign"}, "seconds": 224.3866, "sec_per_img": 1.1219}
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o200_n200: 32/200  35s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o200_n200: 64/200  71s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o200_n200: 96/200  107s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o200_n200: 128/200  143s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o200_n200: 160/200  179s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o200_n200: 192/200  214s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o200_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 170, "clean_acc": 85.0, "asr": 98.8235, "asr_8bit": 98.8235, "psnr": 43.7886, "ssim": 0.9834, "linf255": 9.4051, "l2": 2.5121, "l0_pix_any": 50108.3471, "l0_pix_8bit": 7458.0882, "l0_entries_any": 149420.5706, "lpips": 0.0068, "musiq": 52.7344, "fid": 13.058, "id": "repo_k4310", "attack": "repo", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": 4310}, "seconds": 223.9431, "sec_per_img": 1.1197}
+pgd__convnext_base-IMAGENET1K_V1__s0_o200_n200: 32/200  34s
+pgd__convnext_base-IMAGENET1K_V1__s0_o200_n200: 64/200  69s
+pgd__convnext_base-IMAGENET1K_V1__s0_o200_n200: 96/200  103s
+pgd__convnext_base-IMAGENET1K_V1__s0_o200_n200: 128/200  138s
+pgd__convnext_base-IMAGENET1K_V1__s0_o200_n200: 160/200  172s
+pgd__convnext_base-IMAGENET1K_V1__s0_o200_n200: 192/200  207s
+pgd__convnext_base-IMAGENET1K_V1__s0_o200_n200: 200/200  216s
+DONE {"n_images": 200, "n_clean_correct": 170, "clean_acc": 85.0, "asr": 100.0, "asr_8bit": 100.0, "psnr": 33.4974, "ssim": 0.8759, "linf255": 8.0, "l2": 8.2043, "l0_pix_any": 50127.1, "l0_pix_8bit": 50117.6, "l0_entries_any": 139169.8941, "lpips": 0.0795, "musiq": 48.6339, "fid": 69.6651, "id": "pgd", "attack": "pgd", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {}, "seconds": 216.3119, "sec_per_img": 1.0816}
+mim__convnext_base-IMAGENET1K_V1__s0_o200_n200: 32/200  34s
+mim__convnext_base-IMAGENET1K_V1__s0_o200_n200: 64/200  69s
+mim__convnext_base-IMAGENET1K_V1__s0_o200_n200: 96/200  103s
+mim__convnext_base-IMAGENET1K_V1__s0_o200_n200: 128/200  138s
+mim__convnext_base-IMAGENET1K_V1__s0_o200_n200: 160/200  172s
+mim__convnext_base-IMAGENET1K_V1__s0_o200_n200: 192/200  207s
+mim__convnext_base-IMAGENET1K_V1__s0_o200_n200: 200/200  216s
+DONE {"n_images": 200, "n_clean_correct": 170, "clean_acc": 85.0, "asr": 100.0, "asr_8bit": 100.0, "psnr": 30.5105, "ssim": 0.7913, "linf255": 8.0, "l2": 11.5704, "l0_pix_any": 50091.4882, "l0_pix_8bit": 50091.4882, "l0_entries_any": 147956.3941, "lpips": 0.1469, "musiq": 46.354, "fid": 92.4428, "id": "mim", "attack": "mim", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {}, "seconds": 216.1131, "sec_per_img": 1.0806}
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+clean__convnext_base-IMAGENET1K_V1__s0_o400_n200: 32/200  3s
+clean__convnext_base-IMAGENET1K_V1__s0_o400_n200: 64/200  5s
+clean__convnext_base-IMAGENET1K_V1__s0_o400_n200: 96/200  7s
+clean__convnext_base-IMAGENET1K_V1__s0_o400_n200: 128/200  9s
+clean__convnext_base-IMAGENET1K_V1__s0_o400_n200: 160/200  11s
+clean__convnext_base-IMAGENET1K_V1__s0_o400_n200: 192/200  13s
+clean__convnext_base-IMAGENET1K_V1__s0_o400_n200: 200/200  14s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 0.0, "asr_8bit": 0.0, "psnr": NaN, "ssim": 1.0, "linf255": 0.0, "l2": 0.0, "l0_pix_any": 0.0, "l0_pix_8bit": 0.0, "l0_entries_any": 0.0, "lpips": 0.0, "musiq": 54.2832, "fid": -0.0001, "id": "clean", "attack": "clean", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {}, "seconds": 14.2356, "sec_per_img": 0.0712}
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o400_n200: 32/200  37s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o400_n200: 64/200  73s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o400_n200: 96/200  108s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o400_n200: 128/200  145s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o400_n200: 160/200  180s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o400_n200: 192/200  216s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o400_n200: 200/200  226s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 7.1856, "asr_8bit": 0.5988, "psnr": 84.2579, "ssim": 1.0, "linf255": 0.4928, "l2": 0.0243, "l0_pix_any": 48626.4072, "l0_pix_8bit": 2.8084, "l0_entries_any": 118510.012, "lpips": 0.0, "musiq": 54.2848, "fid": 0.7889, "id": "paper_raw_k4310", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": 4310, "step": "raw"}, "seconds": 225.8334, "sec_per_img": 1.1292}
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o400_n200: 32/200  35s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o400_n200: 64/200  71s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o400_n200: 96/200  107s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o400_n200: 128/200  143s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o400_n200: 160/200  179s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o400_n200: 192/200  214s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o400_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 71.2575, "asr_8bit": 70.0599, "psnr": 47.3134, "ssim": 0.9919, "linf255": 8.0, "l2": 1.6735, "l0_pix_any": 50014.0599, "l0_pix_8bit": 6807.2335, "l0_entries_any": 148952.3353, "lpips": 0.0028, "musiq": 53.6382, "fid": 6.8265, "id": "paper_sign_k1000", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": 1000, "step": "sign"}, "seconds": 223.9656, "sec_per_img": 1.1198}
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o400_n200: 32/200  35s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o400_n200: 64/200  71s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o400_n200: 96/200  107s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o400_n200: 128/200  143s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o400_n200: 160/200  179s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o400_n200: 192/200  215s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o400_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 94.6108, "asr_8bit": 94.6108, "psnr": 44.0434, "ssim": 0.9838, "linf255": 8.0, "l2": 2.438, "l0_pix_any": 50006.012, "l0_pix_8bit": 13090.7066, "l0_entries_any": 149033.6886, "lpips": 0.0064, "musiq": 53.1504, "fid": 10.8479, "id": "paper_sign_k2040", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": 2040, "step": "sign"}, "seconds": 224.3754, "sec_per_img": 1.1219}
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o400_n200: 32/200  35s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o400_n200: 64/200  71s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o400_n200: 96/200  107s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o400_n200: 128/200  143s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o400_n200: 160/200  179s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o400_n200: 192/200  214s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o400_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 100.0, "asr_8bit": 100.0, "psnr": 40.6039, "ssim": 0.967, "linf255": 8.0, "l2": 3.6219, "l0_pix_any": 49980.479, "l0_pix_8bit": 25153.9341, "l0_entries_any": 149012.7006, "lpips": 0.0148, "musiq": 52.2774, "fid": 17.5379, "id": "paper_sign_k4310", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": 4310, "step": "sign"}, "seconds": 223.9942, "sec_per_img": 1.12}
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o400_n200: 32/200  35s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o400_n200: 64/200  71s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o400_n200: 96/200  107s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o400_n200: 128/200  143s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o400_n200: 160/200  179s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o400_n200: 192/200  215s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o400_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 100.0, "asr_8bit": 100.0, "psnr": 36.8952, "ssim": 0.9308, "linf255": 8.0, "l2": 5.5498, "l0_pix_any": 49957.3713, "l0_pix_8bit": 42217.9581, "l0_entries_any": 148928.0958, "lpips": 0.0354, "musiq": 51.0873, "fid": 29.1376, "id": "paper_sign_k9700", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": 9700, "step": "sign"}, "seconds": 224.3711, "sec_per_img": 1.1219}
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o400_n200: 32/200  35s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o400_n200: 64/200  71s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o400_n200: 96/200  107s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o400_n200: 128/200  143s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o400_n200: 160/200  179s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o400_n200: 192/200  214s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o400_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 98.8024, "asr_8bit": 98.8024, "psnr": 43.7782, "ssim": 0.983, "linf255": 9.3907, "l2": 2.5157, "l0_pix_any": 50064.2036, "l0_pix_8bit": 7608.7126, "l0_entries_any": 148910.4072, "lpips": 0.0065, "musiq": 53.1033, "fid": 11.4903, "id": "repo_k4310", "attack": "repo", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": 4310}, "seconds": 224.0612, "sec_per_img": 1.1203}
+pgd__convnext_base-IMAGENET1K_V1__s0_o400_n200: 32/200  34s
+pgd__convnext_base-IMAGENET1K_V1__s0_o400_n200: 64/200  69s
+pgd__convnext_base-IMAGENET1K_V1__s0_o400_n200: 96/200  103s
+pgd__convnext_base-IMAGENET1K_V1__s0_o400_n200: 128/200  138s
+pgd__convnext_base-IMAGENET1K_V1__s0_o400_n200: 160/200  173s
+pgd__convnext_base-IMAGENET1K_V1__s0_o400_n200: 192/200  207s
+pgd__convnext_base-IMAGENET1K_V1__s0_o400_n200: 200/200  217s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 100.0, "asr_8bit": 100.0, "psnr": 33.4877, "ssim": 0.8777, "linf255": 8.0, "l2": 8.2135, "l0_pix_any": 50117.9102, "l0_pix_8bit": 50108.0898, "l0_entries_any": 139145.7006, "lpips": 0.0735, "musiq": 48.9691, "fid": 64.6472, "id": "pgd", "attack": "pgd", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {}, "seconds": 216.5791, "sec_per_img": 1.0829}
+mim__convnext_base-IMAGENET1K_V1__s0_o400_n200: 32/200  34s
+mim__convnext_base-IMAGENET1K_V1__s0_o400_n200: 64/200  69s
+mim__convnext_base-IMAGENET1K_V1__s0_o400_n200: 96/200  103s
+mim__convnext_base-IMAGENET1K_V1__s0_o400_n200: 128/200  138s
+mim__convnext_base-IMAGENET1K_V1__s0_o400_n200: 160/200  172s
+mim__convnext_base-IMAGENET1K_V1__s0_o400_n200: 192/200  207s
+mim__convnext_base-IMAGENET1K_V1__s0_o400_n200: 200/200  216s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 100.0, "asr_8bit": 100.0, "psnr": 30.5284, "ssim": 0.7964, "linf255": 8.0, "l2": 11.5483, "l0_pix_any": 50044.485, "l0_pix_8bit": 50044.485, "l0_entries_any": 147505.3952, "lpips": 0.1388, "musiq": 46.9357, "fid": 86.0874, "id": "mim", "attack": "mim", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {}, "seconds": 216.0153, "sec_per_img": 1.0801}
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+clean__convnext_base-IMAGENET1K_V1__s0_o600_n200: 32/200  3s
+clean__convnext_base-IMAGENET1K_V1__s0_o600_n200: 64/200  5s
+clean__convnext_base-IMAGENET1K_V1__s0_o600_n200: 96/200  7s
+clean__convnext_base-IMAGENET1K_V1__s0_o600_n200: 128/200  9s
+clean__convnext_base-IMAGENET1K_V1__s0_o600_n200: 160/200  11s
+clean__convnext_base-IMAGENET1K_V1__s0_o600_n200: 192/200  13s
+clean__convnext_base-IMAGENET1K_V1__s0_o600_n200: 200/200  14s
+DONE {"n_images": 200, "n_clean_correct": 164, "clean_acc": 82.0, "asr": 0.0, "asr_8bit": 0.0, "psnr": NaN, "ssim": 1.0, "linf255": 0.0, "l2": 0.0, "l0_pix_any": 0.0, "l0_pix_8bit": 0.0, "l0_entries_any": 0.0, "lpips": 0.0, "musiq": 54.7229, "fid": -0.0001, "id": "clean", "attack": "clean", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 600, "n": 200, "cfg": {}, "seconds": 14.2543, "sec_per_img": 0.0713}
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o600_n200: 32/200  37s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o600_n200: 64/200  73s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o600_n200: 96/200  108s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o600_n200: 128/200  144s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o600_n200: 160/200  180s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o600_n200: 192/200  216s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o600_n200: 200/200  225s
+DONE {"n_images": 200, "n_clean_correct": 164, "clean_acc": 82.0, "asr": 4.878, "asr_8bit": 0.0, "psnr": 84.3361, "ssim": 1.0, "linf255": 0.4682, "l2": 0.0242, "l0_pix_any": 48433.2683, "l0_pix_8bit": 3.061, "l0_entries_any": 117968.128, "lpips": 0.0, "musiq": 54.7218, "fid": 0.8184, "id": "paper_raw_k4310", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 600, "n": 200, "cfg": {"k": 4310, "step": "raw"}, "seconds": 225.4653, "sec_per_img": 1.1273}
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o600_n200: 32/200  35s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o600_n200: 64/200  71s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o600_n200: 96/200  107s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o600_n200: 128/200  143s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o600_n200: 160/200  178s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o600_n200: 192/200  214s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o600_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 164, "clean_acc": 82.0, "asr": 59.1463, "asr_8bit": 59.1463, "psnr": 47.4006, "ssim": 0.9921, "linf255": 8.0, "l2": 1.6575, "l0_pix_any": 49923.378, "l0_pix_8bit": 6678.0305, "l0_entries_any": 148620.3049, "lpips": 0.0031, "musiq": 53.8959, "fid": 7.3536, "id": "paper_sign_k1000", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 600, "n": 200, "cfg": {"k": 1000, "step": "sign"}, "seconds": 223.8975, "sec_per_img": 1.1195}
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o600_n200: 32/200  35s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o600_n200: 64/200  71s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o600_n200: 96/200  107s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o600_n200: 128/200  143s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o600_n200: 160/200  179s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o600_n200: 192/200  214s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o600_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 164, "clean_acc": 82.0, "asr": 95.7317, "asr_8bit": 95.7317, "psnr": 44.1178, "ssim": 0.984, "linf255": 8.0, "l2": 2.4182, "l0_pix_any": 49907.2866, "l0_pix_8bit": 13181.0671, "l0_entries_any": 148656.2317, "lpips": 0.0072, "musiq": 53.3136, "fid": 12.1004, "id": "paper_sign_k2040", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 600, "n": 200, "cfg": {"k": 2040, "step": "sign"}, "seconds": 224.1404, "sec_per_img": 1.1207}
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o600_n200: 32/200  35s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o600_n200: 64/200  71s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o600_n200: 96/200  107s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o600_n200: 128/200  143s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o600_n200: 160/200  178s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o600_n200: 192/200  214s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o600_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 164, "clean_acc": 82.0, "asr": 100.0, "asr_8bit": 100.0, "psnr": 40.6854, "ssim": 0.9671, "linf255": 8.0, "l2": 3.5893, "l0_pix_any": 49865.3232, "l0_pix_8bit": 25496.4085, "l0_entries_any": 148614.6646, "lpips": 0.017, "musiq": 52.4964, "fid": 19.7539, "id": "paper_sign_k4310", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 600, "n": 200, "cfg": {"k": 4310, "step": "sign"}, "seconds": 223.8977, "sec_per_img": 1.1195}
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o600_n200: 32/200  36s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o600_n200: 64/200  72s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o600_n200: 96/200  108s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o600_n200: 128/200  143s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o600_n200: 160/200  179s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o600_n200: 192/200  215s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o600_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 164, "clean_acc": 82.0, "asr": 100.0, "asr_8bit": 100.0, "psnr": 36.9555, "ssim": 0.9298, "linf255": 8.0, "l2": 5.5128, "l0_pix_any": 49816.0061, "l0_pix_8bit": 42160.3537, "l0_entries_any": 148490.128, "lpips": 0.0398, "musiq": 51.006, "fid": 32.7532, "id": "paper_sign_k9700", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 600, "n": 200, "cfg": {"k": 9700, "step": "sign"}, "seconds": 224.3689, "sec_per_img": 1.1218}
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o600_n200: 32/200  35s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o600_n200: 64/200  71s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o600_n200: 96/200  107s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o600_n200: 128/200  143s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o600_n200: 160/200  179s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o600_n200: 192/200  214s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o600_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 164, "clean_acc": 82.0, "asr": 99.3902, "asr_8bit": 99.3902, "psnr": 43.8561, "ssim": 0.9831, "linf255": 9.3964, "l2": 2.4948, "l0_pix_any": 49969.6037, "l0_pix_8bit": 7555.2683, "l0_entries_any": 148561.3354, "lpips": 0.0071, "musiq": 53.3629, "fid": 12.7941, "id": "repo_k4310", "attack": "repo", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 600, "n": 200, "cfg": {"k": 4310}, "seconds": 224.0899, "sec_per_img": 1.1204}
+pgd__convnext_base-IMAGENET1K_V1__s0_o600_n200: 32/200  34s
+pgd__convnext_base-IMAGENET1K_V1__s0_o600_n200: 64/200  69s
+pgd__convnext_base-IMAGENET1K_V1__s0_o600_n200: 96/200  103s
+pgd__convnext_base-IMAGENET1K_V1__s0_o600_n200: 128/200  138s
+pgd__convnext_base-IMAGENET1K_V1__s0_o600_n200: 160/200  172s
+pgd__convnext_base-IMAGENET1K_V1__s0_o600_n200: 192/200  207s
+pgd__convnext_base-IMAGENET1K_V1__s0_o600_n200: 200/200  216s
+DONE {"n_images": 200, "n_clean_correct": 164, "clean_acc": 82.0, "asr": 100.0, "asr_8bit": 100.0, "psnr": 33.509, "ssim": 0.8711, "linf255": 8.0, "l2": 8.1935, "l0_pix_any": 50106.4878, "l0_pix_8bit": 50096.8171, "l0_entries_any": 138942.6098, "lpips": 0.0838, "musiq": 49.3218, "fid": 73.3594, "id": "pgd", "attack": "pgd", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 600, "n": 200, "cfg": {}, "seconds": 216.3205, "sec_per_img": 1.0816}
+mim__convnext_base-IMAGENET1K_V1__s0_o600_n200: 32/200  34s
+mim__convnext_base-IMAGENET1K_V1__s0_o600_n200: 64/200  69s
+mim__convnext_base-IMAGENET1K_V1__s0_o600_n200: 96/200  103s
+mim__convnext_base-IMAGENET1K_V1__s0_o600_n200: 128/200  138s
+mim__convnext_base-IMAGENET1K_V1__s0_o600_n200: 160/200  172s
+mim__convnext_base-IMAGENET1K_V1__s0_o600_n200: 192/200  207s
+mim__convnext_base-IMAGENET1K_V1__s0_o600_n200: 200/200  216s
+DONE {"n_images": 200, "n_clean_correct": 164, "clean_acc": 82.0, "asr": 100.0, "asr_8bit": 100.0, "psnr": 30.5543, "ssim": 0.787, "linf255": 8.0, "l2": 11.5155, "l0_pix_any": 49978.3354, "l0_pix_8bit": 49978.3354, "l0_entries_any": 147254.2073, "lpips": 0.1526, "musiq": 46.7011, "fid": 94.2878, "id": "mim", "attack": "mim", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 600, "n": 200, "cfg": {}, "seconds": 216.179, "sec_per_img": 1.0809}
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+clean__convnext_base-IMAGENET1K_V1__s0_o800_n200: 32/200  3s
+clean__convnext_base-IMAGENET1K_V1__s0_o800_n200: 64/200  5s
+clean__convnext_base-IMAGENET1K_V1__s0_o800_n200: 96/200  7s
+clean__convnext_base-IMAGENET1K_V1__s0_o800_n200: 128/200  9s
+clean__convnext_base-IMAGENET1K_V1__s0_o800_n200: 160/200  11s
+clean__convnext_base-IMAGENET1K_V1__s0_o800_n200: 192/200  13s
+clean__convnext_base-IMAGENET1K_V1__s0_o800_n200: 200/200  14s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 0.0, "asr_8bit": 0.0, "psnr": NaN, "ssim": 1.0, "linf255": 0.0, "l2": 0.0, "l0_pix_any": 0.0, "l0_pix_8bit": 0.0, "l0_entries_any": 0.0, "lpips": 0.0, "musiq": 54.8049, "fid": -0.0001, "id": "clean", "attack": "clean", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 800, "n": 200, "cfg": {}, "seconds": 14.036, "sec_per_img": 0.0702}
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o800_n200: 32/200  37s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o800_n200: 64/200  73s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o800_n200: 96/200  108s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o800_n200: 128/200  144s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o800_n200: 160/200  180s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o800_n200: 192/200  216s
+paper_raw_k4310__convnext_base-IMAGENET1K_V1__s0_o800_n200: 200/200  226s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 5.988, "asr_8bit": 0.5988, "psnr": 84.0872, "ssim": 1.0, "linf255": 0.4943, "l2": 0.0249, "l0_pix_any": 48619.1377, "l0_pix_8bit": 2.994, "l0_entries_any": 118114.9401, "lpips": 0.0, "musiq": 54.8063, "fid": 0.7323, "id": "paper_raw_k4310", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 800, "n": 200, "cfg": {"k": 4310, "step": "raw"}, "seconds": 225.6312, "sec_per_img": 1.1282}
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o800_n200: 32/200  35s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o800_n200: 64/200  71s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o800_n200: 96/200  107s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o800_n200: 128/200  143s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o800_n200: 160/200  179s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o800_n200: 192/200  214s
+paper_sign_k1000__convnext_base-IMAGENET1K_V1__s0_o800_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 67.6647, "asr_8bit": 67.6647, "psnr": 47.3306, "ssim": 0.9924, "linf255": 8.0, "l2": 1.671, "l0_pix_any": 50033.8982, "l0_pix_8bit": 6705.1796, "l0_entries_any": 149173.9641, "lpips": 0.0022, "musiq": 54.0902, "fid": 6.791, "id": "paper_sign_k1000", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 800, "n": 200, "cfg": {"k": 1000, "step": "sign"}, "seconds": 224.0689, "sec_per_img": 1.1203}
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o800_n200: 32/200  35s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o800_n200: 64/200  71s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o800_n200: 96/200  107s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o800_n200: 128/200  143s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o800_n200: 160/200  179s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o800_n200: 192/200  214s
+paper_sign_k2040__convnext_base-IMAGENET1K_V1__s0_o800_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 94.6108, "asr_8bit": 94.012, "psnr": 44.0736, "ssim": 0.9848, "linf255": 8.0, "l2": 2.4306, "l0_pix_any": 50020.7246, "l0_pix_8bit": 12955.5629, "l0_entries_any": 149244.7425, "lpips": 0.0053, "musiq": 53.5024, "fid": 11.7356, "id": "paper_sign_k2040", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 800, "n": 200, "cfg": {"k": 2040, "step": "sign"}, "seconds": 224.1537, "sec_per_img": 1.1208}
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o800_n200: 32/200  36s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o800_n200: 64/200  72s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o800_n200: 96/200  108s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o800_n200: 128/200  143s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o800_n200: 160/200  179s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o800_n200: 192/200  215s
+paper_sign_k4310__convnext_base-IMAGENET1K_V1__s0_o800_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 99.4012, "asr_8bit": 99.4012, "psnr": 40.6502, "ssim": 0.9688, "linf255": 8.0, "l2": 3.6039, "l0_pix_any": 49996.2455, "l0_pix_8bit": 25308.6347, "l0_entries_any": 149196.9701, "lpips": 0.0129, "musiq": 52.5123, "fid": 19.6821, "id": "paper_sign_k4310", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 800, "n": 200, "cfg": {"k": 4310, "step": "sign"}, "seconds": 224.402, "sec_per_img": 1.122}
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o800_n200: 32/200  36s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o800_n200: 64/200  72s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o800_n200: 96/200  108s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o800_n200: 128/200  143s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o800_n200: 160/200  179s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o800_n200: 192/200  215s
+paper_sign_k9700__convnext_base-IMAGENET1K_V1__s0_o800_n200: 200/200  225s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 100.0, "asr_8bit": 100.0, "psnr": 36.9529, "ssim": 0.9337, "linf255": 8.0, "l2": 5.5149, "l0_pix_any": 49967.6647, "l0_pix_8bit": 42267.0778, "l0_entries_any": 149102.6048, "lpips": 0.032, "musiq": 50.9849, "fid": 33.0145, "id": "paper_sign_k9700", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 800, "n": 200, "cfg": {"k": 9700, "step": "sign"}, "seconds": 224.836, "sec_per_img": 1.1242}
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o800_n200: 32/200  36s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o800_n200: 64/200  71s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o800_n200: 96/200  107s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o800_n200: 128/200  143s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o800_n200: 160/200  179s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o800_n200: 192/200  215s
+repo_k4310__convnext_base-IMAGENET1K_V1__s0_o800_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 100.0, "asr_8bit": 100.0, "psnr": 43.7905, "ssim": 0.9838, "linf255": 9.3785, "l2": 2.5131, "l0_pix_any": 50038.4132, "l0_pix_8bit": 7552.2335, "l0_entries_any": 148990.7246, "lpips": 0.0057, "musiq": 53.3644, "fid": 13.7742, "id": "repo_k4310", "attack": "repo", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 800, "n": 200, "cfg": {"k": 4310}, "seconds": 224.2204, "sec_per_img": 1.1211}
+pgd__convnext_base-IMAGENET1K_V1__s0_o800_n200: 32/200  34s
+pgd__convnext_base-IMAGENET1K_V1__s0_o800_n200: 64/200  69s
+pgd__convnext_base-IMAGENET1K_V1__s0_o800_n200: 96/200  103s
+pgd__convnext_base-IMAGENET1K_V1__s0_o800_n200: 128/200  138s
+pgd__convnext_base-IMAGENET1K_V1__s0_o800_n200: 160/200  173s
+pgd__convnext_base-IMAGENET1K_V1__s0_o800_n200: 192/200  207s
+pgd__convnext_base-IMAGENET1K_V1__s0_o800_n200: 200/200  216s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 100.0, "asr_8bit": 100.0, "psnr": 33.5079, "ssim": 0.8765, "linf255": 8.0, "l2": 8.1938, "l0_pix_any": 50123.3114, "l0_pix_8bit": 50113.2216, "l0_entries_any": 139141.3653, "lpips": 0.0715, "musiq": 49.3099, "fid": 70.865, "id": "pgd", "attack": "pgd", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 800, "n": 200, "cfg": {}, "seconds": 216.4861, "sec_per_img": 1.0824}
+mim__convnext_base-IMAGENET1K_V1__s0_o800_n200: 32/200  34s
+mim__convnext_base-IMAGENET1K_V1__s0_o800_n200: 64/200  69s
+mim__convnext_base-IMAGENET1K_V1__s0_o800_n200: 96/200  103s
+mim__convnext_base-IMAGENET1K_V1__s0_o800_n200: 128/200  138s
+mim__convnext_base-IMAGENET1K_V1__s0_o800_n200: 160/200  172s
+mim__convnext_base-IMAGENET1K_V1__s0_o800_n200: 192/200  207s
+mim__convnext_base-IMAGENET1K_V1__s0_o800_n200: 200/200  216s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 100.0, "asr_8bit": 100.0, "psnr": 30.5334, "ssim": 0.7946, "linf255": 8.0, "l2": 11.5416, "l0_pix_any": 50061.7006, "l0_pix_8bit": 50061.7006, "l0_entries_any": 147602.7365, "lpips": 0.1349, "musiq": 46.641, "fid": 91.986, "id": "mim", "attack": "mim", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 800, "n": 200, "cfg": {}, "seconds": 216.4045, "sec_per_img": 1.082}
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+clean__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 32/200  3s
+clean__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 64/200  5s
+clean__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 96/200  7s
+clean__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 128/200  9s
+clean__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 160/200  11s
+clean__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 192/200  14s
+clean__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 200/200  14s
+DONE {"n_images": 200, "n_clean_correct": 156, "clean_acc": 78.0, "asr": 0.0, "asr_8bit": 0.0, "psnr": NaN, "ssim": 1.0, "linf255": 0.0, "l2": 0.0, "l0_pix_any": 0.0, "l0_pix_8bit": 0.0, "l0_entries_any": 0.0, "lpips": 0.0, "musiq": 53.0617, "fid": -0.0001, "id": "clean", "attack": "clean", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 200, "cfg": {}, "seconds": 14.4702, "sec_per_img": 0.0724}
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 32/200  47s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 64/200  91s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 96/200  136s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 128/200  181s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 160/200  226s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 192/200  271s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 200/200  291s
+DONE {"n_images": 200, "n_clean_correct": 156, "clean_acc": 78.0, "asr": 1.9231, "asr_8bit": 0.641, "psnr": 85.1097, "ssim": 1.0, "linf255": 0.3847, "l2": 0.0219, "l0_pix_any": 49733.4551, "l0_pix_8bit": 1.3141, "l0_entries_any": 135254.2436, "lpips": 0.0, "musiq": 53.0611, "fid": 0.682, "id": "paper_raw_k4310", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 200, "cfg": {"k": 4310, "step": "raw"}, "seconds": 291.4783, "sec_per_img": 1.4574}
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 32/200  45s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 64/200  90s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 96/200  135s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 128/200  180s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 160/200  225s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 192/200  270s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 200/200  291s
+DONE {"n_images": 200, "n_clean_correct": 156, "clean_acc": 78.0, "asr": 60.8974, "asr_8bit": 59.6154, "psnr": 45.9129, "ssim": 0.9882, "linf255": 8.0, "l2": 1.9693, "l0_pix_any": 49922.9038, "l0_pix_8bit": 14133.609, "l0_entries_any": 148751.3974, "lpips": 0.0074, "musiq": 52.1077, "fid": 7.304, "id": "paper_sign_k1000", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 200, "cfg": {"k": 1000, "step": "sign"}, "seconds": 290.8462, "sec_per_img": 1.4542}
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 32/200  45s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 64/200  90s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 96/200  134s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 128/200  179s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 160/200  224s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 192/200  269s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 200/200  290s
+DONE {"n_images": 200, "n_clean_correct": 156, "clean_acc": 78.0, "asr": 91.0256, "asr_8bit": 91.0256, "psnr": 42.6734, "ssim": 0.9771, "linf255": 8.0, "l2": 2.8583, "l0_pix_any": 49908.7244, "l0_pix_8bit": 28042.1987, "l0_entries_any": 148751.9808, "lpips": 0.0145, "musiq": 51.6804, "fid": 11.9634, "id": "paper_sign_k2040", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 200, "cfg": {"k": 2040, "step": "sign"}, "seconds": 290.0806, "sec_per_img": 1.4504}
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 32/200  45s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 64/200  90s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 96/200  135s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 128/200  180s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 160/200  225s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 192/200  270s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 200/200  291s
+DONE {"n_images": 200, "n_clean_correct": 156, "clean_acc": 78.0, "asr": 96.7949, "asr_8bit": 96.7949, "psnr": 39.3331, "ssim": 0.9553, "linf255": 8.0, "l2": 4.1962, "l0_pix_any": 49890.6987, "l0_pix_8bit": 42152.9167, "l0_entries_any": 148706.0641, "lpips": 0.0285, "musiq": 50.778, "fid": 19.1092, "id": "paper_sign_k4310", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 200, "cfg": {"k": 4310, "step": "sign"}, "seconds": 290.7517, "sec_per_img": 1.4538}
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 32/200  45s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 64/200  90s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 96/200  135s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 128/200  180s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 160/200  225s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 192/200  270s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 200/200  290s
+DONE {"n_images": 200, "n_clean_correct": 156, "clean_acc": 78.0, "asr": 99.359, "asr_8bit": 99.359, "psnr": 35.8955, "ssim": 0.9135, "linf255": 8.0, "l2": 6.2324, "l0_pix_any": 49866.359, "l0_pix_8bit": 48501.3782, "l0_entries_any": 148633.391, "lpips": 0.0559, "musiq": 49.5484, "fid": 29.701, "id": "paper_sign_k9700", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 200, "cfg": {"k": 9700, "step": "sign"}, "seconds": 290.219, "sec_per_img": 1.4511}
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 32/200  45s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 64/200  90s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 96/200  134s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 128/200  179s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 160/200  224s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 192/200  269s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 200/200  290s
+DONE {"n_images": 200, "n_clean_correct": 156, "clean_acc": 78.0, "asr": 86.5385, "asr_8bit": 86.5385, "psnr": 43.4144, "ssim": 0.9806, "linf255": 10.2386, "l2": 2.6286, "l0_pix_any": 50029.8718, "l0_pix_8bit": 11521.2244, "l0_entries_any": 148866.5513, "lpips": 0.0128, "musiq": 51.5991, "fid": 11.5031, "id": "repo_k4310", "attack": "repo", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 200, "cfg": {"k": 4310}, "seconds": 290.2676, "sec_per_img": 1.4513}
+pgd__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 32/200  43s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 64/200  86s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 96/200  129s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 128/200  172s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 160/200  215s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 192/200  258s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 200/200  278s
+DONE {"n_images": 200, "n_clean_correct": 156, "clean_acc": 78.0, "asr": 100.0, "asr_8bit": 100.0, "psnr": 33.1592, "ssim": 0.8752, "linf255": 8.0, "l2": 8.5324, "l0_pix_any": 50121.6987, "l0_pix_8bit": 50114.0962, "l0_entries_any": 140627.0705, "lpips": 0.117, "musiq": 47.2415, "fid": 60.6126, "id": "pgd", "attack": "pgd", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 200, "cfg": {}, "seconds": 278.3915, "sec_per_img": 1.392}
+mim__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 32/200  43s
+mim__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 64/200  86s
+mim__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 96/200  129s
+mim__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 128/200  173s
+mim__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 160/200  215s
+mim__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 192/200  259s
+mim__vit_b_16-IMAGENET1K_V1__s0_o0_n200: 200/200  279s
+DONE {"n_images": 200, "n_clean_correct": 156, "clean_acc": 78.0, "asr": 100.0, "asr_8bit": 100.0, "psnr": 30.4697, "ssim": 0.7997, "linf255": 8.0, "l2": 11.6274, "l0_pix_any": 50019.9167, "l0_pix_8bit": 50019.9167, "l0_entries_any": 147821.0192, "lpips": 0.1975, "musiq": 44.4758, "fid": 83.8397, "id": "mim", "attack": "mim", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 0, "n": 200, "cfg": {}, "seconds": 278.7407, "sec_per_img": 1.3937}
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+clean__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 32/200  3s
+clean__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 64/200  5s
+clean__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 96/200  7s
+clean__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 128/200  9s
+clean__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 160/200  11s
+clean__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 192/200  14s
+clean__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 200/200  14s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 0.0, "asr_8bit": 0.0, "psnr": NaN, "ssim": 1.0, "linf255": 0.0, "l2": 0.0, "l0_pix_any": 0.0, "l0_pix_8bit": 0.0, "l0_entries_any": 0.0, "lpips": 0.0, "musiq": 53.5504, "fid": -0.0001, "id": "clean", "attack": "clean", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {}, "seconds": 14.4716, "sec_per_img": 0.0724}
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 32/200  47s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 64/200  91s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 96/200  136s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 128/200  181s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 160/200  226s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 192/200  271s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 200/200  292s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 5.3892, "asr_8bit": 0.0, "psnr": 84.7542, "ssim": 1.0, "linf255": 0.4235, "l2": 0.0229, "l0_pix_any": 49818.2275, "l0_pix_8bit": 1.5928, "l0_entries_any": 135287.8204, "lpips": 0.0, "musiq": 53.55, "fid": 0.681, "id": "paper_raw_k4310", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": 4310, "step": "raw"}, "seconds": 291.66, "sec_per_img": 1.4583}
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 32/200  45s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 64/200  90s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 96/200  135s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 128/200  179s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 160/200  224s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 192/200  269s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 200/200  290s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 70.0599, "asr_8bit": 69.4611, "psnr": 45.8086, "ssim": 0.9878, "linf255": 8.0, "l2": 1.9904, "l0_pix_any": 50007.6647, "l0_pix_8bit": 13682.0659, "l0_entries_any": 149356.5749, "lpips": 0.0076, "musiq": 52.6493, "fid": 7.8912, "id": "paper_sign_k1000", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": 1000, "step": "sign"}, "seconds": 290.0294, "sec_per_img": 1.4501}
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 32/200  45s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 64/200  90s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 96/200  135s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 128/200  180s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 160/200  225s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 192/200  270s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 200/200  290s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 89.2216, "asr_8bit": 89.2216, "psnr": 42.6194, "ssim": 0.9765, "linf255": 8.0, "l2": 2.8721, "l0_pix_any": 49998.7725, "l0_pix_8bit": 27129.4551, "l0_entries_any": 149358.9281, "lpips": 0.0154, "musiq": 52.2933, "fid": 13.1009, "id": "paper_sign_k2040", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": 2040, "step": "sign"}, "seconds": 290.4151, "sec_per_img": 1.4521}
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 32/200  45s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 64/200  89s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 96/200  134s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 128/200  179s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 160/200  224s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 192/200  269s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 200/200  290s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 98.8024, "asr_8bit": 98.8024, "psnr": 39.3333, "ssim": 0.9546, "linf255": 8.0, "l2": 4.1923, "l0_pix_any": 49984.1617, "l0_pix_8bit": 41584.6228, "l0_entries_any": 149345.5749, "lpips": 0.0302, "musiq": 51.4548, "fid": 20.6302, "id": "paper_sign_k4310", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": 4310, "step": "sign"}, "seconds": 289.8781, "sec_per_img": 1.4494}
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 32/200  45s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 64/200  90s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 96/200  135s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 128/200  180s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 160/200  225s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 192/200  270s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 200/200  290s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 100.0, "asr_8bit": 100.0, "psnr": 35.8828, "ssim": 0.9119, "linf255": 8.0, "l2": 6.2372, "l0_pix_any": 49970.2575, "l0_pix_8bit": 48492.0, "l0_entries_any": 149311.3772, "lpips": 0.06, "musiq": 49.9091, "fid": 31.8402, "id": "paper_sign_k9700", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": 9700, "step": "sign"}, "seconds": 290.4964, "sec_per_img": 1.4525}
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 32/200  45s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 64/200  90s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 96/200  135s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 128/200  180s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 160/200  225s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 192/200  270s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 200/200  290s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 91.6168, "asr_8bit": 91.6168, "psnr": 43.3512, "ssim": 0.98, "linf255": 10.2163, "l2": 2.6444, "l0_pix_any": 50082.3473, "l0_pix_8bit": 11174.0778, "l0_entries_any": 149388.6168, "lpips": 0.0141, "musiq": 52.2547, "fid": 13.1523, "id": "repo_k4310", "attack": "repo", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": 4310}, "seconds": 290.3396, "sec_per_img": 1.4517}
+pgd__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 32/200  43s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 64/200  87s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 96/200  130s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 128/200  174s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 160/200  217s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 192/200  261s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 200/200  281s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 100.0, "asr_8bit": 100.0, "psnr": 33.1483, "ssim": 0.8728, "linf255": 8.0, "l2": 8.5443, "l0_pix_any": 50129.8563, "l0_pix_8bit": 50122.1078, "l0_entries_any": 140675.994, "lpips": 0.1251, "musiq": 47.7059, "fid": 58.6517, "id": "pgd", "attack": "pgd", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {}, "seconds": 281.0878, "sec_per_img": 1.4054}
+mim__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 32/200  43s
+mim__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 64/200  87s
+mim__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 96/200  131s
+mim__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 128/200  174s
+mim__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 160/200  218s
+mim__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 192/200  261s
+mim__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 200/200  282s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 100.0, "asr_8bit": 100.0, "psnr": 30.436, "ssim": 0.794, "linf255": 8.0, "l2": 11.671, "l0_pix_any": 50077.1437, "l0_pix_8bit": 50077.1437, "l0_entries_any": 148256.3653, "lpips": 0.2098, "musiq": 45.4594, "fid": 78.813, "id": "mim", "attack": "mim", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {}, "seconds": 281.5545, "sec_per_img": 1.4078}
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+clean__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 32/200  3s
+clean__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 64/200  5s
+clean__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 96/200  7s
+clean__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 128/200  9s
+clean__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 160/200  11s
+clean__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 192/200  14s
+clean__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 200/200  14s
+DONE {"n_images": 200, "n_clean_correct": 160, "clean_acc": 80.0, "asr": 0.0, "asr_8bit": 0.0, "psnr": NaN, "ssim": 1.0, "linf255": 0.0, "l2": 0.0, "l0_pix_any": 0.0, "l0_pix_8bit": 0.0, "l0_entries_any": 0.0, "lpips": 0.0, "musiq": 54.1973, "fid": -0.0001, "id": "clean", "attack": "clean", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {}, "seconds": 14.3899, "sec_per_img": 0.0719}
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 32/200  47s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 64/200  91s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 96/200  136s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 128/200  181s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 160/200  226s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 192/200  271s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 200/200  292s
+DONE {"n_images": 200, "n_clean_correct": 160, "clean_acc": 80.0, "asr": 0.625, "asr_8bit": 0.0, "psnr": 84.6877, "ssim": 1.0, "linf255": 0.4322, "l2": 0.0231, "l0_pix_any": 49786.8875, "l0_pix_8bit": 1.8813, "l0_entries_any": 135844.9562, "lpips": 0.0, "musiq": 54.1975, "fid": 0.6424, "id": "paper_raw_k4310", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": 4310, "step": "raw"}, "seconds": 291.6449, "sec_per_img": 1.4582}
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 32/200  45s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 64/200  90s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 96/200  134s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 128/200  179s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 160/200  224s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 192/200  269s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 200/200  290s
+DONE {"n_images": 200, "n_clean_correct": 160, "clean_acc": 80.0, "asr": 62.5, "asr_8bit": 63.75, "psnr": 45.8022, "ssim": 0.9876, "linf255": 8.0, "l2": 1.9938, "l0_pix_any": 49958.0125, "l0_pix_8bit": 14356.7313, "l0_entries_any": 148954.5938, "lpips": 0.0079, "musiq": 53.2593, "fid": 8.2149, "id": "paper_sign_k1000", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": 1000, "step": "sign"}, "seconds": 290.3237, "sec_per_img": 1.4516}
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 32/200  45s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 64/200  90s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 96/200  135s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 128/200  180s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 160/200  224s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 192/200  269s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 200/200  290s
+DONE {"n_images": 200, "n_clean_correct": 160, "clean_acc": 80.0, "asr": 90.0, "asr_8bit": 90.0, "psnr": 42.6003, "ssim": 0.9763, "linf255": 8.0, "l2": 2.8808, "l0_pix_any": 49950.25, "l0_pix_8bit": 28077.5125, "l0_entries_any": 148953.975, "lpips": 0.0152, "musiq": 52.9772, "fid": 13.1172, "id": "paper_sign_k2040", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": 2040, "step": "sign"}, "seconds": 290.2771, "sec_per_img": 1.4514}
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 32/200  44s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 64/200  89s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 96/200  134s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 128/200  179s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 160/200  224s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 192/200  269s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 200/200  290s
+DONE {"n_images": 200, "n_clean_correct": 160, "clean_acc": 80.0, "asr": 98.125, "asr_8bit": 98.125, "psnr": 39.3129, "ssim": 0.9545, "linf255": 8.0, "l2": 4.2043, "l0_pix_any": 49941.0125, "l0_pix_8bit": 42103.875, "l0_entries_any": 148928.05, "lpips": 0.0295, "musiq": 52.2909, "fid": 19.3194, "id": "paper_sign_k4310", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": 4310, "step": "sign"}, "seconds": 289.7957, "sec_per_img": 1.449}
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 32/200  45s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 64/200  90s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 96/200  135s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 128/200  180s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 160/200  225s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 192/200  270s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 200/200  290s
+DONE {"n_images": 200, "n_clean_correct": 160, "clean_acc": 80.0, "asr": 100.0, "asr_8bit": 100.0, "psnr": 35.8829, "ssim": 0.9131, "linf255": 8.0, "l2": 6.2384, "l0_pix_any": 49913.7438, "l0_pix_8bit": 48508.2875, "l0_entries_any": 148855.325, "lpips": 0.057, "musiq": 50.9191, "fid": 29.8879, "id": "paper_sign_k9700", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": 9700, "step": "sign"}, "seconds": 290.2872, "sec_per_img": 1.4514}
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 32/200  45s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 64/200  90s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 96/200  135s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 128/200  180s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 160/200  225s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 192/200  270s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 200/200  290s
+DONE {"n_images": 200, "n_clean_correct": 160, "clean_acc": 80.0, "asr": 86.875, "asr_8bit": 86.25, "psnr": 43.4294, "ssim": 0.9803, "linf255": 10.2078, "l2": 2.6216, "l0_pix_any": 50059.5875, "l0_pix_8bit": 11175.3687, "l0_entries_any": 149049.1313, "lpips": 0.0131, "musiq": 52.9425, "fid": 11.4918, "id": "repo_k4310", "attack": "repo", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": 4310}, "seconds": 290.4853, "sec_per_img": 1.4524}
+pgd__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 32/200  43s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 64/200  87s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 96/200  130s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 128/200  173s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 160/200  216s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 192/200  259s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 200/200  279s
+DONE {"n_images": 200, "n_clean_correct": 160, "clean_acc": 80.0, "asr": 100.0, "asr_8bit": 100.0, "psnr": 33.1043, "ssim": 0.8754, "linf255": 8.0, "l2": 8.5868, "l0_pix_any": 50130.0687, "l0_pix_8bit": 50122.6562, "l0_entries_any": 140843.9813, "lpips": 0.1185, "musiq": 48.1372, "fid": 57.6195, "id": "pgd", "attack": "pgd", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {}, "seconds": 279.1059, "sec_per_img": 1.3955}
+mim__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 32/200  43s
+mim__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 64/200  87s
+mim__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 96/200  130s
+mim__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 128/200  174s
+mim__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 160/200  218s
+mim__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 192/200  261s
+mim__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 200/200  282s
+DONE {"n_images": 200, "n_clean_correct": 160, "clean_acc": 80.0, "asr": 100.0, "asr_8bit": 100.0, "psnr": 30.441, "ssim": 0.8003, "linf255": 8.0, "l2": 11.665, "l0_pix_any": 50046.625, "l0_pix_8bit": 50046.625, "l0_entries_any": 147995.925, "lpips": 0.199, "musiq": 45.0165, "fid": 79.4702, "id": "mim", "attack": "mim", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {}, "seconds": 281.5953, "sec_per_img": 1.408}
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+clean__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 32/200  3s
+clean__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 64/200  5s
+clean__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 96/200  7s
+clean__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 128/200  9s
+clean__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 160/200  11s
+clean__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 192/200  13s
+clean__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 200/200  14s
+DONE {"n_images": 200, "n_clean_correct": 159, "clean_acc": 79.5, "asr": 0.0, "asr_8bit": 0.0, "psnr": NaN, "ssim": 1.0, "linf255": 0.0, "l2": 0.0, "l0_pix_any": 0.0, "l0_pix_8bit": 0.0, "l0_entries_any": 0.0, "lpips": 0.0, "musiq": 54.8724, "fid": -0.0001, "id": "clean", "attack": "clean", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 600, "n": 200, "cfg": {}, "seconds": 14.2364, "sec_per_img": 0.0712}
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 32/200  46s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 64/200  91s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 96/200  136s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 128/200  180s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 160/200  225s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 192/200  270s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 200/200  291s
+DONE {"n_images": 200, "n_clean_correct": 159, "clean_acc": 79.5, "asr": 3.1447, "asr_8bit": 0.0, "psnr": 84.8578, "ssim": 1.0, "linf255": 0.4182, "l2": 0.0226, "l0_pix_any": 49645.3962, "l0_pix_8bit": 1.8679, "l0_entries_any": 135375.3396, "lpips": 0.0, "musiq": 54.8716, "fid": 0.7052, "id": "paper_raw_k4310", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 600, "n": 200, "cfg": {"k": 4310, "step": "raw"}, "seconds": 291.2981, "sec_per_img": 1.4565}
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 32/200  45s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 64/200  90s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 96/200  134s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 128/200  179s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 160/200  224s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 192/200  269s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 200/200  290s
+DONE {"n_images": 200, "n_clean_correct": 159, "clean_acc": 79.5, "asr": 61.6352, "asr_8bit": 61.0063, "psnr": 45.8127, "ssim": 0.9874, "linf255": 8.0, "l2": 1.9915, "l0_pix_any": 49841.5031, "l0_pix_8bit": 14941.3522, "l0_entries_any": 148477.1447, "lpips": 0.009, "musiq": 53.8629, "fid": 8.1929, "id": "paper_sign_k1000", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 600, "n": 200, "cfg": {"k": 1000, "step": "sign"}, "seconds": 289.941, "sec_per_img": 1.4497}
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 32/200  45s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 64/200  90s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 96/200  135s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 128/200  180s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 160/200  225s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 192/200  270s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 200/200  291s
+DONE {"n_images": 200, "n_clean_correct": 159, "clean_acc": 79.5, "asr": 84.2767, "asr_8bit": 83.6478, "psnr": 42.6315, "ssim": 0.9758, "linf255": 8.0, "l2": 2.8709, "l0_pix_any": 49830.4025, "l0_pix_8bit": 28528.8491, "l0_entries_any": 148476.9937, "lpips": 0.0179, "musiq": 53.3976, "fid": 13.3004, "id": "paper_sign_k2040", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 600, "n": 200, "cfg": {"k": 2040, "step": "sign"}, "seconds": 290.5128, "sec_per_img": 1.4526}
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 32/200  45s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 64/200  90s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 96/200  135s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 128/200  180s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 160/200  225s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 192/200  270s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 200/200  290s
+DONE {"n_images": 200, "n_clean_correct": 159, "clean_acc": 79.5, "asr": 98.1132, "asr_8bit": 98.1132, "psnr": 39.3439, "ssim": 0.9533, "linf255": 8.0, "l2": 4.1901, "l0_pix_any": 49810.6478, "l0_pix_8bit": 42289.6289, "l0_entries_any": 148416.3208, "lpips": 0.0341, "musiq": 52.5875, "fid": 21.0717, "id": "paper_sign_k4310", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 600, "n": 200, "cfg": {"k": 4310, "step": "sign"}, "seconds": 290.4341, "sec_per_img": 1.4522}
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 32/200  45s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 64/200  90s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 96/200  135s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 128/200  180s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 160/200  225s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 192/200  270s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 200/200  290s
+DONE {"n_images": 200, "n_clean_correct": 159, "clean_acc": 79.5, "asr": 100.0, "asr_8bit": 100.0, "psnr": 35.8998, "ssim": 0.9101, "linf255": 8.0, "l2": 6.2276, "l0_pix_any": 49784.6541, "l0_pix_8bit": 48384.1006, "l0_entries_any": 148346.8931, "lpips": 0.0648, "musiq": 51.0141, "fid": 32.2038, "id": "paper_sign_k9700", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 600, "n": 200, "cfg": {"k": 9700, "step": "sign"}, "seconds": 290.4022, "sec_per_img": 1.452}
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 32/200  45s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 64/200  90s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 96/200  135s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 128/200  180s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 160/200  225s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 192/200  270s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 200/200  291s
+DONE {"n_images": 200, "n_clean_correct": 159, "clean_acc": 79.5, "asr": 88.6792, "asr_8bit": 88.6792, "psnr": 43.484, "ssim": 0.98, "linf255": 10.1748, "l2": 2.6079, "l0_pix_any": 50000.7296, "l0_pix_8bit": 11238.9874, "l0_entries_any": 148672.7547, "lpips": 0.0158, "musiq": 53.4207, "fid": 13.6497, "id": "repo_k4310", "attack": "repo", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 600, "n": 200, "cfg": {"k": 4310}, "seconds": 290.5681, "sec_per_img": 1.4528}
+pgd__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 32/200  43s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 64/200  87s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 96/200  130s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 128/200  173s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 160/200  216s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 192/200  259s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 200/200  279s
+DONE {"n_images": 200, "n_clean_correct": 159, "clean_acc": 79.5, "asr": 100.0, "asr_8bit": 100.0, "psnr": 33.1448, "ssim": 0.8689, "linf255": 8.0, "l2": 8.5478, "l0_pix_any": 50113.5283, "l0_pix_8bit": 50106.0943, "l0_entries_any": 140512.8805, "lpips": 0.129, "musiq": 48.6308, "fid": 60.3486, "id": "pgd", "attack": "pgd", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 600, "n": 200, "cfg": {}, "seconds": 279.355, "sec_per_img": 1.3968}
+mim__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 32/200  43s
+mim__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 64/200  87s
+mim__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 96/200  130s
+mim__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 128/200  173s
+mim__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 160/200  217s
+mim__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 192/200  260s
+mim__vit_b_16-IMAGENET1K_V1__s0_o600_n200: 200/200  280s
+DONE {"n_images": 200, "n_clean_correct": 159, "clean_acc": 79.5, "asr": 100.0, "asr_8bit": 100.0, "psnr": 30.4699, "ssim": 0.7901, "linf255": 8.0, "l2": 11.6274, "l0_pix_any": 49974.9119, "l0_pix_8bit": 49974.9119, "l0_entries_any": 147616.2893, "lpips": 0.2134, "musiq": 45.6853, "fid": 84.3944, "id": "mim", "attack": "mim", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 600, "n": 200, "cfg": {}, "seconds": 279.6317, "sec_per_img": 1.3982}
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+clean__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 32/200  3s
+clean__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 64/200  5s
+clean__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 96/200  7s
+clean__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 128/200  9s
+clean__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 160/200  11s
+clean__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 192/200  14s
+clean__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 200/200  14s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 0.0, "asr_8bit": 0.0, "psnr": NaN, "ssim": 1.0, "linf255": 0.0, "l2": 0.0, "l0_pix_any": 0.0, "l0_pix_8bit": 0.0, "l0_entries_any": 0.0, "lpips": 0.0, "musiq": 54.4692, "fid": -0.0001, "id": "clean", "attack": "clean", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 800, "n": 200, "cfg": {}, "seconds": 14.3732, "sec_per_img": 0.0719}
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 32/200  46s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 64/200  91s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 96/200  136s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 128/200  180s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 160/200  225s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 192/200  270s
+paper_raw_k4310__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 200/200  291s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 2.994, "asr_8bit": 0.0, "psnr": 84.6222, "ssim": 1.0, "linf255": 0.4252, "l2": 0.0233, "l0_pix_any": 49834.1437, "l0_pix_8bit": 2.0599, "l0_entries_any": 135695.7425, "lpips": 0.0, "musiq": 54.4686, "fid": 0.627, "id": "paper_raw_k4310", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 800, "n": 200, "cfg": {"k": 4310, "step": "raw"}, "seconds": 291.0934, "sec_per_img": 1.4555}
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 32/200  45s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 64/200  90s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 96/200  135s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 128/200  179s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 160/200  224s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 192/200  269s
+paper_sign_k1000__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 200/200  290s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 66.4671, "asr_8bit": 65.8683, "psnr": 45.8083, "ssim": 0.9878, "linf255": 8.0, "l2": 1.9922, "l0_pix_any": 50003.3413, "l0_pix_8bit": 14452.6168, "l0_entries_any": 149223.1677, "lpips": 0.0072, "musiq": 53.6904, "fid": 8.3295, "id": "paper_sign_k1000", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 800, "n": 200, "cfg": {"k": 1000, "step": "sign"}, "seconds": 290.2024, "sec_per_img": 1.451}
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 32/200  45s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 64/200  90s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 96/200  135s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 128/200  180s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 160/200  225s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 192/200  270s
+paper_sign_k2040__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 200/200  291s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 87.4251, "asr_8bit": 87.4251, "psnr": 42.6527, "ssim": 0.9766, "linf255": 8.0, "l2": 2.8633, "l0_pix_any": 49994.0, "l0_pix_8bit": 27732.0479, "l0_entries_any": 149212.4132, "lpips": 0.0143, "musiq": 53.3084, "fid": 12.9994, "id": "paper_sign_k2040", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 800, "n": 200, "cfg": {"k": 2040, "step": "sign"}, "seconds": 290.6831, "sec_per_img": 1.4534}
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 32/200  45s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 64/200  90s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 96/200  135s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 128/200  180s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 160/200  225s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 192/200  270s
+paper_sign_k4310__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 200/200  291s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 98.8024, "asr_8bit": 98.8024, "psnr": 39.3641, "ssim": 0.9548, "linf255": 8.0, "l2": 4.1804, "l0_pix_any": 49979.2455, "l0_pix_8bit": 41835.8623, "l0_entries_any": 149186.0898, "lpips": 0.0277, "musiq": 52.3756, "fid": 20.0999, "id": "paper_sign_k4310", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 800, "n": 200, "cfg": {"k": 4310, "step": "sign"}, "seconds": 290.8055, "sec_per_img": 1.454}
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 32/200  45s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 64/200  90s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 96/200  135s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 128/200  180s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 160/200  225s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 192/200  270s
+paper_sign_k9700__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 200/200  290s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 100.0, "asr_8bit": 100.0, "psnr": 35.9363, "ssim": 0.9133, "linf255": 8.0, "l2": 6.2017, "l0_pix_any": 49969.2934, "l0_pix_8bit": 48507.1497, "l0_entries_any": 149136.7665, "lpips": 0.0548, "musiq": 50.8836, "fid": 31.2764, "id": "paper_sign_k9700", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 800, "n": 200, "cfg": {"k": 9700, "step": "sign"}, "seconds": 290.437, "sec_per_img": 1.4522}
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 32/200  45s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 64/200  90s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 96/200  135s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 128/200  180s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 160/200  225s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 192/200  270s
+repo_k4310__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 200/200  291s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 88.6228, "asr_8bit": 88.6228, "psnr": 43.4667, "ssim": 0.9804, "linf255": 10.2043, "l2": 2.6119, "l0_pix_any": 50067.2216, "l0_pix_8bit": 10939.006, "l0_entries_any": 149220.7365, "lpips": 0.013, "musiq": 53.1846, "fid": 13.0399, "id": "repo_k4310", "attack": "repo", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 800, "n": 200, "cfg": {"k": 4310}, "seconds": 290.881, "sec_per_img": 1.4544}
+pgd__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 32/200  43s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 64/200  87s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 96/200  130s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 128/200  174s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 160/200  217s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 192/200  261s
+pgd__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 200/200  281s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 100.0, "asr_8bit": 100.0, "psnr": 33.1435, "ssim": 0.8738, "linf255": 8.0, "l2": 8.5465, "l0_pix_any": 50129.6826, "l0_pix_8bit": 50121.8862, "l0_entries_any": 140679.5449, "lpips": 0.1158, "musiq": 48.6716, "fid": 63.8749, "id": "pgd", "attack": "pgd", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 800, "n": 200, "cfg": {}, "seconds": 280.7661, "sec_per_img": 1.4038}
+mim__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 32/200  43s
+mim__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 64/200  87s
+mim__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 96/200  130s
+mim__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 128/200  173s
+mim__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 160/200  216s
+mim__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 192/200  260s
+mim__vit_b_16-IMAGENET1K_V1__s0_o800_n200: 200/200  280s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 100.0, "asr_8bit": 100.0, "psnr": 30.4423, "ssim": 0.798, "linf255": 8.0, "l2": 11.6627, "l0_pix_any": 50070.5569, "l0_pix_8bit": 50070.5569, "l0_entries_any": 148168.3892, "lpips": 0.1971, "musiq": 45.7596, "fid": 85.9152, "id": "mim", "attack": "mim", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 800, "n": 200, "cfg": {}, "seconds": 280.2759, "sec_per_img": 1.4014}
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+abl_full__convnext_base-IMAGENET1K_V1__s0_o200_n200: 32/200  38s
+abl_full__convnext_base-IMAGENET1K_V1__s0_o200_n200: 64/200  74s
+abl_full__convnext_base-IMAGENET1K_V1__s0_o200_n200: 96/200  109s
+abl_full__convnext_base-IMAGENET1K_V1__s0_o200_n200: 128/200  145s
+abl_full__convnext_base-IMAGENET1K_V1__s0_o200_n200: 160/200  181s
+abl_full__convnext_base-IMAGENET1K_V1__s0_o200_n200: 192/200  217s
+abl_full__convnext_base-IMAGENET1K_V1__s0_o200_n200: 200/200  226s
+DONE {"n_images": 200, "n_clean_correct": 170, "clean_acc": 85.0, "asr": 100.0, "asr_8bit": 100.0, "psnr": 40.6037, "ssim": 0.9677, "linf255": 8.0, "l2": 3.6212, "l0_pix_any": 50069.4353, "l0_pix_8bit": 25340.2294, "l0_entries_any": 149638.7294, "lpips": 0.0155, "musiq": 51.9117, "fid": 19.9284, "id": "abl_full", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": 4310, "step": "sign"}, "seconds": 226.181, "sec_per_img": 1.1309}
+abl_no_freq__convnext_base-IMAGENET1K_V1__s0_o200_n200: 32/200  35s
+abl_no_freq__convnext_base-IMAGENET1K_V1__s0_o200_n200: 64/200  71s
+abl_no_freq__convnext_base-IMAGENET1K_V1__s0_o200_n200: 96/200  107s
+abl_no_freq__convnext_base-IMAGENET1K_V1__s0_o200_n200: 128/200  143s
+abl_no_freq__convnext_base-IMAGENET1K_V1__s0_o200_n200: 160/200  178s
+abl_no_freq__convnext_base-IMAGENET1K_V1__s0_o200_n200: 192/200  214s
+abl_no_freq__convnext_base-IMAGENET1K_V1__s0_o200_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 170, "clean_acc": 85.0, "asr": 100.0, "asr_8bit": 100.0, "psnr": 41.4425, "ssim": 0.9726, "linf255": 8.0, "l2": 3.2871, "l0_pix_any": 4307.4882, "l0_pix_8bit": 4307.4882, "l0_entries_any": 12572.8882, "lpips": 0.0144, "musiq": 52.1405, "fid": 22.5939, "id": "abl_no_freq", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": 4310, "step": "sign", "use_freq": false}, "seconds": 223.8412, "sec_per_img": 1.1192}
+abl_ce_loss__convnext_base-IMAGENET1K_V1__s0_o200_n200: 32/200  35s
+abl_ce_loss__convnext_base-IMAGENET1K_V1__s0_o200_n200: 64/200  71s
+abl_ce_loss__convnext_base-IMAGENET1K_V1__s0_o200_n200: 96/200  107s
+abl_ce_loss__convnext_base-IMAGENET1K_V1__s0_o200_n200: 128/200  143s
+abl_ce_loss__convnext_base-IMAGENET1K_V1__s0_o200_n200: 160/200  179s
+abl_ce_loss__convnext_base-IMAGENET1K_V1__s0_o200_n200: 192/200  214s
+abl_ce_loss__convnext_base-IMAGENET1K_V1__s0_o200_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 170, "clean_acc": 85.0, "asr": 99.4118, "asr_8bit": 99.4118, "psnr": 40.6251, "ssim": 0.9678, "linf255": 8.0, "l2": 3.6122, "l0_pix_any": 50066.4412, "l0_pix_8bit": 25129.8588, "l0_entries_any": 149638.9235, "lpips": 0.0155, "musiq": 51.96, "fid": 20.2171, "id": "abl_ce_loss", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": 4310, "step": "sign", "loss": "ce"}, "seconds": 224.173, "sec_per_img": 1.1209}
+abl_random_mask__convnext_base-IMAGENET1K_V1__s0_o200_n200: 32/200  35s
+abl_random_mask__convnext_base-IMAGENET1K_V1__s0_o200_n200: 64/200  70s
+abl_random_mask__convnext_base-IMAGENET1K_V1__s0_o200_n200: 96/200  105s
+abl_random_mask__convnext_base-IMAGENET1K_V1__s0_o200_n200: 128/200  140s
+abl_random_mask__convnext_base-IMAGENET1K_V1__s0_o200_n200: 160/200  174s
+abl_random_mask__convnext_base-IMAGENET1K_V1__s0_o200_n200: 192/200  209s
+abl_random_mask__convnext_base-IMAGENET1K_V1__s0_o200_n200: 200/200  219s
+DONE {"n_images": 200, "n_clean_correct": 170, "clean_acc": 85.0, "asr": 89.4118, "asr_8bit": 89.4118, "psnr": 41.0251, "ssim": 0.9734, "linf255": 8.0, "l2": 3.4492, "l0_pix_any": 50016.4765, "l0_pix_8bit": 38717.8, "l0_entries_any": 149641.0294, "lpips": 0.0087, "musiq": 52.311, "fid": 8.8834, "id": "abl_random_mask", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": 4310, "step": "sign", "mask_mode": "random"}, "seconds": 218.9734, "sec_per_img": 1.0949}
+abl_no_mask__convnext_base-IMAGENET1K_V1__s0_o200_n200: 32/200  35s
+abl_no_mask__convnext_base-IMAGENET1K_V1__s0_o200_n200: 64/200  70s
+abl_no_mask__convnext_base-IMAGENET1K_V1__s0_o200_n200: 96/200  105s
+abl_no_mask__convnext_base-IMAGENET1K_V1__s0_o200_n200: 128/200  140s
+abl_no_mask__convnext_base-IMAGENET1K_V1__s0_o200_n200: 160/200  175s
+abl_no_mask__convnext_base-IMAGENET1K_V1__s0_o200_n200: 192/200  210s
+abl_no_mask__convnext_base-IMAGENET1K_V1__s0_o200_n200: 200/200  219s
+DONE {"n_images": 200, "n_clean_correct": 170, "clean_acc": 85.0, "asr": 100.0, "asr_8bit": 100.0, "psnr": 30.8898, "ssim": 0.8, "linf255": 8.0, "l2": 11.078, "l0_pix_any": 50060.2, "l0_pix_8bit": 50040.4353, "l0_entries_any": 149707.5765, "lpips": 0.1308, "musiq": 46.5329, "fid": 71.5972, "id": "abl_no_mask", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": null, "step": "sign"}, "seconds": 218.9168, "sec_per_img": 1.0946}
+abl_entry_mask__convnext_base-IMAGENET1K_V1__s0_o200_n200: 32/200  35s
+abl_entry_mask__convnext_base-IMAGENET1K_V1__s0_o200_n200: 64/200  71s
+abl_entry_mask__convnext_base-IMAGENET1K_V1__s0_o200_n200: 96/200  107s
+abl_entry_mask__convnext_base-IMAGENET1K_V1__s0_o200_n200: 128/200  143s
+abl_entry_mask__convnext_base-IMAGENET1K_V1__s0_o200_n200: 160/200  179s
+abl_entry_mask__convnext_base-IMAGENET1K_V1__s0_o200_n200: 192/200  214s
+abl_entry_mask__convnext_base-IMAGENET1K_V1__s0_o200_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 170, "clean_acc": 85.0, "asr": 99.4118, "asr_8bit": 99.4118, "psnr": 40.7404, "ssim": 0.9685, "linf255": 8.0, "l2": 3.5647, "l0_pix_any": 50072.6471, "l0_pix_8bit": 26401.0588, "l0_entries_any": 149640.7765, "lpips": 0.0147, "musiq": 51.8153, "fid": 20.9656, "id": "abl_entry_mask", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": 12930, "step": "sign", "mask_mode": "entry"}, "seconds": 224.0844, "sec_per_img": 1.1204}
+abl_dynamic_target__convnext_base-IMAGENET1K_V1__s0_o200_n200: 32/200  35s
+abl_dynamic_target__convnext_base-IMAGENET1K_V1__s0_o200_n200: 64/200  70s
+abl_dynamic_target__convnext_base-IMAGENET1K_V1__s0_o200_n200: 96/200  106s
+abl_dynamic_target__convnext_base-IMAGENET1K_V1__s0_o200_n200: 128/200  141s
+abl_dynamic_target__convnext_base-IMAGENET1K_V1__s0_o200_n200: 160/200  177s
+abl_dynamic_target__convnext_base-IMAGENET1K_V1__s0_o200_n200: 192/200  212s
+abl_dynamic_target__convnext_base-IMAGENET1K_V1__s0_o200_n200: 200/200  221s
+DONE {"n_images": 200, "n_clean_correct": 170, "clean_acc": 85.0, "asr": 100.0, "asr_8bit": 100.0, "psnr": 40.6056, "ssim": 0.9677, "linf255": 8.0, "l2": 3.6203, "l0_pix_any": 50072.2353, "l0_pix_8bit": 25389.4176, "l0_entries_any": 149642.8, "lpips": 0.0156, "musiq": 51.9133, "fid": 20.2272, "id": "abl_dynamic_target", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": 4310, "step": "sign", "target": "dynamic"}, "seconds": 221.4701, "sec_per_img": 1.1074}
+abl_tau55__convnext_base-IMAGENET1K_V1__s0_o200_n200: 32/200  35s
+abl_tau55__convnext_base-IMAGENET1K_V1__s0_o200_n200: 64/200  71s
+abl_tau55__convnext_base-IMAGENET1K_V1__s0_o200_n200: 96/200  107s
+abl_tau55__convnext_base-IMAGENET1K_V1__s0_o200_n200: 128/200  143s
+abl_tau55__convnext_base-IMAGENET1K_V1__s0_o200_n200: 160/200  179s
+abl_tau55__convnext_base-IMAGENET1K_V1__s0_o200_n200: 192/200  214s
+abl_tau55__convnext_base-IMAGENET1K_V1__s0_o200_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 170, "clean_acc": 85.0, "asr": 98.8235, "asr_8bit": 98.2353, "psnr": 39.3368, "ssim": 0.9585, "linf255": 8.0, "l2": 4.1914, "l0_pix_any": 50046.1059, "l0_pix_8bit": 36961.8882, "l0_entries_any": 149574.0706, "lpips": 0.0192, "musiq": 51.6868, "fid": 16.0915, "id": "abl_tau55", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": 4310, "step": "sign", "tau": 55}, "seconds": 224.0769, "sec_per_img": 1.1204}
+abl_lowpass_control_tau0__convnext_base-IMAGENET1K_V1__s0_o200_n200: 32/200  36s
+abl_lowpass_control_tau0__convnext_base-IMAGENET1K_V1__s0_o200_n200: 64/200  71s
+abl_lowpass_control_tau0__convnext_base-IMAGENET1K_V1__s0_o200_n200: 96/200  107s
+abl_lowpass_control_tau0__convnext_base-IMAGENET1K_V1__s0_o200_n200: 128/200  143s
+abl_lowpass_control_tau0__convnext_base-IMAGENET1K_V1__s0_o200_n200: 160/200  179s
+abl_lowpass_control_tau0__convnext_base-IMAGENET1K_V1__s0_o200_n200: 192/200  214s
+abl_lowpass_control_tau0__convnext_base-IMAGENET1K_V1__s0_o200_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 170, "clean_acc": 85.0, "asr": 100.0, "asr_8bit": 100.0, "psnr": 41.4434, "ssim": 0.9726, "linf255": 8.0, "l2": 3.2867, "l0_pix_any": 50173.8824, "l0_pix_8bit": 4307.5059, "l0_entries_any": 149035.6118, "lpips": 0.0145, "musiq": 52.1596, "fid": 22.9331, "id": "abl_lowpass_control_tau0", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": 4310, "step": "sign", "tau": 0}, "seconds": 224.1382, "sec_per_img": 1.1207}
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+abl_full__convnext_base-IMAGENET1K_V1__s0_o400_n200: 32/200  37s
+abl_full__convnext_base-IMAGENET1K_V1__s0_o400_n200: 64/200  73s
+abl_full__convnext_base-IMAGENET1K_V1__s0_o400_n200: 96/200  109s
+abl_full__convnext_base-IMAGENET1K_V1__s0_o400_n200: 128/200  145s
+abl_full__convnext_base-IMAGENET1K_V1__s0_o400_n200: 160/200  181s
+abl_full__convnext_base-IMAGENET1K_V1__s0_o400_n200: 192/200  216s
+abl_full__convnext_base-IMAGENET1K_V1__s0_o400_n200: 200/200  226s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 100.0, "asr_8bit": 100.0, "psnr": 40.6039, "ssim": 0.967, "linf255": 8.0, "l2": 3.6219, "l0_pix_any": 49980.479, "l0_pix_8bit": 25153.9341, "l0_entries_any": 149012.7006, "lpips": 0.0148, "musiq": 52.2774, "fid": 17.5379, "id": "abl_full", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": 4310, "step": "sign"}, "seconds": 226.0334, "sec_per_img": 1.1302}
+abl_no_freq__convnext_base-IMAGENET1K_V1__s0_o400_n200: 32/200  35s
+abl_no_freq__convnext_base-IMAGENET1K_V1__s0_o400_n200: 64/200  71s
+abl_no_freq__convnext_base-IMAGENET1K_V1__s0_o400_n200: 96/200  107s
+abl_no_freq__convnext_base-IMAGENET1K_V1__s0_o400_n200: 128/200  143s
+abl_no_freq__convnext_base-IMAGENET1K_V1__s0_o400_n200: 160/200  178s
+abl_no_freq__convnext_base-IMAGENET1K_V1__s0_o400_n200: 192/200  214s
+abl_no_freq__convnext_base-IMAGENET1K_V1__s0_o400_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 100.0, "asr_8bit": 100.0, "psnr": 41.452, "ssim": 0.972, "linf255": 8.0, "l2": 3.284, "l0_pix_any": 4306.1198, "l0_pix_8bit": 4306.1198, "l0_entries_any": 12551.3353, "lpips": 0.0139, "musiq": 52.6198, "fid": 18.9503, "id": "abl_no_freq", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": 4310, "step": "sign", "use_freq": false}, "seconds": 223.8381, "sec_per_img": 1.1192}
+abl_ce_loss__convnext_base-IMAGENET1K_V1__s0_o400_n200: 32/200  35s
+abl_ce_loss__convnext_base-IMAGENET1K_V1__s0_o400_n200: 64/200  71s
+abl_ce_loss__convnext_base-IMAGENET1K_V1__s0_o400_n200: 96/200  107s
+abl_ce_loss__convnext_base-IMAGENET1K_V1__s0_o400_n200: 128/200  143s
+abl_ce_loss__convnext_base-IMAGENET1K_V1__s0_o400_n200: 160/200  179s
+abl_ce_loss__convnext_base-IMAGENET1K_V1__s0_o400_n200: 192/200  214s
+abl_ce_loss__convnext_base-IMAGENET1K_V1__s0_o400_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 98.8024, "asr_8bit": 98.8024, "psnr": 40.6141, "ssim": 0.967, "linf255": 8.0, "l2": 3.6174, "l0_pix_any": 49990.018, "l0_pix_8bit": 24918.0359, "l0_entries_any": 149011.7904, "lpips": 0.015, "musiq": 52.3728, "fid": 18.1811, "id": "abl_ce_loss", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": 4310, "step": "sign", "loss": "ce"}, "seconds": 224.1229, "sec_per_img": 1.1206}
+abl_random_mask__convnext_base-IMAGENET1K_V1__s0_o400_n200: 32/200  35s
+abl_random_mask__convnext_base-IMAGENET1K_V1__s0_o400_n200: 64/200  70s
+abl_random_mask__convnext_base-IMAGENET1K_V1__s0_o400_n200: 96/200  105s
+abl_random_mask__convnext_base-IMAGENET1K_V1__s0_o400_n200: 128/200  140s
+abl_random_mask__convnext_base-IMAGENET1K_V1__s0_o400_n200: 160/200  175s
+abl_random_mask__convnext_base-IMAGENET1K_V1__s0_o400_n200: 192/200  210s
+abl_random_mask__convnext_base-IMAGENET1K_V1__s0_o400_n200: 200/200  219s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 88.024, "asr_8bit": 88.024, "psnr": 41.0534, "ssim": 0.9741, "linf255": 8.0, "l2": 3.4389, "l0_pix_any": 49913.012, "l0_pix_8bit": 38614.7904, "l0_entries_any": 148950.2455, "lpips": 0.0076, "musiq": 52.5316, "fid": 8.1841, "id": "abl_random_mask", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": 4310, "step": "sign", "mask_mode": "random"}, "seconds": 219.1248, "sec_per_img": 1.0956}
+abl_no_mask__convnext_base-IMAGENET1K_V1__s0_o400_n200: 32/200  35s
+abl_no_mask__convnext_base-IMAGENET1K_V1__s0_o400_n200: 64/200  70s
+abl_no_mask__convnext_base-IMAGENET1K_V1__s0_o400_n200: 96/200  105s
+abl_no_mask__convnext_base-IMAGENET1K_V1__s0_o400_n200: 128/200  140s
+abl_no_mask__convnext_base-IMAGENET1K_V1__s0_o400_n200: 160/200  175s
+abl_no_mask__convnext_base-IMAGENET1K_V1__s0_o400_n200: 192/200  210s
+abl_no_mask__convnext_base-IMAGENET1K_V1__s0_o400_n200: 200/200  220s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 100.0, "asr_8bit": 100.0, "psnr": 30.9223, "ssim": 0.8055, "linf255": 8.0, "l2": 11.0416, "l0_pix_any": 49996.7126, "l0_pix_8bit": 49962.3353, "l0_entries_any": 149162.3473, "lpips": 0.1217, "musiq": 47.1811, "fid": 67.2963, "id": "abl_no_mask", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": null, "step": "sign"}, "seconds": 219.8674, "sec_per_img": 1.0993}
+abl_entry_mask__convnext_base-IMAGENET1K_V1__s0_o400_n200: 32/200  35s
+abl_entry_mask__convnext_base-IMAGENET1K_V1__s0_o400_n200: 64/200  71s
+abl_entry_mask__convnext_base-IMAGENET1K_V1__s0_o400_n200: 96/200  107s
+abl_entry_mask__convnext_base-IMAGENET1K_V1__s0_o400_n200: 128/200  143s
+abl_entry_mask__convnext_base-IMAGENET1K_V1__s0_o400_n200: 160/200  179s
+abl_entry_mask__convnext_base-IMAGENET1K_V1__s0_o400_n200: 192/200  214s
+abl_entry_mask__convnext_base-IMAGENET1K_V1__s0_o400_n200: 200/200  224s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 100.0, "asr_8bit": 100.0, "psnr": 40.7517, "ssim": 0.968, "linf255": 8.0, "l2": 3.5602, "l0_pix_any": 49996.503, "l0_pix_8bit": 26245.8144, "l0_entries_any": 149038.4251, "lpips": 0.014, "musiq": 52.3427, "fid": 18.1125, "id": "abl_entry_mask", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": 12930, "step": "sign", "mask_mode": "entry"}, "seconds": 224.0563, "sec_per_img": 1.1203}
+abl_dynamic_target__convnext_base-IMAGENET1K_V1__s0_o400_n200: 32/200  35s
+abl_dynamic_target__convnext_base-IMAGENET1K_V1__s0_o400_n200: 64/200  71s
+abl_dynamic_target__convnext_base-IMAGENET1K_V1__s0_o400_n200: 96/200  106s
+abl_dynamic_target__convnext_base-IMAGENET1K_V1__s0_o400_n200: 128/200  141s
+abl_dynamic_target__convnext_base-IMAGENET1K_V1__s0_o400_n200: 160/200  177s
+abl_dynamic_target__convnext_base-IMAGENET1K_V1__s0_o400_n200: 192/200  212s
+abl_dynamic_target__convnext_base-IMAGENET1K_V1__s0_o400_n200: 200/200  222s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 100.0, "asr_8bit": 100.0, "psnr": 40.6052, "ssim": 0.967, "linf255": 8.0, "l2": 3.6213, "l0_pix_any": 49981.7844, "l0_pix_8bit": 25111.497, "l0_entries_any": 149017.7126, "lpips": 0.0149, "musiq": 52.2869, "fid": 17.7782, "id": "abl_dynamic_target", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": 4310, "step": "sign", "target": "dynamic"}, "seconds": 221.9892, "sec_per_img": 1.1099}
+abl_tau55__convnext_base-IMAGENET1K_V1__s0_o400_n200: 32/200  36s
+abl_tau55__convnext_base-IMAGENET1K_V1__s0_o400_n200: 64/200  72s
+abl_tau55__convnext_base-IMAGENET1K_V1__s0_o400_n200: 96/200  107s
+abl_tau55__convnext_base-IMAGENET1K_V1__s0_o400_n200: 128/200  143s
+abl_tau55__convnext_base-IMAGENET1K_V1__s0_o400_n200: 160/200  179s
+abl_tau55__convnext_base-IMAGENET1K_V1__s0_o400_n200: 192/200  215s
+abl_tau55__convnext_base-IMAGENET1K_V1__s0_o400_n200: 200/200  225s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 98.2036, "asr_8bit": 98.2036, "psnr": 39.2658, "ssim": 0.9571, "linf255": 8.0, "l2": 4.2258, "l0_pix_any": 49968.6826, "l0_pix_8bit": 37190.024, "l0_entries_any": 148929.5449, "lpips": 0.0187, "musiq": 52.1276, "fid": 14.8171, "id": "abl_tau55", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": 4310, "step": "sign", "tau": 55}, "seconds": 224.6922, "sec_per_img": 1.1235}
+abl_lowpass_control_tau0__convnext_base-IMAGENET1K_V1__s0_o400_n200: 32/200  36s
+abl_lowpass_control_tau0__convnext_base-IMAGENET1K_V1__s0_o400_n200: 64/200  71s
+abl_lowpass_control_tau0__convnext_base-IMAGENET1K_V1__s0_o400_n200: 96/200  107s
+abl_lowpass_control_tau0__convnext_base-IMAGENET1K_V1__s0_o400_n200: 128/200  143s
+abl_lowpass_control_tau0__convnext_base-IMAGENET1K_V1__s0_o400_n200: 160/200  179s
+abl_lowpass_control_tau0__convnext_base-IMAGENET1K_V1__s0_o400_n200: 192/200  215s

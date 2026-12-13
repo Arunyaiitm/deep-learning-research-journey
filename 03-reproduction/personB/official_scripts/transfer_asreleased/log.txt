@@ -1,0 +1,242 @@
+Using device: cuda
+  GPU: Tesla T4
+
+Loading dataset (100 samples)...
+Scanning directory: /kaggle/input/datasets/ifigotin/imagenetmini-1000/imagenet-mini/val
+Total: 100 images from 29 classes
+
+================================================================================
+TABLE 1 – CROSS-ARCHITECTURE TRANSFERABILITY (CCG + High-Frequency Attack)
+================================================================================
+
+Pre-loading target models...
+  Loading resnet50...
+Downloading: "https://download.pytorch.org/models/resnet50-0676ba61.pth" to /root/.cache/torch/hub/checkpoints/resnet50-0676ba61.pth
+  0%|          | 0.00/97.8M [00:00<?, ?B/s]  8%|▊         | 8.00M/97.8M [00:00<00:01, 83.5MB/s] 27%|██▋       | 26.0M/97.8M [00:00<00:00, 145MB/s]  45%|████▍     | 43.9M/97.8M [00:00<00:00, 164MB/s] 63%|██████▎   | 61.8M/97.8M [00:00<00:00, 173MB/s] 81%|████████  | 78.9M/97.8M [00:00<00:00, 175MB/s] 98%|█████████▊| 95.6M/97.8M [00:00<00:00, 175MB/s]100%|██████████| 97.8M/97.8M [00:00<00:00, 168MB/s]
+  Loading mobilenet_v2...
+Downloading: "https://download.pytorch.org/models/mobilenet_v2-b0353104.pth" to /root/.cache/torch/hub/checkpoints/mobilenet_v2-b0353104.pth
+  0%|          | 0.00/13.6M [00:00<?, ?B/s] 62%|██████▏   | 8.38M/13.6M [00:00<00:00, 87.6MB/s]100%|██████████| 13.6M/13.6M [00:00<00:00, 116MB/s] 
+  Loading shufflenet_v2...
+Downloading: "https://download.pytorch.org/models/shufflenetv2_x1-5666bf0f80.pth" to /root/.cache/torch/hub/checkpoints/shufflenetv2_x1-5666bf0f80.pth
+  0%|          | 0.00/8.79M [00:00<?, ?B/s] 75%|███████▌  | 6.62M/8.79M [00:00<00:00, 69.4MB/s]100%|██████████| 8.79M/8.79M [00:00<00:00, 84.5MB/s]
+  Loading densenet121...
+Downloading: "https://download.pytorch.org/models/densenet121-a639ec97.pth" to /root/.cache/torch/hub/checkpoints/densenet121-a639ec97.pth
+  0%|          | 0.00/30.8M [00:00<?, ?B/s] 26%|██▌       | 8.00M/30.8M [00:00<00:00, 83.6MB/s]100%|██████████| 30.8M/30.8M [00:00<00:00, 169MB/s] 
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  Loading vit_b_16...
+
+============================================================
+SOURCE MODEL: resnet50
+============================================================
+  Loading resnet50...
+
+  k = 100 pixels ...
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+    [20/100] WB ASR so far: 26.7%
+    [40/100] WB ASR so far: 25.0%
+    [60/100] WB ASR so far: 31.0%
+    [80/100] WB ASR so far: 28.8%
+    [100/100] WB ASR so far: 33.3%
+  WB ASR=33.3%  SSIM=0.9993  LPIPS=0.0003
+    → mobilenet_v2 ASR: 52.00%
+    → shufflenet_v2 ASR: 59.00%
+    → densenet121 ASR: 24.00%
+    → vit_b_16 ASR: 13.00%
+
+  k = 1000 pixels ...
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+    [20/100] WB ASR so far: 86.7%
+    [40/100] WB ASR so far: 82.1%
+    [60/100] WB ASR so far: 85.7%
+    [80/100] WB ASR so far: 88.5%
+    [100/100] WB ASR so far: 89.4%
+  WB ASR=89.4%  SSIM=0.9934  LPIPS=0.0042
+    → mobilenet_v2 ASR: 49.00%
+    → shufflenet_v2 ASR: 63.00%
+    → densenet121 ASR: 30.00%
+    → vit_b_16 ASR: 14.00%
+
+  k = 5000 pixels ...
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+    [20/100] WB ASR so far: 100.0%
+    [40/100] WB ASR so far: 100.0%
+    [60/100] WB ASR so far: 100.0%
+    [80/100] WB ASR so far: 100.0%
+    [100/100] WB ASR so far: 100.0%
+  WB ASR=100.0%  SSIM=0.9701  LPIPS=0.0221
+    → mobilenet_v2 ASR: 54.00%
+    → shufflenet_v2 ASR: 69.00%
+    → densenet121 ASR: 35.00%
+    → vit_b_16 ASR: 16.00%
+
+============================================================
+SOURCE MODEL: convnext_base
+============================================================
+  Loading convnext_base...
+
+  k = 100 pixels ...
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+    [20/100] WB ASR so far: 22.2%
+    [40/100] WB ASR so far: 16.2%
+    [60/100] WB ASR so far: 12.3%
+    [80/100] WB ASR so far: 11.7%
+    [100/100] WB ASR so far: 10.6%
+  WB ASR=10.6%  SSIM=0.9992  LPIPS=0.0003
+    → resnet50 ASR: 34.00%
+    → mobilenet_v2 ASR: 51.00%
+    → shufflenet_v2 ASR: 60.00%
+    → densenet121 ASR: 23.00%
+    → vit_b_16 ASR: 13.00%
+
+  k = 1000 pixels ...
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+    [20/100] WB ASR so far: 88.9%
+    [40/100] WB ASR so far: 75.7%
+    [60/100] WB ASR so far: 71.9%
+    [80/100] WB ASR so far: 66.2%
+    [100/100] WB ASR so far: 63.8%
+  WB ASR=63.8%  SSIM=0.9931  LPIPS=0.0035
+    → resnet50 ASR: 36.00%
+    → mobilenet_v2 ASR: 48.00%
+    → shufflenet_v2 ASR: 58.00%
+    → densenet121 ASR: 24.00%
+    → vit_b_16 ASR: 13.00%
+
+  k = 5000 pixels ...
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+    [20/100] WB ASR so far: 100.0%
+    [40/100] WB ASR so far: 100.0%
+    [60/100] WB ASR so far: 100.0%
+    [80/100] WB ASR so far: 100.0%
+    [100/100] WB ASR so far: 100.0%
+  WB ASR=100.0%  SSIM=0.9691  LPIPS=0.0195
+    → resnet50 ASR: 41.00%
+    → mobilenet_v2 ASR: 49.00%
+    → shufflenet_v2 ASR: 63.00%
+    → densenet121 ASR: 26.00%
+    → vit_b_16 ASR: 16.00%
+
+============================================================
+SOURCE MODEL: visionmamba_small
+============================================================
+  Loading visionmamba_small...
+  timm candidate vim_small_patch16_224_bimambav2_final_pool_mean_abs_pos_embed_with_midclstok_div2 failed: Unknown model (vim_small_patch16_224_bimambav2_final_pool_mean_abs_pos_embed_with_midclstok_div2)
+  timm candidate vim_small_patch16_224 failed: Unknown model (vim_small_patch16_224)
+  timm candidate vim_small_patch16_stride8_224 failed: Unknown model (vim_small_patch16_stride8_224)
+  timm candidate vim_tiny_patch16_224 failed: Unknown model (vim_tiny_patch16_224)
+  WARNING: Vision Mamba not available in timm. Using ViT-Small as proxy.
+
+  k = 100 pixels ...
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+    [20/100] WB ASR so far: 17.6%
+    [40/100] WB ASR so far: 15.2%
+    [60/100] WB ASR so far: 9.6%
+    [80/100] WB ASR so far: 8.3%
+    [100/100] WB ASR so far: 9.0%
+  WB ASR=9.0%  SSIM=0.9990  LPIPS=0.0003
+    → resnet50 ASR: 32.00%
+    → mobilenet_v2 ASR: 50.00%
+    → shufflenet_v2 ASR: 59.00%
+    → densenet121 ASR: 24.00%
+    → vit_b_16 ASR: 13.00%
+
+  k = 1000 pixels ...
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+    [20/100] WB ASR so far: 70.6%
+    [40/100] WB ASR so far: 69.7%
+    [60/100] WB ASR so far: 69.2%
+    [80/100] WB ASR so far: 68.1%
+    [100/100] WB ASR so far: 65.2%
+  WB ASR=65.2%  SSIM=0.9916  LPIPS=0.0045
+    → resnet50 ASR: 35.00%
+    → mobilenet_v2 ASR: 48.00%
+    → shufflenet_v2 ASR: 58.00%
+    → densenet121 ASR: 23.00%
+    → vit_b_16 ASR: 14.00%
+
+  k = 5000 pixels ...
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+    [20/100] WB ASR so far: 100.0%
+    [40/100] WB ASR so far: 100.0%
+    [60/100] WB ASR so far: 100.0%
+    [80/100] WB ASR so far: 100.0%
+    [100/100] WB ASR so far: 100.0%
+  WB ASR=100.0%  SSIM=0.9664  LPIPS=0.0234
+    → resnet50 ASR: 41.00%
+    → mobilenet_v2 ASR: 49.00%
+    → shufflenet_v2 ASR: 56.00%
+    → densenet121 ASR: 26.00%
+    → vit_b_16 ASR: 25.00%
+
+============================================================
+SOURCE MODEL: vit_b_16
+============================================================
+  Loading vit_b_16...
+
+  k = 100 pixels ...
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+    [20/100] WB ASR so far: 6.2%
+    [40/100] WB ASR so far: 20.6%
+    [60/100] WB ASR so far: 17.0%
+    [80/100] WB ASR so far: 12.7%
+    [100/100] WB ASR so far: 11.5%
+  WB ASR=11.5%  SSIM=0.9993  LPIPS=0.0003
+    → resnet50 ASR: 35.00%
+    → mobilenet_v2 ASR: 52.00%
+    → shufflenet_v2 ASR: 59.00%
+    → densenet121 ASR: 21.00%
+
+  k = 1000 pixels ...
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+    [20/100] WB ASR so far: 56.2%
+    [40/100] WB ASR so far: 61.8%
+    [60/100] WB ASR so far: 49.1%
+    [80/100] WB ASR so far: 45.1%
+    [100/100] WB ASR so far: 46.0%
+  WB ASR=46.0%  SSIM=0.9934  LPIPS=0.0043
+    → resnet50 ASR: 35.00%
+    → mobilenet_v2 ASR: 49.00%
+    → shufflenet_v2 ASR: 58.00%
+    → densenet121 ASR: 24.00%
+
+  k = 5000 pixels ...
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+    [20/100] WB ASR so far: 93.8%
+    [40/100] WB ASR so far: 97.1%
+    [60/100] WB ASR so far: 96.2%
+    [80/100] WB ASR so far: 94.4%
+    [100/100] WB ASR so far: 95.4%
+  WB ASR=95.4%  SSIM=0.9711  LPIPS=0.0236
+    → resnet50 ASR: 35.00%
+    → mobilenet_v2 ASR: 47.00%
+    → shufflenet_v2 ASR: 56.00%
+    → densenet121 ASR: 26.00%
+
+================================================================================
+TABLE 1 – Cross-Architecture Transferability (CCG + High-Frequency)
+================================================================================
+           Source    k  Source ASR (%)  Avg ASR → CNNs (%) ASR → ViT (%)   SSIM  LPIPS
+         resnet50  100           33.33               45.00          13.0 0.9993 0.0003
+         resnet50 1000           89.39               47.33          14.0 0.9934 0.0042
+         resnet50 5000          100.00               52.67          16.0 0.9701 0.0221
+    convnext_base  100           10.64               42.00          13.0 0.9992 0.0003
+    convnext_base 1000           63.83               41.50          13.0 0.9931 0.0035
+    convnext_base 5000          100.00               44.75          16.0 0.9691 0.0195
+visionmamba_small  100            8.99               41.25          13.0 0.9990 0.0003
+visionmamba_small 1000           65.17               41.00          14.0 0.9916 0.0045
+visionmamba_small 5000          100.00               43.00          25.0 0.9664 0.0234
+         vit_b_16  100           11.49               41.75            -- 0.9993 0.0003
+         vit_b_16 1000           45.98               41.50            -- 0.9934 0.0043
+         vit_b_16 5000           95.40               41.00            -- 0.9711 0.0236

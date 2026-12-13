@@ -1,0 +1,5 @@
+Model,Strategy,Adaptive_used,Iterations,Total_Time_s,Best_K,Final_ASR%,Final_SSIM
+convnext_base,Adaptive Grid Search,True,29,4180.27,3970.0,100.00,0.9845
+convnext_base,Fixed-Step Grid Search (No Adaptive),False,41,5911.37,,85.11,0.9916
+vit_b16,Adaptive Grid Search,True,41,4798.51,,93.18,0.9772
+vit_b16,Fixed-Step Grid Search (No Adaptive),False,41,4775.33,,63.64,0.9904
