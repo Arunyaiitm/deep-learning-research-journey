@@ -1,0 +1,244 @@
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+DATA = /kaggle/input/datasets/ifigotin/imagenetmini-1000/imagenet-mini/val | classes = 1000 | images = 3923 | working dir = /kaggle/working
+[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+bigframes 2.51.0 requires google-cloud-bigquery-storage<3.0.0,>=2.30.0, which is not installed.
+docker 7.2.0 requires requests>=2.26.0, but you have requests 2.25.1 which is incompatible.
+jupyterlab-server 2.28.1 requires requests>=2.31, but you have requests 2.25.1 which is incompatible.
+id 1.6.1 requires urllib3<3,>=2, but you have urllib3 1.26.20 which is incompatible.
+nilearn 0.14.1 requires requests>=2.33.0, but you have requests 2.25.1 which is incompatible.
+tuf 7.0.1 requires urllib3~=2.0, but you have urllib3 1.26.20 which is incompatible.
+ydata-profiling 4.18.4 requires requests<3,>=2.32.0, but you have requests 2.25.1 which is incompatible.
+google-colab 1.0.0 requires jupyter-server==2.20.0, but you have jupyter-server 2.12.5 which is incompatible.
+google-colab 1.0.0 requires pandas==2.2.3, but you have pandas 2.3.3 which is incompatible.
+google-colab 1.0.0 requires requests==2.32.4, but you have requests 2.25.1 which is incompatible.
+pysal 25.7 requires requests>=2.27, but you have requests 2.25.1 which is incompatible.
+moviepy 1.0.3 requires decorator<5.0,>=4.0.2, but you have decorator 5.3.1 which is incompatible.
+cudf-cu13 26.6.0 requires pyarrow<24,>=19.0.0, but you have pyarrow 26.0.1 which is incompatible.
+bigframes 2.51.0 requires requests>=2.27.1, but you have requests 2.25.1 which is incompatible.
+tweepy 4.17.0 requires requests<3,>=2.27.0, but you have requests 2.25.1 which is incompatible.
+yfinance 0.2.66 requires requests>=2.31, but you have requests 2.25.1 which is incompatible.
+blobfile 3.3.0 requires urllib3>=2, but you have urllib3 1.26.20 which is incompatible.
+sphinx 8.2.3 requires requests>=2.30.0, but you have requests 2.25.1 which is incompatible.
+google-genai 2.12.1 requires requests<3.0.0,>=2.28.1, but you have requests 2.25.1 which is incompatible.
+httpx2 2.16.0 requires idna>=3.18, but you have idna 2.10 which is incompatible.
+libpysal 4.14.1 requires requests>=2.32.0, but you have requests 2.25.1 which is incompatible.
+google-adk 2.7.1 requires requests<3,>=2.32.4, but you have requests 2.25.1 which is incompatible.[0m[31m
+[0mSun Dec 13 21:30:16 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |
+| N/A   46C    P8             12W /   70W |       0MiB /  15360MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |
+| N/A   46C    P8             11W /   70W |       0MiB /  15360MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+[33m327b40d[m[33m ([m[1;36mHEAD[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mmain[m[33m)[m Update README.md
+3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0] 2.11.0+cu130 0.26.0+cu130
+This run executes PART fillCW
+Writing cocogen_repro/core.py
+Writing cocogen_repro/run.py
+Writing cocogen_repro/baselines.py
+Writing k1_official_protocol.json
+Writing k2_corrected_main.json
+Writing k3_ablations.json
+0
+Downloading: "https://download.pytorch.org/models/convnext_base-6075fbad.pth" to /root/.cache/torch/hub/checkpoints/convnext_base-6075fbad.pth
+  0%|                                                | 0.00/338M [00:00<?, ?B/s]  4%|█▋                                      | 14.0M/338M [00:00<00:02, 146MB/s]  9%|███▍                                    | 29.2M/338M [00:00<00:02, 154MB/s] 14%|█████▌                                  | 46.5M/338M [00:00<00:01, 166MB/s] 19%|███████▌                                | 64.4M/338M [00:00<00:01, 174MB/s] 24%|█████████▌                              | 81.0M/338M [00:00<00:01, 169MB/s] 29%|███████████▍                            | 97.1M/338M [00:00<00:01, 153MB/s] 33%|█████████████▋                           | 113M/338M [00:00<00:01, 157MB/s] 38%|███████████████▌                         | 128M/338M [00:00<00:01, 156MB/s] 42%|█████████████████▎                       | 143M/338M [00:00<00:01, 155MB/s] 47%|███████████████████▏                     | 158M/338M [00:01<00:01, 106MB/s] 52%|█████████████████████▎                   | 176M/338M [00:01<00:01, 124MB/s] 56%|███████████████████████▏                 | 191M/338M [00:01<00:01, 131MB/s] 62%|█████████████████████████▏               | 208M/338M [00:01<00:00, 144MB/s] 67%|███████████████████████████▎             | 226M/338M [00:01<00:00, 154MB/s] 72%|█████████████████████████████▍           | 243M/338M [00:01<00:00, 161MB/s] 77%|███████████████████████████████▍         | 259M/338M [00:01<00:00, 157MB/s] 81%|█████████████████████████████████▎       | 274M/338M [00:01<00:00, 153MB/s] 86%|███████████████████████████████████▏     | 290M/338M [00:02<00:00, 151MB/s] 91%|█████████████████████████████████████▏   | 307M/338M [00:02<00:00, 160MB/s] 96%|███████████████████████████████████████▎ | 324M/338M [00:02<00:00, 166MB/s]100%|█████████████████████████████████████████| 338M/338M [00:02<00:00, 153MB/s]
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Downloading: "https://download.pytorch.org/models/alexnet-owt-7be5be79.pth" to /root/.cache/torch/hub/checkpoints/alexnet-owt-7be5be79.pth
+  0%|                                                | 0.00/233M [00:00<?, ?B/s]  6%|██▎                                     | 13.2M/233M [00:00<00:01, 139MB/s] 14%|█████▍                                  | 31.5M/233M [00:00<00:01, 169MB/s] 21%|████████▍                               | 49.1M/233M [00:00<00:01, 176MB/s] 29%|███████████▍                            | 66.9M/233M [00:00<00:00, 180MB/s] 36%|██████████████▍                         | 84.4M/233M [00:00<00:00, 181MB/s] 44%|█████████████████▉                       | 102M/233M [00:00<00:00, 182MB/s] 53%|█████████████████████▋                   | 123M/233M [00:00<00:00, 194MB/s] 62%|█████████████████████████▏               | 144M/233M [00:00<00:00, 200MB/s] 70%|████████████████████████████▊            | 164M/233M [00:00<00:00, 204MB/s] 79%|████████████████████████████████▍        | 184M/233M [00:01<00:00, 207MB/s] 88%|███████████████████████████████████▉     | 205M/233M [00:01<00:00, 209MB/s] 97%|███████████████████████████████████████▋ | 225M/233M [00:01<00:00, 212MB/s]100%|█████████████████████████████████████████| 233M/233M [00:01<00:00, 197MB/s]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Downloading: "https://huggingface.co/chaofengc/IQA-PyTorch-Weights/resolve/main/musiq_koniq_ckpt-e95806b9.pth" to /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+
+  0%|                                                | 0.00/104M [00:00<?, ?B/s] 19%|███████▋                                | 20.0M/104M [00:00<00:00, 209MB/s] 39%|███████████████▋                        | 40.6M/104M [00:00<00:00, 213MB/s] 59%|███████████████████████▌                | 61.0M/104M [00:00<00:00, 209MB/s] 78%|███████████████████████████████▎        | 81.1M/104M [00:00<00:00, 209MB/s] 98%|████████████████████████████████████████ | 101M/104M [00:00<00:00, 203MB/s]100%|█████████████████████████████████████████| 104M/104M [00:00<00:00, 206MB/s]
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+Downloading: "https://github.com/toshas/torch-fidelity/releases/download/v0.2.0/weights-inception-2015-12-05-6726825d.pth" to /root/.cache/torch/hub/checkpoints/weights-inception-2015-12-05-6726825d.pth
+  0%|                                               | 0.00/91.2M [00:00<?, ?B/s] 26%|██████████▏                            | 23.9M/91.2M [00:00<00:00, 249MB/s] 55%|█████████████████████▎                 | 49.8M/91.2M [00:00<00:00, 261MB/s] 83%|████████████████████████████████▌      | 76.1M/91.2M [00:00<00:00, 267MB/s]100%|███████████████████████████████████████| 91.2M/91.2M [00:00<00:00, 267MB/s]
+cw_kappa0__convnext_base-IMAGENET1K_V1__s0_o200_n200: 32/200 39s
+cw_kappa0__convnext_base-IMAGENET1K_V1__s0_o200_n200: 64/200 62s
+cw_kappa0__convnext_base-IMAGENET1K_V1__s0_o200_n200: 96/200 86s
+cw_kappa0__convnext_base-IMAGENET1K_V1__s0_o200_n200: 128/200 111s
+cw_kappa0__convnext_base-IMAGENET1K_V1__s0_o200_n200: 160/200 134s
+cw_kappa0__convnext_base-IMAGENET1K_V1__s0_o200_n200: 192/200 158s
+cw_kappa0__convnext_base-IMAGENET1K_V1__s0_o200_n200: 200/200 163s
+DONE cw_kappa0 100.0 53.4 0.9975
+cw_kappa5__convnext_base-IMAGENET1K_V1__s0_o200_n200: 32/200 38s
+cw_kappa5__convnext_base-IMAGENET1K_V1__s0_o200_n200: 64/200 76s
+cw_kappa5__convnext_base-IMAGENET1K_V1__s0_o200_n200: 96/200 108s
+cw_kappa5__convnext_base-IMAGENET1K_V1__s0_o200_n200: 128/200 153s
+cw_kappa5__convnext_base-IMAGENET1K_V1__s0_o200_n200: 160/200 205s
+cw_kappa5__convnext_base-IMAGENET1K_V1__s0_o200_n200: 192/200 237s
+cw_kappa5__convnext_base-IMAGENET1K_V1__s0_o200_n200: 200/200 245s
+DONE cw_kappa5 100.0 51.92 0.9965
+cw_kappa10__convnext_base-IMAGENET1K_V1__s0_o200_n200: 32/200 38s
+cw_kappa10__convnext_base-IMAGENET1K_V1__s0_o200_n200: 64/200 77s
+cw_kappa10__convnext_base-IMAGENET1K_V1__s0_o200_n200: 96/200 116s
+cw_kappa10__convnext_base-IMAGENET1K_V1__s0_o200_n200: 128/200 155s
+cw_kappa10__convnext_base-IMAGENET1K_V1__s0_o200_n200: 160/200 201s
+cw_kappa10__convnext_base-IMAGENET1K_V1__s0_o200_n200: 192/200 262s
+cw_kappa10__convnext_base-IMAGENET1K_V1__s0_o200_n200: 200/200 274s
+DONE cw_kappa10 100.0 49.29 0.9948
+cw_kappa20__convnext_base-IMAGENET1K_V1__s0_o200_n200: 32/200 64s
+cw_kappa20__convnext_base-IMAGENET1K_V1__s0_o200_n200: 64/200 143s
+cw_kappa20__convnext_base-IMAGENET1K_V1__s0_o200_n200: 96/200 221s
+cw_kappa20__convnext_base-IMAGENET1K_V1__s0_o200_n200: 128/200 277s
+cw_kappa20__convnext_base-IMAGENET1K_V1__s0_o200_n200: 160/200 341s
+cw_kappa20__convnext_base-IMAGENET1K_V1__s0_o200_n200: 192/200 419s
+cw_kappa20__convnext_base-IMAGENET1K_V1__s0_o200_n200: 200/200 430s
+DONE cw_kappa20 100.0 48.15 0.9946
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+cw_kappa0__convnext_base-IMAGENET1K_V1__s0_o400_n200: 32/200 31s
+cw_kappa0__convnext_base-IMAGENET1K_V1__s0_o400_n200: 64/200 63s
+cw_kappa0__convnext_base-IMAGENET1K_V1__s0_o400_n200: 96/200 108s
+cw_kappa0__convnext_base-IMAGENET1K_V1__s0_o400_n200: 128/200 139s
+cw_kappa0__convnext_base-IMAGENET1K_V1__s0_o400_n200: 160/200 163s
+cw_kappa0__convnext_base-IMAGENET1K_V1__s0_o400_n200: 192/200 201s
+cw_kappa0__convnext_base-IMAGENET1K_V1__s0_o400_n200: 200/200 208s
+DONE cw_kappa0 100.0 54.59 0.9977
+cw_kappa5__convnext_base-IMAGENET1K_V1__s0_o400_n200: 32/200 45s
+cw_kappa5__convnext_base-IMAGENET1K_V1__s0_o400_n200: 64/200 83s
+cw_kappa5__convnext_base-IMAGENET1K_V1__s0_o400_n200: 96/200 136s
+cw_kappa5__convnext_base-IMAGENET1K_V1__s0_o400_n200: 128/200 174s
+cw_kappa5__convnext_base-IMAGENET1K_V1__s0_o400_n200: 160/200 219s
+cw_kappa5__convnext_base-IMAGENET1K_V1__s0_o400_n200: 192/200 258s
+cw_kappa5__convnext_base-IMAGENET1K_V1__s0_o400_n200: 200/200 272s
+DONE cw_kappa5 100.0 52.36 0.9968
+cw_kappa10__convnext_base-IMAGENET1K_V1__s0_o400_n200: 32/200 53s
+cw_kappa10__convnext_base-IMAGENET1K_V1__s0_o400_n200: 64/200 92s
+cw_kappa10__convnext_base-IMAGENET1K_V1__s0_o400_n200: 96/200 138s
+cw_kappa10__convnext_base-IMAGENET1K_V1__s0_o400_n200: 128/200 191s
+cw_kappa10__convnext_base-IMAGENET1K_V1__s0_o400_n200: 160/200 230s
+cw_kappa10__convnext_base-IMAGENET1K_V1__s0_o400_n200: 192/200 269s
+cw_kappa10__convnext_base-IMAGENET1K_V1__s0_o400_n200: 200/200 285s
+DONE cw_kappa10 100.0 49.8 0.9951
+cw_kappa20__convnext_base-IMAGENET1K_V1__s0_o400_n200: 32/200 78s
+cw_kappa20__convnext_base-IMAGENET1K_V1__s0_o400_n200: 64/200 157s
+cw_kappa20__convnext_base-IMAGENET1K_V1__s0_o400_n200: 96/200 235s
+cw_kappa20__convnext_base-IMAGENET1K_V1__s0_o400_n200: 128/200 313s
+cw_kappa20__convnext_base-IMAGENET1K_V1__s0_o400_n200: 160/200 377s
+cw_kappa20__convnext_base-IMAGENET1K_V1__s0_o400_n200: 192/200 434s
+cw_kappa20__convnext_base-IMAGENET1K_V1__s0_o400_n200: 200/200 447s
+DONE cw_kappa20 100.0 48.44 0.9949
+Downloading: "https://download.pytorch.org/models/vit_b_16-c867db91.pth" to /root/.cache/torch/hub/checkpoints/vit_b_16-c867db91.pth
+  0%|                                                | 0.00/330M [00:00<?, ?B/s]  5%|█▊                                      | 15.1M/330M [00:00<00:02, 158MB/s] 12%|████▊                                   | 39.8M/330M [00:00<00:01, 217MB/s] 19%|███████▊                                | 64.1M/330M [00:00<00:01, 234MB/s] 27%|██████████▋                             | 88.5M/330M [00:00<00:01, 243MB/s] 34%|█████████████▉                           | 112M/330M [00:00<00:00, 244MB/s] 41%|████████████████▊                        | 136M/330M [00:00<00:00, 245MB/s] 48%|███████████████████▊                     | 159M/330M [00:00<00:00, 246MB/s] 55%|██████████████████████▋                  | 183M/330M [00:00<00:00, 245MB/s] 63%|█████████████████████████▋               | 207M/330M [00:00<00:00, 248MB/s] 70%|████████████████████████████▊            | 232M/330M [00:01<00:00, 252MB/s] 78%|███████████████████████████████▊         | 256M/330M [00:01<00:00, 253MB/s] 85%|██████████████████████████████████▊      | 281M/330M [00:01<00:00, 251MB/s] 92%|█████████████████████████████████████▊   | 305M/330M [00:01<00:00, 251MB/s]100%|████████████████████████████████████████▊| 329M/330M [00:01<00:00, 252MB/s]100%|█████████████████████████████████████████| 330M/330M [00:01<00:00, 245MB/s]
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+cw_kappa0__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 32/200 59s
+cw_kappa0__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 64/200 107s
+cw_kappa0__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 96/200 147s
+cw_kappa0__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 128/200 195s
+cw_kappa0__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 160/200 235s
+cw_kappa0__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 192/200 275s
+cw_kappa0__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 200/200 293s
+DONE cw_kappa0 100.0 54.86 0.9981
+cw_kappa5__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 32/200 40s
+cw_kappa5__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 64/200 98s
+cw_kappa5__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 96/200 165s
+cw_kappa5__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 128/200 242s
+cw_kappa5__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 160/200 291s
+cw_kappa5__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 192/200 331s
+cw_kappa5__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 200/200 358s
+DONE cw_kappa5 100.0 52.11 0.9968
+cw_kappa10__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 32/200 59s
+cw_kappa10__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 64/200 119s
+cw_kappa10__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 96/200 170s
+cw_kappa10__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 128/200 249s
+cw_kappa10__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 160/200 300s
+cw_kappa10__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 192/200 369s
+cw_kappa10__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 200/200 392s
+DONE cw_kappa10 100.0 50.05 0.9957
+cw_kappa20__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 32/200 100s
+cw_kappa20__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 64/200 200s
+cw_kappa20__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 96/200 271s
+cw_kappa20__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 128/200 362s
+cw_kappa20__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 160/200 462s
+cw_kappa20__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 192/200 561s
+cw_kappa20__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 200/200 589s
+DONE cw_kappa20 100.0 48.68 0.9951
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+cw_kappa0__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 32/200 50s
+cw_kappa0__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 64/200 107s
+cw_kappa0__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 96/200 156s
+cw_kappa0__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 128/200 195s
+cw_kappa0__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 160/200 253s
+cw_kappa0__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 192/200 302s
+cw_kappa0__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 200/200 328s
+DONE cw_kappa0 100.0 55.15 0.9981
+cw_kappa5__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 32/200 58s
+cw_kappa5__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 64/200 116s
+cw_kappa5__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 96/200 175s
+cw_kappa5__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 128/200 224s
+cw_kappa5__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 160/200 273s
+cw_kappa5__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 192/200 350s
+cw_kappa5__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 200/200 372s
+DONE cw_kappa5 100.0 52.29 0.9968
+cw_kappa10__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 32/200 69s
+cw_kappa10__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 64/200 128s
+cw_kappa10__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 96/200 188s
+cw_kappa10__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 128/200 267s
+cw_kappa10__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 160/200 336s
+cw_kappa10__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 192/200 405s
+cw_kappa10__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 200/200 441s
+DONE cw_kappa10 100.0 50.4 0.9959
+cw_kappa20__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 32/200 81s
+cw_kappa20__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 64/200 163s
+cw_kappa20__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 96/200 256s
+cw_kappa20__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 128/200 337s
+cw_kappa20__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 160/200 429s
+cw_kappa20__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 192/200 481s
+cw_kappa20__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 200/200 523s
+DONE cw_kappa20 100.0 48.82 0.9951
+-rw-r--r-- 1 root root 309301 Dec 13 23:07 PersonB_partfillCW_outputs.zip
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 78078 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 490689 bytes to __results__.html
