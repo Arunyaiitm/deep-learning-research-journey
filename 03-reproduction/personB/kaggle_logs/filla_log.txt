@@ -1,0 +1,314 @@
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+DATA = /kaggle/input/datasets/ifigotin/imagenetmini-1000/imagenet-mini/val | classes = 1000 | images = 3923 | working dir = /kaggle/working
+[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+bigframes 2.51.0 requires google-cloud-bigquery-storage<3.0.0,>=2.30.0, which is not installed.
+docker 7.2.0 requires requests>=2.26.0, but you have requests 2.25.1 which is incompatible.
+jupyterlab-server 2.28.1 requires requests>=2.31, but you have requests 2.25.1 which is incompatible.
+id 1.6.1 requires urllib3<3,>=2, but you have urllib3 1.26.20 which is incompatible.
+nilearn 0.14.1 requires requests>=2.33.0, but you have requests 2.25.1 which is incompatible.
+tuf 7.0.1 requires urllib3~=2.0, but you have urllib3 1.26.20 which is incompatible.
+ydata-profiling 4.18.4 requires requests<3,>=2.32.0, but you have requests 2.25.1 which is incompatible.
+google-colab 1.0.0 requires jupyter-server==2.20.0, but you have jupyter-server 2.12.5 which is incompatible.
+google-colab 1.0.0 requires pandas==2.2.3, but you have pandas 2.3.3 which is incompatible.
+google-colab 1.0.0 requires requests==2.32.4, but you have requests 2.25.1 which is incompatible.
+pysal 25.7 requires requests>=2.27, but you have requests 2.25.1 which is incompatible.
+moviepy 1.0.3 requires decorator<5.0,>=4.0.2, but you have decorator 5.3.1 which is incompatible.
+cudf-cu13 26.6.0 requires pyarrow<24,>=19.0.0, but you have pyarrow 26.0.1 which is incompatible.
+bigframes 2.51.0 requires requests>=2.27.1, but you have requests 2.25.1 which is incompatible.
+tweepy 4.17.0 requires requests<3,>=2.27.0, but you have requests 2.25.1 which is incompatible.
+yfinance 0.2.66 requires requests>=2.31, but you have requests 2.25.1 which is incompatible.
+blobfile 3.3.0 requires urllib3>=2, but you have urllib3 1.26.20 which is incompatible.
+sphinx 8.2.3 requires requests>=2.30.0, but you have requests 2.25.1 which is incompatible.
+google-genai 2.12.1 requires requests<3.0.0,>=2.28.1, but you have requests 2.25.1 which is incompatible.
+httpx2 2.16.0 requires idna>=3.18, but you have idna 2.10 which is incompatible.
+libpysal 4.14.1 requires requests>=2.32.0, but you have requests 2.25.1 which is incompatible.
+google-adk 2.7.1 requires requests<3,>=2.32.4, but you have requests 2.25.1 which is incompatible.[0m[31m
+[0mSun Dec 13 21:30:10 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |
+| N/A   52C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |
+| N/A   50C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+[33m327b40d[m[33m ([m[1;36mHEAD[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mmain[m[33m)[m Update README.md
+3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0] 2.11.0+cu130 0.26.0+cu130
+This run executes PART fillA
+Writing cocogen_repro/core.py
+Writing cocogen_repro/run.py
+Writing cocogen_repro/baselines.py
+Writing k1_official_protocol.json
+Writing k2_corrected_main.json
+Writing k3_ablations.json
+    → shufflenet_v2 ASR: 72.00%
+  WB ASR=100.0%  SSIM=0.9693  PSNR=40.36  LPIPS=0.0220
+
+  T=200, k=100 ...
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+    → mobilenet_v2 ASR: 52.00%
+    → shufflenet_v2 ASR: 59.00%
+  WB ASR=33.3%  SSIM=0.9993  PSNR=57.40  LPIPS=0.0003
+
+  T=200, k=1000 ...
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+    → mobilenet_v2 ASR: 51.00%
+    → shufflenet_v2 ASR: 62.00%
+  WB ASR=90.9%  SSIM=0.9936  PSNR=47.41  LPIPS=0.0038
+
+  T=200, k=5000 ...
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+    → mobilenet_v2 ASR: 57.00%
+    → shufflenet_v2 ASR: 71.00%
+  WB ASR=100.0%  SSIM=0.9705  PSNR=40.43  LPIPS=0.0217
+
+================================================================================
+TABLE 2 – Effect of Optimization Steps T (Source: ResNet-50, CCG + High-Frequency)
+================================================================================
+  T    k  Source ASR (%)  PSNR ↑  SSIM ↑  LPIPS ↓  Mob-V2 (%)  Shuffle-V2 (%)
+ 10  100           31.82   57.56  0.9994   0.0003        52.0            59.0
+ 10 1000           87.88   47.81  0.9942   0.0041        51.0            62.0
+ 10 5000          100.00   41.09  0.9742   0.0216        59.0            68.0
+ 25  100           33.33   57.31  0.9993   0.0003        52.0            59.0
+ 25 1000           87.88   47.40  0.9935   0.0041        50.0            62.0
+ 25 5000          100.00   40.57  0.9710   0.0222        59.0            68.0
+ 50  100           33.33   57.44  0.9993   0.0003        52.0            59.0
+ 50 1000           89.39   47.46  0.9937   0.0039        51.0            63.0
+ 50 5000          100.00   40.51  0.9712   0.0216        58.0            69.0
+100  100           33.33   57.24  0.9993   0.0003        51.0            59.0
+100 1000           89.39   47.26  0.9932   0.0041        52.0            63.0
+100 5000          100.00   40.36  0.9693   0.0220        54.0            72.0
+200  100           33.33   57.40  0.9993   0.0003        52.0            59.0
+200 1000           90.91   47.41  0.9936   0.0038        51.0            62.0
+200 5000          100.00   40.43  0.9705   0.0217        57.0            71.0
+
+  Saved: table2_steps_effect.csv
+
+Generating transfer bar plot (VisionMamba-Small)...
+No data for source model in Table 1. Skipping bar plot.
+
+================================================================================
+DONE
+  Table 1 time: 0:34:51
+  Table 2 time: 0:37:58
+  Total time:   1:12:50
+================================================================================
+
+Output files:
+  table1_transferability.csv
+  table2_steps_effect.csv
+  transfer_bar_visionmamba.png
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Downloading: "https://huggingface.co/chaofengc/IQA-PyTorch-Weights/resolve/main/musiq_koniq_ckpt-e95806b9.pth" to /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+
+  0%|                                                | 0.00/104M [00:00<?, ?B/s]  0%|                                         | 128k/104M [00:00<06:49, 265kB/s] 17%|██████▋                                | 17.8M/104M [00:00<00:02, 41.6MB/s] 35%|█████████████▊                         | 36.6M/104M [00:00<00:00, 79.4MB/s] 54%|█████████████████████▍                  | 55.5M/104M [00:00<00:00, 110MB/s] 72%|████████████████████████████▉           | 74.9M/104M [00:00<00:00, 135MB/s] 91%|████████████████████████████████████▎   | 94.1M/104M [00:00<00:00, 153MB/s]100%|█████████████████████████████████████████| 104M/104M [00:01<00:00, 104MB/s]
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+Downloading: "https://github.com/toshas/torch-fidelity/releases/download/v0.2.0/weights-inception-2015-12-05-6726825d.pth" to /root/.cache/torch/hub/checkpoints/weights-inception-2015-12-05-6726825d.pth
+  0%|                                               | 0.00/91.2M [00:00<?, ?B/s] 11%|████▏                                 | 10.1M/91.2M [00:00<00:00, 98.8MB/s] 43%|████████████████▊                      | 39.4M/91.2M [00:00<00:00, 217MB/s] 67%|██████████████████████████▏            | 61.1M/91.2M [00:00<00:00, 222MB/s] 90%|███████████████████████████████████▎   | 82.5M/91.2M [00:00<00:00, 219MB/s]100%|███████████████████████████████████████| 91.2M/91.2M [00:00<00:00, 210MB/s]
+abl_full__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 32/200  46s
+abl_full__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 64/200  94s
+abl_full__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 96/200  140s
+abl_full__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 128/200  187s
+abl_full__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 160/200  234s
+abl_full__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 192/200  280s
+abl_full__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 200/200  303s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 98.8024, "asr_8bit": 98.8024, "psnr": 39.3333, "ssim": 0.9546, "linf255": 8.0, "l2": 4.1923, "l0_pix_any": 49984.1617, "l0_pix_8bit": 41584.6228, "l0_entries_any": 149345.5749, "lpips": 0.0302, "musiq": 51.4548, "fid": 20.6302, "id": "abl_full", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": 4310, "step": "sign"}, "seconds": 302.6042, "sec_per_img": 1.513}
+abl_no_freq__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 32/200  47s
+abl_no_freq__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 64/200  93s
+abl_no_freq__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 96/200  140s
+abl_no_freq__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 128/200  187s
+abl_no_freq__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 160/200  234s
+abl_no_freq__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 192/200  281s
+abl_no_freq__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 200/200  303s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 99.4012, "asr_8bit": 99.4012, "psnr": 41.1348, "ssim": 0.9688, "linf255": 8.0, "l2": 3.4057, "l0_pix_any": 4304.0659, "l0_pix_8bit": 4304.0659, "l0_entries_any": 12725.0299, "lpips": 0.0274, "musiq": 51.8435, "fid": 20.2502, "id": "abl_no_freq", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": 4310, "step": "sign", "use_freq": false}, "seconds": 303.0683, "sec_per_img": 1.5153}
+abl_ce_loss__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 32/200  47s
+abl_ce_loss__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 64/200  94s
+abl_ce_loss__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 96/200  141s
+abl_ce_loss__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 128/200  188s
+abl_ce_loss__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 160/200  235s
+abl_ce_loss__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 192/200  282s
+abl_ce_loss__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 200/200  304s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 97.006, "asr_8bit": 97.006, "psnr": 39.3774, "ssim": 0.9548, "linf255": 8.0, "l2": 4.1707, "l0_pix_any": 49986.0419, "l0_pix_8bit": 41466.479, "l0_entries_any": 149349.2455, "lpips": 0.0306, "musiq": 51.4457, "fid": 21.1973, "id": "abl_ce_loss", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": 4310, "step": "sign", "loss": "ce"}, "seconds": 304.3489, "sec_per_img": 1.5217}
+abl_random_mask__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 32/200  46s
+abl_random_mask__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 64/200  92s
+abl_random_mask__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 96/200  138s
+abl_random_mask__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 128/200  184s
+abl_random_mask__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 160/200  230s
+abl_random_mask__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 192/200  277s
+abl_random_mask__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 200/200  299s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 68.8623, "asr_8bit": 68.8623, "psnr": 40.4818, "ssim": 0.9683, "linf255": 8.0, "l2": 3.6714, "l0_pix_any": 49890.4491, "l0_pix_8bit": 41688.9581, "l0_entries_any": 149232.8802, "lpips": 0.0127, "musiq": 51.8302, "fid": 8.7344, "id": "abl_random_mask", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": 4310, "step": "sign", "mask_mode": "random"}, "seconds": 298.6273, "sec_per_img": 1.4931}
+abl_no_mask__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 32/200  46s
+abl_no_mask__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 64/200  92s
+abl_no_mask__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 96/200  139s
+abl_no_mask__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 128/200  185s
+abl_no_mask__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 160/200  231s
+abl_no_mask__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 192/200  278s
+abl_no_mask__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 200/200  299s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 100.0, "asr_8bit": 100.0, "psnr": 31.0658, "ssim": 0.8038, "linf255": 8.0, "l2": 10.8585, "l0_pix_any": 49996.1497, "l0_pix_8bit": 49972.7665, "l0_entries_any": 149382.9222, "lpips": 0.173, "musiq": 46.012, "fid": 61.6716, "id": "abl_no_mask", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": null, "step": "sign"}, "seconds": 299.479, "sec_per_img": 1.4974}
+abl_entry_mask__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 32/200  47s
+abl_entry_mask__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 64/200  94s
+abl_entry_mask__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 96/200  142s
+abl_entry_mask__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 128/200  189s
+abl_entry_mask__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 160/200  236s
+abl_entry_mask__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 192/200  284s
+abl_entry_mask__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 200/200  306s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 99.4012, "asr_8bit": 99.4012, "psnr": 39.3452, "ssim": 0.9551, "linf255": 8.0, "l2": 4.1864, "l0_pix_any": 49989.6467, "l0_pix_8bit": 40813.1198, "l0_entries_any": 149354.3533, "lpips": 0.0286, "musiq": 51.3856, "fid": 19.6556, "id": "abl_entry_mask", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": 12930, "step": "sign", "mask_mode": "entry"}, "seconds": 305.9544, "sec_per_img": 1.5298}
+abl_dynamic_target__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 32/200  47s
+abl_dynamic_target__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 64/200  94s
+abl_dynamic_target__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 96/200  141s
+abl_dynamic_target__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 128/200  187s
+abl_dynamic_target__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 160/200  234s
+abl_dynamic_target__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 192/200  281s
+abl_dynamic_target__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 200/200  303s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 98.8024, "asr_8bit": 98.8024, "psnr": 39.3364, "ssim": 0.9546, "linf255": 8.0, "l2": 4.1907, "l0_pix_any": 49983.994, "l0_pix_8bit": 41584.5389, "l0_entries_any": 149345.7784, "lpips": 0.0304, "musiq": 51.4874, "fid": 20.6163, "id": "abl_dynamic_target", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": 4310, "step": "sign", "target": "dynamic"}, "seconds": 303.3048, "sec_per_img": 1.5165}
+abl_tau55__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 32/200  47s
+abl_tau55__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 64/200  94s
+abl_tau55__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 96/200  142s
+abl_tau55__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 128/200  189s
+abl_tau55__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 160/200  236s
+abl_tau55__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 192/200  283s
+abl_tau55__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 200/200  306s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 84.4311, "asr_8bit": 84.4311, "psnr": 38.745, "ssim": 0.9481, "linf255": 8.0, "l2": 4.4891, "l0_pix_any": 49962.988, "l0_pix_8bit": 43002.2754, "l0_entries_any": 149313.5449, "lpips": 0.0317, "musiq": 51.3474, "fid": 17.2194, "id": "abl_tau55", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": 4310, "step": "sign", "tau": 55}, "seconds": 305.6458, "sec_per_img": 1.5282}
+abl_lowpass_control_tau0__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 32/200  47s
+abl_lowpass_control_tau0__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 64/200  94s
+abl_lowpass_control_tau0__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 96/200  141s
+abl_lowpass_control_tau0__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 128/200  188s
+abl_lowpass_control_tau0__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 160/200  236s
+abl_lowpass_control_tau0__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 192/200  283s
+abl_lowpass_control_tau0__vit_b_16-IMAGENET1K_V1__s0_o200_n200: 200/200  305s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 99.4012, "asr_8bit": 99.4012, "psnr": 41.1331, "ssim": 0.9687, "linf255": 8.0, "l2": 3.4062, "l0_pix_any": 50170.4311, "l0_pix_8bit": 4304.1257, "l0_entries_any": 149107.1317, "lpips": 0.0274, "musiq": 51.8173, "fid": 20.4086, "id": "abl_lowpass_control_tau0", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 200, "n": 200, "cfg": {"k": 4310, "step": "sign", "tau": 0}, "seconds": 305.0981, "sec_per_img": 1.5255}
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+abl_full__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 32/200  48s
+abl_full__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 64/200  94s
+abl_full__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 96/200  142s
+abl_full__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 128/200  188s
+abl_full__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 160/200  236s
+abl_full__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 192/200  283s
+abl_full__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 200/200  305s
+DONE {"n_images": 200, "n_clean_correct": 160, "clean_acc": 80.0, "asr": 98.125, "asr_8bit": 98.125, "psnr": 39.3129, "ssim": 0.9545, "linf255": 8.0, "l2": 4.2043, "l0_pix_any": 49941.0062, "l0_pix_8bit": 42103.9125, "l0_entries_any": 148928.0938, "lpips": 0.0295, "musiq": 52.2914, "fid": 19.3196, "id": "abl_full", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": 4310, "step": "sign"}, "seconds": 305.1999, "sec_per_img": 1.526}
+abl_no_freq__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 32/200  47s
+abl_no_freq__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 64/200  94s
+abl_no_freq__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 96/200  141s
+abl_no_freq__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 128/200  188s
+abl_no_freq__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 160/200  234s
+abl_no_freq__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 192/200  281s
+abl_no_freq__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 200/200  303s
+DONE {"n_images": 200, "n_clean_correct": 160, "clean_acc": 80.0, "asr": 100.0, "asr_8bit": 100.0, "psnr": 41.1571, "ssim": 0.9689, "linf255": 8.0, "l2": 3.3973, "l0_pix_any": 4299.5, "l0_pix_8bit": 4299.5, "l0_entries_any": 12675.4562, "lpips": 0.0264, "musiq": 52.4881, "fid": 19.4465, "id": "abl_no_freq", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": 4310, "step": "sign", "use_freq": false}, "seconds": 302.7142, "sec_per_img": 1.5136}
+abl_ce_loss__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 32/200  47s
+abl_ce_loss__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 64/200  94s
+abl_ce_loss__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 96/200  140s
+abl_ce_loss__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 128/200  187s
+abl_ce_loss__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 160/200  234s
+abl_ce_loss__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 192/200  282s
+abl_ce_loss__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 200/200  304s
+DONE {"n_images": 200, "n_clean_correct": 160, "clean_acc": 80.0, "asr": 95.0, "asr_8bit": 95.0, "psnr": 39.3444, "ssim": 0.9548, "linf255": 8.0, "l2": 4.189, "l0_pix_any": 49940.3562, "l0_pix_8bit": 41986.1937, "l0_entries_any": 148938.8813, "lpips": 0.0301, "musiq": 52.2506, "fid": 19.684, "id": "abl_ce_loss", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": 4310, "step": "sign", "loss": "ce"}, "seconds": 304.1726, "sec_per_img": 1.5209}
+abl_random_mask__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 32/200  46s
+abl_random_mask__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 64/200  92s
+abl_random_mask__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 96/200  138s
+abl_random_mask__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 128/200  184s
+abl_random_mask__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 160/200  231s
+abl_random_mask__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 192/200  277s
+abl_random_mask__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 200/200  299s
+DONE {"n_images": 200, "n_clean_correct": 160, "clean_acc": 80.0, "asr": 65.625, "asr_8bit": 65.625, "psnr": 40.487, "ssim": 0.9689, "linf255": 8.0, "l2": 3.6693, "l0_pix_any": 49828.2937, "l0_pix_8bit": 41715.1438, "l0_entries_any": 148716.0187, "lpips": 0.0115, "musiq": 52.3615, "fid": 8.1604, "id": "abl_random_mask", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": 4310, "step": "sign", "mask_mode": "random"}, "seconds": 298.8033, "sec_per_img": 1.494}
+abl_no_mask__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 32/200  46s
+abl_no_mask__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 64/200  92s
+abl_no_mask__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 96/200  138s
+abl_no_mask__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 128/200  183s
+abl_no_mask__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 160/200  229s
+abl_no_mask__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 192/200  275s
+abl_no_mask__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 200/200  297s
+DONE {"n_images": 200, "n_clean_correct": 160, "clean_acc": 80.0, "asr": 100.0, "asr_8bit": 100.0, "psnr": 31.0934, "ssim": 0.8102, "linf255": 8.0, "l2": 10.8266, "l0_pix_any": 49962.8625, "l0_pix_8bit": 49931.6687, "l0_entries_any": 148973.9813, "lpips": 0.1619, "musiq": 46.5656, "fid": 57.8024, "id": "abl_no_mask", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": null, "step": "sign"}, "seconds": 296.5319, "sec_per_img": 1.4827}
+abl_entry_mask__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 32/200  47s
+abl_entry_mask__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 64/200  94s
+abl_entry_mask__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 96/200  142s
+abl_entry_mask__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 128/200  189s
+abl_entry_mask__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 160/200  236s
+abl_entry_mask__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 192/200  283s
+abl_entry_mask__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 200/200  305s
+DONE {"n_images": 200, "n_clean_correct": 160, "clean_acc": 80.0, "asr": 99.375, "asr_8bit": 99.375, "psnr": 39.3109, "ssim": 0.9551, "linf255": 8.0, "l2": 4.2039, "l0_pix_any": 49949.8438, "l0_pix_8bit": 41375.2875, "l0_entries_any": 148930.9312, "lpips": 0.0278, "musiq": 52.1377, "fid": 18.1356, "id": "abl_entry_mask", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": 12930, "step": "sign", "mask_mode": "entry"}, "seconds": 305.2246, "sec_per_img": 1.5261}
+abl_dynamic_target__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 32/200  47s
+abl_dynamic_target__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 64/200  93s
+abl_dynamic_target__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 96/200  139s
+abl_dynamic_target__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 128/200  186s
+abl_dynamic_target__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 160/200  232s
+abl_dynamic_target__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 192/200  279s
+abl_dynamic_target__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 200/200  301s
+DONE {"n_images": 200, "n_clean_correct": 160, "clean_acc": 80.0, "asr": 98.125, "asr_8bit": 98.125, "psnr": 39.318, "ssim": 0.9546, "linf255": 8.0, "l2": 4.2018, "l0_pix_any": 49939.2438, "l0_pix_8bit": 42066.3938, "l0_entries_any": 148924.75, "lpips": 0.0298, "musiq": 52.2916, "fid": 19.4653, "id": "abl_dynamic_target", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": 4310, "step": "sign", "target": "dynamic"}, "seconds": 301.2887, "sec_per_img": 1.5064}
+abl_tau55__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 32/200  47s
+abl_tau55__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 64/200  94s
+abl_tau55__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 96/200  142s
+abl_tau55__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 128/200  189s
+abl_tau55__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 160/200  237s
+abl_tau55__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 192/200  284s
+abl_tau55__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 200/200  306s
+DONE {"n_images": 200, "n_clean_correct": 160, "clean_acc": 80.0, "asr": 82.5, "asr_8bit": 81.875, "psnr": 38.7757, "ssim": 0.9488, "linf255": 8.0, "l2": 4.4739, "l0_pix_any": 49931.0188, "l0_pix_8bit": 43141.9625, "l0_entries_any": 148897.3813, "lpips": 0.0298, "musiq": 52.2485, "fid": 16.4858, "id": "abl_tau55", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": 4310, "step": "sign", "tau": 55}, "seconds": 306.3345, "sec_per_img": 1.5317}
+abl_lowpass_control_tau0__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 32/200  47s
+abl_lowpass_control_tau0__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 64/200  94s
+abl_lowpass_control_tau0__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 96/200  141s
+abl_lowpass_control_tau0__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 128/200  188s
+abl_lowpass_control_tau0__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 160/200  235s
+abl_lowpass_control_tau0__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 192/200  281s
+abl_lowpass_control_tau0__vit_b_16-IMAGENET1K_V1__s0_o400_n200: 200/200  304s
+DONE {"n_images": 200, "n_clean_correct": 160, "clean_acc": 80.0, "asr": 100.0, "asr_8bit": 100.0, "psnr": 41.1513, "ssim": 0.9688, "linf255": 8.0, "l2": 3.3994, "l0_pix_any": 50165.975, "l0_pix_8bit": 4447.3938, "l0_entries_any": 149111.1063, "lpips": 0.0265, "musiq": 52.445, "fid": 19.5273, "id": "abl_lowpass_control_tau0", "attack": "paper", "normalize": true, "model": "vit_b_16:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": 4310, "step": "sign", "tau": 0}, "seconds": 303.5235, "sec_per_img": 1.5176}
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+abl_lowpass_control_tau0__convnext_base-IMAGENET1K_V1__s0_o400_n200: 32/200  40s
+abl_lowpass_control_tau0__convnext_base-IMAGENET1K_V1__s0_o400_n200: 64/200  77s
+abl_lowpass_control_tau0__convnext_base-IMAGENET1K_V1__s0_o400_n200: 96/200  114s
+abl_lowpass_control_tau0__convnext_base-IMAGENET1K_V1__s0_o400_n200: 128/200  152s
+abl_lowpass_control_tau0__convnext_base-IMAGENET1K_V1__s0_o400_n200: 160/200  188s
+abl_lowpass_control_tau0__convnext_base-IMAGENET1K_V1__s0_o400_n200: 192/200  225s
+abl_lowpass_control_tau0__convnext_base-IMAGENET1K_V1__s0_o400_n200: 200/200  235s
+DONE {"n_images": 200, "n_clean_correct": 167, "clean_acc": 83.5, "asr": 100.0, "asr_8bit": 100.0, "psnr": 41.4512, "ssim": 0.972, "linf255": 8.0, "l2": 3.2841, "l0_pix_any": 50172.6467, "l0_pix_8bit": 4451.5988, "l0_entries_any": 148861.6587, "lpips": 0.0139, "musiq": 52.5673, "fid": 18.9773, "id": "abl_lowpass_control_tau0", "attack": "paper", "normalize": true, "model": "convnext_base:IMAGENET1K_V1", "source": "torchvision", "seed": 0, "offset": 400, "n": 200, "cfg": {"k": 4310, "step": "sign", "tau": 0}, "seconds": 235.1794, "sec_per_img": 1.1759}
+-rw-r--r-- 1 root root 335547 Dec 14 00:20 PersonB_partfillA_outputs.zip
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 93520 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 509747 bytes to __results__.html
