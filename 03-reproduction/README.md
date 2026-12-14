@@ -20,7 +20,7 @@ measure each paper-vs-code difference from [phase 02](../02-paper-vs-code-audit/
 | Official scripts | `cocogen.py`, `ablation_cocogen.py`, `Hyperparameter_analysis_cocogen.py` | `cocogen.py`, `ablation_cocogen.py`, `transferability_cocogen.py` |
 | Our harness | K1 official protocol, K2 corrected protocol, K3 ablations | same for its models, plus transfer and C&W / DeepFool baselines |
 | Notebook | [`notebooks/personA_kaggle.ipynb`](notebooks/personA_kaggle.ipynb) | [`notebooks/personB_kaggle.ipynb`](notebooks/personB_kaggle.ipynb) |
-| Results | [`personA/`](personA/) | [`personB/`](personB/) (pending) |
+| Results | [`personA/`](personA/) | [`personB/`](personB/) |
 
 ## Headline: reported vs reproduced (ResNet-50)
 
@@ -329,7 +329,36 @@ Three observations:
 - Final confirmation at k = 6000 on 53 attacked images: 1.9% ASR.
 - The script crashes in its final summary print after writing these CSVs (noted above).
 
-So the released hyperparameter analysis cannot reproduce the paper's ViT sensitivity figures. Person B's ViT run through the main script will show whether this is specific to the HP script.
+So the released hyperparameter analysis cannot reproduce the paper's ViT sensitivity figures. Person B's run of the main script (`cocogen.py`) does attack ViT-B/16 (100% ASR first at k = 14,450, see [`personB/README.md`](personB/README.md)), so the near-zero perturbation is specific to the HP script.
+
+### Baselines: C&W and DeepFool (Person A, Dec 7; folds 1-2, 400 images, mean over folds)
+
+C&W from torchattacks (l2, c = 1, 100 steps, lr 0.01). DeepFool on ResNet-50 only, because it takes about 5.5 h per 200 images on a T4. Raw files: [`personA/baselines/`](personA/baselines/) (ConvNeXt-B and ViT-B/16 C&W: [`personB/baselines/`](personB/baselines/)).
+
+| Model | Attack | ASR % | PSNR dB | SSIM | l-inf x255 |
+| --- | --- | --- | --- | --- | --- |
+| ResNet-50 | C&W kappa = 0 | 100.0 | 53.3 | 0.997 | 5.6 |
+| ResNet-50 | C&W kappa = 20 | 100.0 | 48.2 | 0.995 | 2.4 |
+| ResNet-50 | DeepFool | 91.5 +- 0.8 | 69.0 | 1.000 | 2.2 |
+| EfficientNet-B0 | C&W kappa = 0 | 100.0 | 56.5 | 0.999 | 5.5 |
+| EfficientNet-B0 | C&W kappa = 20 | 100.0 | 48.5 | 0.995 | 3.4 |
+| ConvNeXt-B | C&W kappa = 0 | 100.0 | 54.0 | 0.998 | 6.3 |
+| ConvNeXt-B | C&W kappa = 20 | 100.0 | 48.3 | 0.995 | 3.0 |
+| ViT-B/16 | C&W kappa = 0 | 100.0 | 55.0 | 0.998 | 6.8 |
+| ViT-B/16 | C&W kappa = 20 | 100.0 | 48.8 | 0.995 | 8.2 |
+
+C&W reaches 100% ASR on all four models at 48-56 dB, cleaner than CoCoGen (40-44 dB). The paper's Table 3 reports C&W at 65.3-85.5% ASR; the gap most likely comes from C&W settings (c, steps, learning rate), which the paper does not report. C&W is an l2 attack with no l-inf cap and is not sparse, so it is outside CoCoGen's threat model.
+
+### Kaggle GPU results, Person B (ConvNeXt-B, ViT-B/16, transfer; Dec 6-14)
+
+Full tables and discussion: [`personB/README.md`](personB/README.md). Headlines:
+
+- **Main claim reproduces.** With the paper's update plus sign at k = 4,310 (K2, held-out folds 1-4): ConvNeXt-B 99.9% ASR / 40.6 dB, ViT-B/16 98.5% / 39.3 dB. PGD matches the paper (33.5 and 33.1 dB).
+- **Eq. 14-17 as written** (no sign) gives 5.0% (ConvNeXt-B) and 3.0% (ViT-B/16) ASR, as on Person A's models.
+- **Released loop** exceeds the l-inf budget (9.4 and 10.2 x 1/255). On ViT-B/16 it reaches 88.9% (K2) and never 100% on the first 1,000 files, even at k = 9,700 (98.3%).
+- **Official scripts:** ConvNeXt-B reaches 100% at a smaller k than reported (3,960 vs 7,580). ViT-B/16 needs 12,670-14,450 (vs 5,630), and at 14,450 it fails the SSIM gate.
+- **Transfer (Table 7):** the ResNet-50 source row reproduces exactly (33.3 / 89.4 / 100%), confirming that transfer ASR counts the target's clean errors (see phase 02).
+- **Ablations (K3):** same pattern as Person A. The gradient-ranked mask matters most (random mask: up to -31 points on ViT), and removing P\_f does not hurt.
 
 ### Reproduction log and readiness checklist
 
@@ -343,7 +372,8 @@ Every run writes a per-image CSV plus one line in `summary.jsonl` (config, seed,
 | E5 | 2026-12-05 | ResNet-50 to 4 targets | 200 | transfer at k in {100, 1000, 5000}, tau = 20 | seed 0 | Done (100 images) | Same; DenseNet/MobileNet/ShuffleNet weights from pytorchcv |
 | K1-K3 | 2026-12-06 | ResNet-50, EfficientNet-B0 (torchvision V1) | 1,000 + 5 x 200 | official protocol, corrected protocol, ablations, with LPIPS/FID/MUSIQ | seeds 0 and 1, folds 0-4 | Done (Person A, Kaggle T4) | None for data and weights |
 | Official scripts | 2026-12-06 | ResNet-50, EfficientNet-B0, ViT-B/16 (HP script) | 50 (as released) | `cocogen.py`, `ablation_cocogen.py`, `Hyperparameter_analysis_cocogen.py` at 327b40d | as released | Done (Person A, Kaggle T4) | Dataset path and model list only, see `personA/official_scripts/PATCHES.md` |
-| B1-B3 | planned | ConvNeXt-B, ViT-B/16, transfer, C&W / DeepFool | as in K1-K3 | same notebook, Person B | seed 0 | Planned (Person B) | None |
+| BASE-A | 2026-12-07 | ResNet-50, EfficientNet-B0 (torchvision V1) | folds 1-2 (400) | C&W kappa 0/5/10/20 (both), DeepFool (ResNet-50) | seed 0 | Done (Person A, Kaggle T4) | None |
+| B1-B3 | 2026-12-06 to 2026-12-14 | ConvNeXt-B, ViT-B/16 (torchvision V1) | 1,000 + 5 x 200 | K1-K3, official scripts, transfer (as released and Table 7 sources), C&W | seed 0, folds 0-4 | Done (Person B, Kaggle T4). DeepFool not run on these models (too slow) | Dataset path and model list only, see `personB/official_scripts/PATCHES.md` |
 
 Also done: E4 ablations (ResNet-50, fold 1, 9 configs) and main runs (ResNet-50, folds 1-3, CoCoGen-sign, released loop, PGD), both on 2026-12-05 with the same deviations as E1. Raw per-image CSVs are in [`results/cpu/`](results/cpu/).
 
@@ -359,7 +389,7 @@ Also done: E4 ablations (ResNet-50, fold 1, 9 configs) and main runs (ResNet-50,
 - [x] Matched the original hyperparameters (eps, T, alpha, mu, tau)
 - [x] Verified the evaluation protocol (ASR definition, metric averaging)
 - [x] Multiple random seeds. The attack is deterministic, so variance comes from images: 4 held-out folds of 200, plus a second shuffle seed
-- [ ] Strong, fairly evaluated baselines. PGD and MIM done; C&W and DeepFool in Person B's run; SSAH and Sparse-RS still to add
+- [ ] Strong, fairly evaluated baselines. PGD, MIM and C&W done on all four models, DeepFool on ResNet-50; SSAH and Sparse-RS still to add
 - [x] Statistical uncertainty: mean +- SD over folds; paired McNemar tests for ablations (bootstrap CIs still to add)
 - [x] Ablation and sensitivity (E4, K3, official ablation script)
 - [x] Failure cases and limitations (phase 02)

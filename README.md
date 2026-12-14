@@ -57,7 +57,7 @@ Framed as reproduction findings and open questions; details and evidence in phas
     configs/                experiment configs (JSON)
     notebooks/              Kaggle notebooks for Person A and Person B
     personA/                Person A's Kaggle outputs (official scripts + our harness)
-    personB/                Person B's Kaggle outputs (pending)
+    personB/                Person B's Kaggle outputs (official scripts, harness, transfer, C&W)
     results/cpu/            CPU runs (ResNet-50)
 04-original-experiments/    our own experiments (Dec 8-17)
 05-presentation/            final slides (Dec 18)

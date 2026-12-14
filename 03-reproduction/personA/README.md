@@ -10,6 +10,7 @@ torchvision `IMAGENET1K_V1` weights. Notebook: [`../notebooks/personA_kaggle.ipy
 | `harness/K2` | Corrected protocol: normalised inputs, 5 disjoint folds of 200 (fold 0 selects k) |
 | `harness/K2_seed1` | Same as K2 with a second shuffle seed (folds 1-2) |
 | `harness/K3` | Ablations on folds 1-2 |
+| `baselines/` | C&W (torchattacks, l2, c = 1, 100 steps, lr 0.01), kappa 0/5/10/20 on ResNet-50 and EfficientNet-B0, and DeepFool on ResNet-50; folds 1-2 (400 images) |
 | `kaggle_run_executed.ipynb` | The executed notebook from the first full run |
 
 Every harness folder has one CSV per configuration (one row per image) and a `summary.jsonl`
