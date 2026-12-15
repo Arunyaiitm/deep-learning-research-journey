@@ -1,0 +1,325 @@
+Downloading: "https://download.pytorch.org/models/convnext_base-6075fbad.pth" to /root/.cache/torch/hub/checkpoints/convnext_base-6075fbad.pth
+  0%|          | 0.00/338M [00:00<?, ?B/s]  4%|▍         | 13.9M/338M [00:00<00:02, 145MB/s] 11%|█▏        | 38.9M/338M [00:00<00:01, 214MB/s] 19%|█▉        | 63.9M/338M [00:00<00:01, 236MB/s] 26%|██▌       | 88.6M/338M [00:00<00:01, 245MB/s] 33%|███▎      | 112M/338M [00:00<00:00, 243MB/s]  40%|████      | 135M/338M [00:00<00:00, 242MB/s] 47%|████▋     | 160M/338M [00:00<00:00, 245MB/s] 54%|█████▍    | 184M/338M [00:00<00:00, 248MB/s] 61%|██████▏   | 208M/338M [00:00<00:00, 249MB/s] 68%|██████▊   | 231M/338M [00:01<00:00, 247MB/s] 75%|███████▌  | 255M/338M [00:01<00:00, 242MB/s] 82%|████████▏ | 279M/338M [00:01<00:00, 244MB/s] 90%|████████▉ | 303M/338M [00:01<00:00, 246MB/s] 97%|█████████▋| 327M/338M [00:01<00:00, 248MB/s]100%|██████████| 338M/338M [00:01<00:00, 243MB/s]
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Downloading: "https://download.pytorch.org/models/alexnet-owt-7be5be79.pth" to /root/.cache/torch/hub/checkpoints/alexnet-owt-7be5be79.pth
+  0%|          | 0.00/233M [00:00<?, ?B/s]  5%|▌         | 11.9M/233M [00:00<00:01, 124MB/s] 12%|█▏        | 28.8M/233M [00:00<00:01, 155MB/s] 20%|█▉        | 46.5M/233M [00:00<00:01, 169MB/s] 27%|██▋       | 62.8M/233M [00:00<00:01, 169MB/s] 34%|███▍      | 79.1M/233M [00:00<00:00, 170MB/s] 41%|████      | 95.4M/233M [00:00<00:00, 170MB/s] 48%|████▊     | 112M/233M [00:00<00:00, 168MB/s]  55%|█████▌    | 129M/233M [00:00<00:00, 171MB/s] 63%|██████▎   | 146M/233M [00:00<00:00, 174MB/s] 70%|██████▉   | 162M/233M [00:01<00:00, 173MB/s] 77%|███████▋  | 180M/233M [00:01<00:00, 174MB/s] 85%|████████▌ | 198M/233M [00:01<00:00, 181MB/s] 96%|█████████▌| 223M/233M [00:01<00:00, 203MB/s]100%|██████████| 233M/233M [00:01<00:00, 181MB/s]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Downloading: "https://huggingface.co/chaofengc/IQA-PyTorch-Weights/resolve/main/musiq_koniq_ckpt-e95806b9.pth" to /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+
+  0%|          | 0.00/104M [00:00<?, ?B/s]  0%|          | 128k/104M [00:00<08:35, 211kB/s]  1%|          | 640k/104M [00:00<01:35, 1.13MB/s]  2%|▏         | 2.38M/104M [00:00<00:22, 4.67MB/s]  7%|▋         | 7.50M/104M [00:00<00:06, 15.8MB/s] 12%|█▏        | 12.6M/104M [00:01<00:03, 25.1MB/s] 17%|█▋        | 17.5M/104M [00:01<00:02, 31.7MB/s] 22%|██▏       | 22.9M/104M [00:01<00:02, 37.9MB/s] 27%|██▋       | 28.2M/104M [00:01<00:01, 42.0MB/s] 32%|███▏      | 33.6M/104M [00:01<00:01, 45.4MB/s] 38%|███▊      | 39.0M/104M [00:01<00:01, 47.9MB/s] 43%|████▎     | 44.4M/104M [00:01<00:01, 49.7MB/s] 48%|████▊     | 49.8M/104M [00:01<00:01, 50.9MB/s] 53%|█████▎    | 55.1M/104M [00:01<00:00, 51.8MB/s] 58%|█████▊    | 60.5M/104M [00:01<00:00, 52.2MB/s] 64%|██████▎   | 65.9M/104M [00:02<00:00, 52.7MB/s] 69%|██████▉   | 71.2M/104M [00:02<00:00, 53.1MB/s] 74%|███████▍  | 76.6M/104M [00:02<00:00, 53.3MB/s] 79%|███████▉  | 82.0M/104M [00:02<00:00, 53.4MB/s] 84%|████████▍ | 87.4M/104M [00:02<00:00, 53.5MB/s] 90%|████████▉ | 92.8M/104M [00:02<00:00, 53.6MB/s] 95%|█████████▍| 98.1M/104M [00:02<00:00, 53.8MB/s]100%|█████████▉| 104M/104M [00:02<00:00, 53.8MB/s] 100%|██████████| 104M/104M [00:02<00:00, 38.6MB/s]
+Downloading: "https://github.com/toshas/torch-fidelity/releases/download/v0.2.0/weights-inception-2015-12-05-6726825d.pth" to /root/.cache/torch/hub/checkpoints/weights-inception-2015-12-05-6726825d.pth
+  0%|          | 0.00/91.2M [00:00<?, ?B/s] 20%|██        | 18.5M/91.2M [00:00<00:00, 186MB/s] 48%|████▊     | 44.1M/91.2M [00:00<00:00, 234MB/s] 73%|███████▎  | 66.6M/91.2M [00:00<00:00, 217MB/s] 96%|█████████▌| 87.6M/91.2M [00:01<00:00, 54.8MB/s]100%|██████████| 91.2M/91.2M [00:01<00:00, 76.6MB/s]
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+pgd k=0 o=400 8/200 11s
+pgd k=0 o=400 16/200 19s
+pgd k=0 o=400 24/200 26s
+pgd k=0 o=400 32/200 34s
+pgd k=0 o=400 40/200 42s
+pgd k=0 o=400 48/200 50s
+pgd k=0 o=400 56/200 59s
+pgd k=0 o=400 64/200 67s
+pgd k=0 o=400 72/200 76s
+pgd k=0 o=400 80/200 84s
+pgd k=0 o=400 88/200 92s
+pgd k=0 o=400 96/200 100s
+pgd k=0 o=400 104/200 108s
+pgd k=0 o=400 112/200 117s
+pgd k=0 o=400 120/200 125s
+pgd k=0 o=400 128/200 133s
+pgd k=0 o=400 136/200 141s
+pgd k=0 o=400 144/200 149s
+pgd k=0 o=400 152/200 158s
+pgd k=0 o=400 160/200 166s
+pgd k=0 o=400 168/200 174s
+pgd k=0 o=400 176/200 182s
+pgd k=0 o=400 184/200 190s
+pgd k=0 o=400 192/200 199s
+pgd k=0 o=400 200/200 207s
+{"id": "pgd_k0", "offset": 400, "asr": 100.0, "psnr": 33.487840318094115, "l0_pix_8bit": 50107.299401197604, "lowfreq_frac": 0.10663164660443146, "offsupp_frac": 0.0, "seconds": 206.77410316467285}
+v2_sparse k=6000 o=400 8/200 11s
+v2_sparse k=6000 o=400 16/200 19s
+v2_sparse k=6000 o=400 24/200 28s
+v2_sparse k=6000 o=400 32/200 36s
+v2_sparse k=6000 o=400 40/200 45s
+v2_sparse k=6000 o=400 48/200 53s
+v2_sparse k=6000 o=400 56/200 62s
+v2_sparse k=6000 o=400 64/200 70s
+v2_sparse k=6000 o=400 72/200 79s
+v2_sparse k=6000 o=400 80/200 87s
+v2_sparse k=6000 o=400 88/200 96s
+v2_sparse k=6000 o=400 96/200 104s
+v2_sparse k=6000 o=400 104/200 113s
+v2_sparse k=6000 o=400 112/200 121s
+v2_sparse k=6000 o=400 120/200 129s
+v2_sparse k=6000 o=400 128/200 138s
+v2_sparse k=6000 o=400 136/200 146s
+v2_sparse k=6000 o=400 144/200 155s
+v2_sparse k=6000 o=400 152/200 163s
+v2_sparse k=6000 o=400 160/200 172s
+v2_sparse k=6000 o=400 168/200 180s
+v2_sparse k=6000 o=400 176/200 189s
+v2_sparse k=6000 o=400 184/200 197s
+v2_sparse k=6000 o=400 192/200 206s
+v2_sparse k=6000 o=400 200/200 214s
+{"id": "v2_sparse_k6000", "offset": 400, "asr": 100.0, "psnr": 39.96535996863782, "l0_pix_8bit": 5995.119760479042, "lowfreq_frac": 0.07898056025224987, "offsupp_frac": 0.0, "seconds": 214.21726751327515}
+v2_dense_hp k=0 o=400 8/200 13s
+v2_dense_hp k=0 o=400 16/200 23s
+v2_dense_hp k=0 o=400 24/200 33s
+v2_dense_hp k=0 o=400 32/200 43s
+v2_dense_hp k=0 o=400 40/200 53s
+v2_dense_hp k=0 o=400 48/200 63s
+v2_dense_hp k=0 o=400 56/200 73s
+v2_dense_hp k=0 o=400 64/200 83s
+v2_dense_hp k=0 o=400 72/200 93s
+v2_dense_hp k=0 o=400 80/200 103s
+v2_dense_hp k=0 o=400 88/200 113s
+v2_dense_hp k=0 o=400 96/200 123s
+v2_dense_hp k=0 o=400 104/200 133s
+v2_dense_hp k=0 o=400 112/200 143s
+v2_dense_hp k=0 o=400 120/200 153s
+v2_dense_hp k=0 o=400 128/200 163s
+v2_dense_hp k=0 o=400 136/200 173s
+v2_dense_hp k=0 o=400 144/200 183s
+v2_dense_hp k=0 o=400 152/200 193s
+v2_dense_hp k=0 o=400 160/200 203s
+v2_dense_hp k=0 o=400 168/200 213s
+v2_dense_hp k=0 o=400 176/200 223s
+v2_dense_hp k=0 o=400 184/200 233s
+v2_dense_hp k=0 o=400 192/200 243s
+v2_dense_hp k=0 o=400 200/200 254s
+{"id": "v2_dense_hp_k0", "offset": 400, "asr": 100.0, "psnr": 31.10996128838589, "l0_pix_8bit": 49667.16766467066, "lowfreq_frac": 9.284715396777904e-07, "offsupp_frac": 0.0, "seconds": 253.5446801185608}
+saif k=6000 o=400 8/200 25s
+saif k=6000 o=400 16/200 46s
+saif k=6000 o=400 24/200 66s
+saif k=6000 o=400 32/200 86s
+saif k=6000 o=400 40/200 105s
+saif k=6000 o=400 48/200 125s
+saif k=6000 o=400 56/200 145s
+saif k=6000 o=400 64/200 165s
+saif k=6000 o=400 72/200 185s
+saif k=6000 o=400 80/200 205s
+saif k=6000 o=400 88/200 225s
+saif k=6000 o=400 96/200 245s
+saif k=6000 o=400 104/200 265s
+saif k=6000 o=400 112/200 285s
+saif k=6000 o=400 120/200 305s
+saif k=6000 o=400 128/200 325s
+saif k=6000 o=400 136/200 345s
+saif k=6000 o=400 144/200 365s
+saif k=6000 o=400 152/200 385s
+saif k=6000 o=400 160/200 405s
+saif k=6000 o=400 168/200 425s
+saif k=6000 o=400 176/200 445s
+saif k=6000 o=400 184/200 465s
+saif k=6000 o=400 192/200 485s
+saif k=6000 o=400 200/200 505s
+{"id": "saif_k6000", "offset": 400, "asr": 100.0, "psnr": 45.207535257282906, "l0_pix_8bit": 5999.065868263473, "lowfreq_frac": 0.060468974380377925, "offsupp_frac": 0.0, "seconds": 505.1770088672638}
+spgd k=6000 o=400 8/200 2s
+spgd k=6000 o=400 16/200 3s
+spgd k=6000 o=400 24/200 4s
+spgd k=6000 o=400 32/200 6s
+spgd k=6000 o=400 40/200 7s
+spgd k=6000 o=400 48/200 8s
+spgd k=6000 o=400 56/200 10s
+spgd k=6000 o=400 64/200 11s
+spgd k=6000 o=400 72/200 13s
+spgd k=6000 o=400 80/200 14s
+spgd k=6000 o=400 88/200 16s
+spgd k=6000 o=400 96/200 17s
+spgd k=6000 o=400 104/200 18s
+spgd k=6000 o=400 112/200 20s
+spgd k=6000 o=400 120/200 21s
+spgd k=6000 o=400 128/200 22s
+spgd k=6000 o=400 136/200 24s
+spgd k=6000 o=400 144/200 25s
+spgd k=6000 o=400 152/200 26s
+spgd k=6000 o=400 160/200 28s
+spgd k=6000 o=400 168/200 29s
+spgd k=6000 o=400 176/200 30s
+spgd k=6000 o=400 184/200 32s
+spgd k=6000 o=400 192/200 33s
+spgd k=6000 o=400 200/200 35s
+{"id": "spgd_k6000", "offset": 400, "asr": 82.09876543209876, "psnr": 42.89082944961213, "l0_pix_8bit": 5920.716049382716, "lowfreq_frac": 0.0446039328908704, "offsupp_frac": 0.0, "seconds": 34.766074657440186}
+spgdU k=6000 o=400 8/200 1s
+spgdU k=6000 o=400 16/200 2s
+spgdU k=6000 o=400 24/200 3s
+spgdU k=6000 o=400 32/200 4s
+spgdU k=6000 o=400 40/200 5s
+spgdU k=6000 o=400 48/200 6s
+spgdU k=6000 o=400 56/200 8s
+spgdU k=6000 o=400 64/200 9s
+spgdU k=6000 o=400 72/200 10s
+spgdU k=6000 o=400 80/200 11s
+spgdU k=6000 o=400 88/200 12s
+spgdU k=6000 o=400 96/200 13s
+spgdU k=6000 o=400 104/200 14s
+spgdU k=6000 o=400 112/200 15s
+spgdU k=6000 o=400 120/200 16s
+spgdU k=6000 o=400 128/200 17s
+spgdU k=6000 o=400 136/200 18s
+spgdU k=6000 o=400 144/200 20s
+spgdU k=6000 o=400 152/200 20s
+spgdU k=6000 o=400 160/200 21s
+spgdU k=6000 o=400 168/200 23s
+spgdU k=6000 o=400 176/200 24s
+spgdU k=6000 o=400 184/200 25s
+spgdU k=6000 o=400 192/200 26s
+spgdU k=6000 o=400 200/200 27s
+{"id": "spgdU_k6000", "offset": 400, "asr": 93.82716049382715, "psnr": 16.981629949993277, "l0_pix_8bit": 5959.018518518518, "lowfreq_frac": 0.06457092353489367, "offsupp_frac": 0.0, "seconds": 26.923619508743286}
+Traceback (most recent call last):
+  File "/kaggle/working/cocogen_repro/run_bench.py", line 92, in <module>
+    xa, ms = attack(meth, k, x, y, i)
+             ~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/kaggle/working/cocogen_repro/run_bench.py", line 61, in attack
+    xa = srs(model, x, y, k, a.srs_queries, repo=f"{a.repos}/sparse-rs")
+  File "/kaggle/working/cocogen_repro/bench.py", line 123, in srs
+    _, xa = att.perturb(x, y)
+            ~~~~~~~~~~~^^^^^^
+  File "/kaggle/working/sparse-rs/rs_attacks.py", line 934, in perturb
+    qr_curr, adv_curr = self.attack_single_run(x_to_fool, y_to_fool)
+                        ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/working/sparse-rs/rs_attacks.py", line 295, in attack_single_run
+    b_curr, be_curr = b_all[idx_to_fool], be_all[idx_to_fool]
+                      ~~~~~^^^^^^^^^^^^^
+RuntimeError: indices should be either on cpu or on the same device as the indexed tensor (cpu)
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+v2 k=6000 o=800 8/200 25s
+v2 k=6000 o=800 16/200 44s
+v2 k=6000 o=800 24/200 62s
+v2 k=6000 o=800 32/200 81s
+v2 k=6000 o=800 40/200 100s
+v2 k=6000 o=800 48/200 119s
+v2 k=6000 o=800 56/200 137s
+v2 k=6000 o=800 64/200 156s
+v2 k=6000 o=800 72/200 175s
+v2 k=6000 o=800 80/200 194s
+v2 k=6000 o=800 88/200 213s
+v2 k=6000 o=800 96/200 232s
+v2 k=6000 o=800 104/200 250s
+v2 k=6000 o=800 112/200 269s
+v2 k=6000 o=800 120/200 288s
+v2 k=6000 o=800 128/200 307s
+v2 k=6000 o=800 136/200 326s
+v2 k=6000 o=800 144/200 345s
+v2 k=6000 o=800 152/200 364s
+v2 k=6000 o=800 160/200 382s
+v2 k=6000 o=800 168/200 401s
+v2 k=6000 o=800 176/200 420s
+v2 k=6000 o=800 184/200 439s
+v2 k=6000 o=800 192/200 458s
+v2 k=6000 o=800 200/200 477s
+{"id": "v2_k6000", "offset": 800, "asr": 98.20359281437125, "psnr": 41.60221743708305, "l0_pix_8bit": 5755.994011976048, "lowfreq_frac": 4.0803717804801684e-07, "offsupp_frac": 0.0, "seconds": 477.2114112377167}
+v2 k=9700 o=800 8/200 30s
+v2 k=9700 o=800 16/200 54s
+v2 k=9700 o=800 24/200 78s
+v2 k=9700 o=800 32/200 103s
+v2 k=9700 o=800 40/200 127s
+v2 k=9700 o=800 48/200 152s
+v2 k=9700 o=800 56/200 175s
+v2 k=9700 o=800 64/200 200s
+v2 k=9700 o=800 72/200 224s
+v2 k=9700 o=800 80/200 248s
+v2 k=9700 o=800 88/200 272s
+v2 k=9700 o=800 96/200 297s
+v2 k=9700 o=800 104/200 321s
+v2 k=9700 o=800 112/200 345s
+v2 k=9700 o=800 120/200 370s
+v2 k=9700 o=800 128/200 394s
+v2 k=9700 o=800 136/200 419s
+v2 k=9700 o=800 144/200 443s
+v2 k=9700 o=800 152/200 467s
+v2 k=9700 o=800 160/200 491s
+v2 k=9700 o=800 168/200 515s
+v2 k=9700 o=800 176/200 540s
+v2 k=9700 o=800 184/200 564s
+v2 k=9700 o=800 192/200 589s
+v2 k=9700 o=800 200/200 613s
+{"id": "v2_k9700", "offset": 800, "asr": 100.0, "psnr": 39.08315996575426, "l0_pix_8bit": 9512.640718562874, "lowfreq_frac": 3.8418076021610335e-07, "offsupp_frac": 0.0, "seconds": 613.4910314083099}
+paper_sign k=4310 o=800 8/200 11s
+paper_sign k=4310 o=800 16/200 20s
+paper_sign k=4310 o=800 24/200 29s
+paper_sign k=4310 o=800 32/200 37s
+paper_sign k=4310 o=800 40/200 46s
+paper_sign k=4310 o=800 48/200 55s
+paper_sign k=4310 o=800 56/200 64s
+paper_sign k=4310 o=800 64/200 73s
+paper_sign k=4310 o=800 72/200 82s
+paper_sign k=4310 o=800 80/200 90s
+paper_sign k=4310 o=800 88/200 99s
+paper_sign k=4310 o=800 96/200 108s
+paper_sign k=4310 o=800 104/200 117s
+paper_sign k=4310 o=800 112/200 126s
+paper_sign k=4310 o=800 120/200 134s
+paper_sign k=4310 o=800 128/200 143s
+paper_sign k=4310 o=800 136/200 152s
+paper_sign k=4310 o=800 144/200 161s
+paper_sign k=4310 o=800 152/200 170s
+paper_sign k=4310 o=800 160/200 178s
+paper_sign k=4310 o=800 168/200 187s
+paper_sign k=4310 o=800 176/200 196s
+paper_sign k=4310 o=800 184/200 205s
+paper_sign k=4310 o=800 192/200 214s
+paper_sign k=4310 o=800 200/200 223s
+{"id": "paper_sign_k4310", "offset": 800, "asr": 99.40119760479041, "psnr": 40.650227037304774, "l0_pix_8bit": 25312.065868263475, "lowfreq_frac": 0.0038676973154642726, "offsupp_frac": 0.17977156815406517, "seconds": 222.5466697216034}
+repo k=4310 o=800 8/200 11s
+repo k=4310 o=800 16/200 20s
+repo k=4310 o=800 24/200 29s
+repo k=4310 o=800 32/200 37s
+repo k=4310 o=800 40/200 46s
+repo k=4310 o=800 48/200 55s
+repo k=4310 o=800 56/200 64s
+repo k=4310 o=800 64/200 73s
+repo k=4310 o=800 72/200 82s
+repo k=4310 o=800 80/200 90s
+repo k=4310 o=800 88/200 99s
+repo k=4310 o=800 96/200 108s
+repo k=4310 o=800 104/200 117s
+repo k=4310 o=800 112/200 126s
+repo k=4310 o=800 120/200 134s
+repo k=4310 o=800 128/200 143s
+repo k=4310 o=800 136/200 152s
+repo k=4310 o=800 144/200 161s
+repo k=4310 o=800 152/200 170s
+repo k=4310 o=800 160/200 179s
+repo k=4310 o=800 168/200 187s
+repo k=4310 o=800 176/200 196s
+repo k=4310 o=800 184/200 205s
+repo k=4310 o=800 192/200 214s
+repo k=4310 o=800 200/200 223s
+{"id": "repo_k4310", "offset": 800, "asr": 100.0, "psnr": 43.80755378136553, "l0_pix_8bit": 7545.892215568862, "lowfreq_frac": 0.0006072561981368666, "offsupp_frac": 0.011467151830531586, "seconds": 222.65338516235352}
+pgd k=0 o=800 8/200 10s
+pgd k=0 o=800 16/200 18s
+pgd k=0 o=800 24/200 27s
+pgd k=0 o=800 32/200 35s
+pgd k=0 o=800 40/200 43s
+pgd k=0 o=800 48/200 51s
+pgd k=0 o=800 56/200 59s
+pgd k=0 o=800 64/200 68s
+pgd k=0 o=800 72/200 76s
+pgd k=0 o=800 80/200 84s
+pgd k=0 o=800 88/200 92s
+pgd k=0 o=800 96/200 100s
+pgd k=0 o=800 104/200 109s
+pgd k=0 o=800 112/200 117s
+pgd k=0 o=800 120/200 125s
+pgd k=0 o=800 128/200 133s
+pgd k=0 o=800 136/200 141s
+pgd k=0 o=800 144/200 150s
+pgd k=0 o=800 152/200 158s
+pgd k=0 o=800 160/200 166s
+pgd k=0 o=800 168/200 174s
+pgd k=0 o=800 176/200 182s
+pgd k=0 o=800 184/200 191s
+pgd k=0 o=800 192/200 199s
+pgd k=0 o=800 200/200 207s
+{"id": "pgd_k0", "offset": 800, "asr": 100.0, "psnr": 33.50659345683037, "l0_pix_8bit": 50113.04191616766, "lowfreq_frac": 0.10390802661044238, "offsupp_frac": 0.0, "seconds": 207.04442977905273}
