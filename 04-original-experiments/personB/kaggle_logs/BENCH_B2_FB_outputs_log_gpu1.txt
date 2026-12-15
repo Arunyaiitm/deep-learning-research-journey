@@ -1,0 +1,68 @@
+Downloading: "https://download.pytorch.org/models/vit_b_16-c867db91.pth" to /root/.cache/torch/hub/checkpoints/vit_b_16-c867db91.pth
+  0%|          | 0.00/330M [00:00<?, ?B/s]  6%|▌         | 19.9M/330M [00:00<00:01, 208MB/s] 12%|█▏        | 40.8M/330M [00:00<00:01, 214MB/s] 19%|█▉        | 62.2M/330M [00:00<00:01, 219MB/s] 25%|██▌       | 83.4M/330M [00:00<00:01, 220MB/s] 32%|███▏      | 104M/330M [00:00<00:01, 135MB/s]  38%|███▊      | 125M/330M [00:00<00:01, 155MB/s] 44%|████▍     | 147M/330M [00:00<00:01, 173MB/s] 51%|█████     | 167M/330M [00:00<00:00, 183MB/s] 57%|█████▋    | 187M/330M [00:01<00:00, 191MB/s] 63%|██████▎   | 208M/330M [00:01<00:00, 200MB/s] 69%|██████▉   | 229M/330M [00:01<00:00, 199MB/s] 75%|███████▌  | 248M/330M [00:01<00:00, 199MB/s] 81%|████████  | 268M/330M [00:01<00:00, 198MB/s] 88%|████████▊ | 289M/330M [00:01<00:00, 204MB/s] 94%|█████████▍| 310M/330M [00:01<00:00, 210MB/s]100%|██████████| 330M/330M [00:01<00:00, 194MB/s]
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Downloading: "https://download.pytorch.org/models/alexnet-owt-7be5be79.pth" to /root/.cache/torch/hub/checkpoints/alexnet-owt-7be5be79.pth
+  0%|          | 0.00/233M [00:00<?, ?B/s]  8%|▊         | 18.0M/233M [00:00<00:01, 188MB/s] 16%|█▌        | 37.1M/233M [00:00<00:01, 195MB/s] 24%|██▍       | 56.0M/233M [00:00<00:00, 196MB/s] 32%|███▏      | 75.2M/233M [00:00<00:00, 198MB/s] 40%|████      | 94.2M/233M [00:00<00:00, 198MB/s] 49%|████▊     | 113M/233M [00:00<00:00, 198MB/s]  57%|█████▋    | 132M/233M [00:00<00:00, 197MB/s] 65%|██████▍   | 151M/233M [00:00<00:00, 195MB/s] 73%|███████▎  | 170M/233M [00:00<00:00, 183MB/s] 80%|████████  | 187M/233M [00:01<00:00, 175MB/s] 88%|████████▊ | 204M/233M [00:01<00:00, 175MB/s] 95%|█████████▍| 221M/233M [00:01<00:00, 175MB/s]100%|██████████| 233M/233M [00:01<00:00, 185MB/s]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Downloading: "https://huggingface.co/chaofengc/IQA-PyTorch-Weights/resolve/main/musiq_koniq_ckpt-e95806b9.pth" to /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+
+  0%|          | 0.00/104M [00:00<?, ?B/s] 14%|█▍        | 14.8M/104M [00:00<00:00, 152MB/s] 30%|███       | 31.2M/104M [00:00<00:00, 164MB/s] 46%|████▌     | 47.5M/104M [00:00<00:00, 166MB/s] 62%|██████▏   | 63.8M/104M [00:00<00:00, 167MB/s] 78%|███████▊  | 80.5M/104M [00:00<00:00, 170MB/s] 94%|█████████▎| 96.9M/104M [00:00<00:00, 170MB/s]100%|██████████| 104M/104M [00:00<00:00, 170MB/s] 
+Downloading: "https://github.com/toshas/torch-fidelity/releases/download/v0.2.0/weights-inception-2015-12-05-6726825d.pth" to /root/.cache/torch/hub/checkpoints/weights-inception-2015-12-05-6726825d.pth
+  0%|          | 0.00/91.2M [00:00<?, ?B/s] 36%|███▌      | 32.6M/91.2M [00:00<00:00, 342MB/s] 72%|███████▏  | 65.2M/91.2M [00:00<00:00, 324MB/s]100%|██████████| 91.2M/91.2M [00:00<00:00, 320MB/s]
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+spgd k=6000 o=400 8/200 6s
+spgd k=6000 o=400 16/200 8s
+spgd k=6000 o=400 24/200 12s
+spgd k=6000 o=400 32/200 15s
+spgd k=6000 o=400 40/200 18s
+spgd k=6000 o=400 48/200 20s
+spgd k=6000 o=400 56/200 22s
+spgd k=6000 o=400 64/200 26s
+spgd k=6000 o=400 72/200 28s
+spgd k=6000 o=400 80/200 32s
+spgd k=6000 o=400 88/200 34s
+spgd k=6000 o=400 96/200 37s
+spgd k=6000 o=400 104/200 39s
+spgd k=6000 o=400 112/200 42s
+spgd k=6000 o=400 120/200 45s
+spgd k=6000 o=400 128/200 46s
+spgd k=6000 o=400 136/200 48s
+spgd k=6000 o=400 144/200 50s
+spgd k=6000 o=400 152/200 52s
+spgd k=6000 o=400 160/200 54s
+spgd k=6000 o=400 168/200 57s
+spgd k=6000 o=400 176/200 60s
+spgd k=6000 o=400 184/200 63s
+spgd k=6000 o=400 192/200 64s
+spgd k=6000 o=400 200/200 67s
+{"id": "spgd_k6000", "offset": 400, "asr": 100.0, "psnr": 42.644273479022516, "l0_pix_8bit": 5996.84375, "lowfreq_frac": 0.06079468791203048, "offsupp_frac": 0.0, "seconds": 67.02134442329407}
+spgdU k=6000 o=400 8/200 2s
+spgdU k=6000 o=400 16/200 3s
+spgdU k=6000 o=400 24/200 4s
+spgdU k=6000 o=400 32/200 6s
+spgdU k=6000 o=400 40/200 7s
+spgdU k=6000 o=400 48/200 8s
+spgdU k=6000 o=400 56/200 10s
+spgdU k=6000 o=400 64/200 11s
+spgdU k=6000 o=400 72/200 12s
+spgdU k=6000 o=400 80/200 13s
+spgdU k=6000 o=400 88/200 15s
+spgdU k=6000 o=400 96/200 16s
+spgdU k=6000 o=400 104/200 17s
+spgdU k=6000 o=400 112/200 19s
+spgdU k=6000 o=400 120/200 20s
+spgdU k=6000 o=400 128/200 21s
+spgdU k=6000 o=400 136/200 23s
+spgdU k=6000 o=400 144/200 24s
+spgdU k=6000 o=400 152/200 25s
+spgdU k=6000 o=400 160/200 26s
+spgdU k=6000 o=400 168/200 28s
+spgdU k=6000 o=400 176/200 29s
+spgdU k=6000 o=400 184/200 30s
+spgdU k=6000 o=400 192/200 32s
+spgdU k=6000 o=400 200/200 33s
+{"id": "spgdU_k6000", "offset": 400, "asr": 100.0, "psnr": 16.968677221231363, "l0_pix_8bit": 5996.375, "lowfreq_frac": 0.07006881211664273, "offsupp_frac": 0.0, "seconds": 32.99401378631592}

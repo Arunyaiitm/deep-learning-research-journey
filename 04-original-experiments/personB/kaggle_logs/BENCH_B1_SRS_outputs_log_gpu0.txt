@@ -1,0 +1,42 @@
+Downloading: "https://download.pytorch.org/models/convnext_base-6075fbad.pth" to /root/.cache/torch/hub/checkpoints/convnext_base-6075fbad.pth
+  0%|          | 0.00/338M [00:00<?, ?B/s]  4%|▍         | 14.1M/338M [00:00<00:02, 148MB/s] 11%|█▏        | 38.9M/338M [00:00<00:01, 213MB/s] 18%|█▊        | 59.2M/338M [00:00<00:02, 109MB/s] 24%|██▍       | 80.6M/338M [00:00<00:01, 138MB/s] 29%|██▉       | 97.6M/338M [00:00<00:01, 139MB/s] 34%|███▎      | 113M/338M [00:00<00:01, 143MB/s]  38%|███▊      | 129M/338M [00:00<00:01, 145MB/s] 43%|████▎     | 144M/338M [00:01<00:01, 145MB/s] 47%|████▋     | 158M/338M [00:01<00:01, 145MB/s] 51%|█████     | 173M/338M [00:01<00:01, 146MB/s] 55%|█████▌    | 188M/338M [00:01<00:01, 148MB/s] 60%|█████▉    | 202M/338M [00:01<00:00, 148MB/s] 64%|██████▍   | 216M/338M [00:01<00:00, 146MB/s] 69%|██████▊   | 232M/338M [00:01<00:00, 152MB/s] 74%|███████▍  | 251M/338M [00:01<00:00, 165MB/s] 80%|████████  | 272M/338M [00:01<00:00, 180MB/s] 86%|████████▋ | 292M/338M [00:01<00:00, 190MB/s] 93%|█████████▎| 313M/338M [00:02<00:00, 197MB/s] 99%|█████████▉| 334M/338M [00:02<00:00, 206MB/s]100%|██████████| 338M/338M [00:02<00:00, 162MB/s]
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Downloading: "https://download.pytorch.org/models/alexnet-owt-7be5be79.pth" to /root/.cache/torch/hub/checkpoints/alexnet-owt-7be5be79.pth
+  0%|          | 0.00/233M [00:00<?, ?B/s]  6%|▌         | 13.9M/233M [00:00<00:01, 145MB/s] 14%|█▍        | 32.4M/233M [00:00<00:01, 173MB/s] 22%|██▏       | 50.1M/233M [00:00<00:01, 179MB/s] 29%|██▉       | 67.2M/233M [00:00<00:00, 177MB/s] 36%|███▋      | 84.9M/233M [00:00<00:00, 180MB/s] 44%|████▍     | 102M/233M [00:00<00:00, 181MB/s]  52%|█████▏    | 120M/233M [00:00<00:00, 182MB/s] 59%|█████▉    | 138M/233M [00:00<00:00, 183MB/s] 67%|██████▋   | 156M/233M [00:00<00:00, 184MB/s] 74%|███████▍  | 174M/233M [00:01<00:00, 184MB/s] 82%|████████▏ | 191M/233M [00:01<00:00, 185MB/s] 90%|████████▉ | 209M/233M [00:01<00:00, 186MB/s] 97%|█████████▋| 227M/233M [00:01<00:00, 186MB/s]100%|██████████| 233M/233M [00:01<00:00, 184MB/s]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Downloading: "https://huggingface.co/chaofengc/IQA-PyTorch-Weights/resolve/main/musiq_koniq_ckpt-e95806b9.pth" to /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+
+  0%|          | 0.00/104M [00:00<?, ?B/s]  0%|          | 128k/104M [00:00<05:27, 332kB/s]  1%|▏         | 1.50M/104M [00:00<00:26, 4.05MB/s]  8%|▊         | 8.50M/104M [00:00<00:04, 23.1MB/s] 17%|█▋        | 17.4M/104M [00:00<00:02, 41.3MB/s] 26%|██▌       | 26.9M/104M [00:00<00:01, 56.3MB/s] 34%|███▍      | 35.2M/104M [00:00<00:01, 63.9MB/s] 42%|████▏     | 43.6M/104M [00:01<00:00, 70.0MB/s] 50%|█████     | 51.9M/104M [00:01<00:00, 73.1MB/s] 58%|█████▊    | 60.2M/104M [00:01<00:00, 76.2MB/s] 66%|██████▋   | 68.6M/104M [00:01<00:00, 77.4MB/s] 74%|███████▍  | 77.0M/104M [00:01<00:00, 80.2MB/s] 82%|████████▏ | 85.2M/104M [00:01<00:00, 80.3MB/s] 90%|█████████ | 93.6M/104M [00:01<00:00, 81.0MB/s] 98%|█████████▊| 102M/104M [00:01<00:00, 78.6MB/s] 100%|██████████| 104M/104M [00:01<00:00, 60.3MB/s]
+Downloading: "https://github.com/toshas/torch-fidelity/releases/download/v0.2.0/weights-inception-2015-12-05-6726825d.pth" to /root/.cache/torch/hub/checkpoints/weights-inception-2015-12-05-6726825d.pth
+  0%|          | 0.00/91.2M [00:00<?, ?B/s] 20%|██        | 18.2M/91.2M [00:00<00:00, 191MB/s] 40%|████      | 36.9M/91.2M [00:00<00:00, 193MB/s] 61%|██████    | 55.4M/91.2M [00:00<00:00, 107MB/s] 75%|███████▌  | 68.5M/91.2M [00:00<00:00, 89.0MB/s] 86%|████████▋ | 78.9M/91.2M [00:00<00:00, 82.3MB/s] 96%|█████████▋| 87.9M/91.2M [00:00<00:00, 79.0MB/s]100%|██████████| 91.2M/91.2M [00:01<00:00, 92.5MB/s]
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+srs k=6000 o=200 8/200 24s
+srs k=6000 o=200 16/200 41s
+srs k=6000 o=200 24/200 50s
+srs k=6000 o=200 32/200 67s
+srs k=6000 o=200 40/200 77s
+srs k=6000 o=200 48/200 87s
+srs k=6000 o=200 56/200 91s
+srs k=6000 o=200 64/200 135s
+srs k=6000 o=200 72/200 146s
+srs k=6000 o=200 80/200 178s
+srs k=6000 o=200 88/200 241s
+srs k=6000 o=200 96/200 244s
+srs k=6000 o=200 104/200 268s
+srs k=6000 o=200 112/200 277s
+srs k=6000 o=200 120/200 303s
+srs k=6000 o=200 128/200 321s
+srs k=6000 o=200 136/200 328s
+srs k=6000 o=200 144/200 337s
+srs k=6000 o=200 152/200 372s
+srs k=6000 o=200 160/200 376s
+srs k=6000 o=200 168/200 387s
+srs k=6000 o=200 176/200 391s
+srs k=6000 o=200 184/200 423s
+srs k=6000 o=200 192/200 481s
+srs k=6000 o=200 200/200 486s
+{"id": "srs_k6000", "offset": 200, "asr": 99.41176470588235, "psnr": 14.1321766825329, "l0_pix_8bit": 5959.341176470588, "lowfreq_frac": 0.062929027275521, "offsupp_frac": 0.0, "seconds": 486.2087152004242}

@@ -1,0 +1,68 @@
+Downloading: "https://download.pytorch.org/models/convnext_base-6075fbad.pth" to /root/.cache/torch/hub/checkpoints/convnext_base-6075fbad.pth
+  0%|          | 0.00/338M [00:00<?, ?B/s]  2%|▏         | 7.75M/338M [00:00<00:04, 80.6MB/s]  6%|▌         | 21.1M/338M [00:00<00:02, 115MB/s]  10%|█         | 34.0M/338M [00:00<00:02, 124MB/s] 14%|█▍        | 48.2M/338M [00:00<00:02, 134MB/s] 18%|█▊        | 61.1M/338M [00:00<00:02, 131MB/s] 22%|██▏       | 73.9M/338M [00:00<00:02, 132MB/s] 26%|██▌       | 87.2M/338M [00:00<00:01, 134MB/s] 30%|██▉       | 100M/338M [00:00<00:01, 135MB/s]  33%|███▎      | 113M/338M [00:00<00:01, 135MB/s] 37%|███▋      | 126M/338M [00:01<00:01, 136MB/s] 41%|████▏     | 140M/338M [00:01<00:01, 136MB/s] 45%|████▌     | 153M/338M [00:01<00:01, 138MB/s] 49%|████▉     | 167M/338M [00:01<00:01, 139MB/s] 54%|█████▎    | 182M/338M [00:01<00:01, 144MB/s] 58%|█████▊    | 196M/338M [00:01<00:01, 146MB/s] 62%|██████▏   | 211M/338M [00:01<00:00, 150MB/s] 67%|██████▋   | 227M/338M [00:01<00:00, 155MB/s] 73%|███████▎  | 246M/338M [00:01<00:00, 169MB/s] 79%|███████▊  | 266M/338M [00:01<00:00, 180MB/s] 84%|████████▍ | 285M/338M [00:02<00:00, 185MB/s] 90%|████████▉ | 304M/338M [00:02<00:00, 190MB/s] 96%|█████████▌| 324M/338M [00:02<00:00, 194MB/s]100%|██████████| 338M/338M [00:02<00:00, 155MB/s]
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Downloading: "https://download.pytorch.org/models/alexnet-owt-7be5be79.pth" to /root/.cache/torch/hub/checkpoints/alexnet-owt-7be5be79.pth
+  0%|          | 0.00/233M [00:00<?, ?B/s]  5%|▍         | 11.1M/233M [00:00<00:02, 116MB/s] 12%|█▏        | 29.0M/233M [00:00<00:01, 157MB/s] 20%|██        | 47.1M/233M [00:00<00:01, 172MB/s] 28%|██▊       | 64.8M/233M [00:00<00:00, 177MB/s] 35%|███▌      | 81.8M/233M [00:00<00:00, 177MB/s] 43%|████▎     | 99.2M/233M [00:00<00:00, 179MB/s] 50%|█████     | 117M/233M [00:00<00:00, 181MB/s]  58%|█████▊    | 135M/233M [00:00<00:00, 182MB/s] 65%|██████▌   | 152M/233M [00:00<00:00, 182MB/s] 73%|███████▎  | 170M/233M [00:01<00:00, 182MB/s] 80%|████████  | 187M/233M [00:01<00:00, 183MB/s] 88%|████████▊ | 205M/233M [00:01<00:00, 184MB/s] 95%|█████████▌| 222M/233M [00:01<00:00, 182MB/s]100%|██████████| 233M/233M [00:01<00:00, 179MB/s]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Downloading: "https://huggingface.co/chaofengc/IQA-PyTorch-Weights/resolve/main/musiq_koniq_ckpt-e95806b9.pth" to /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+
+  0%|          | 0.00/104M [00:00<?, ?B/s]  0%|          | 128k/104M [00:00<06:01, 300kB/s]  3%|▎         | 3.00M/104M [00:00<00:13, 7.64MB/s] 13%|█▎        | 13.4M/104M [00:00<00:02, 33.9MB/s] 22%|██▏       | 23.1M/104M [00:00<00:01, 52.4MB/s] 32%|███▏      | 33.6M/104M [00:00<00:01, 68.4MB/s] 42%|████▏     | 43.8M/104M [00:00<00:00, 79.1MB/s] 52%|█████▏    | 54.0M/104M [00:01<00:00, 87.2MB/s] 62%|██████▏   | 63.8M/104M [00:01<00:00, 91.5MB/s] 71%|███████▏  | 73.9M/104M [00:01<00:00, 95.6MB/s] 81%|████████  | 83.6M/104M [00:01<00:00, 97.2MB/s] 91%|█████████ | 94.4M/104M [00:01<00:00, 102MB/s] 100%|██████████| 104M/104M [00:01<00:00, 70.9MB/s]
+Downloading: "https://github.com/toshas/torch-fidelity/releases/download/v0.2.0/weights-inception-2015-12-05-6726825d.pth" to /root/.cache/torch/hub/checkpoints/weights-inception-2015-12-05-6726825d.pth
+  0%|          | 0.00/91.2M [00:00<?, ?B/s] 21%|██        | 19.1M/91.2M [00:00<00:00, 200MB/s] 48%|████▊     | 43.6M/91.2M [00:00<00:00, 233MB/s] 75%|███████▍  | 68.2M/91.2M [00:00<00:00, 244MB/s]100%|██████████| 91.2M/91.2M [00:00<00:00, 222MB/s]
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+spgd k=6000 o=200 8/200 10s
+spgd k=6000 o=200 16/200 11s
+spgd k=6000 o=200 24/200 13s
+spgd k=6000 o=200 32/200 14s
+spgd k=6000 o=200 40/200 15s
+spgd k=6000 o=200 48/200 16s
+spgd k=6000 o=200 56/200 17s
+spgd k=6000 o=200 64/200 19s
+spgd k=6000 o=200 72/200 20s
+spgd k=6000 o=200 80/200 21s
+spgd k=6000 o=200 88/200 23s
+spgd k=6000 o=200 96/200 24s
+spgd k=6000 o=200 104/200 25s
+spgd k=6000 o=200 112/200 27s
+spgd k=6000 o=200 120/200 28s
+spgd k=6000 o=200 128/200 29s
+spgd k=6000 o=200 136/200 30s
+spgd k=6000 o=200 144/200 31s
+spgd k=6000 o=200 152/200 32s
+spgd k=6000 o=200 160/200 34s
+spgd k=6000 o=200 168/200 35s
+spgd k=6000 o=200 176/200 36s
+spgd k=6000 o=200 184/200 37s
+spgd k=6000 o=200 192/200 39s
+spgd k=6000 o=200 200/200 40s
+{"id": "spgd_k6000", "offset": 200, "asr": 100.0, "psnr": 42.918246953613284, "l0_pix_8bit": 5996.358823529412, "lowfreq_frac": 0.044482468720839094, "offsupp_frac": 0.0, "seconds": 39.69161367416382}
+spgdU k=6000 o=200 8/200 1s
+spgdU k=6000 o=200 16/200 2s
+spgdU k=6000 o=200 24/200 3s
+spgdU k=6000 o=200 32/200 4s
+spgdU k=6000 o=200 40/200 5s
+spgdU k=6000 o=200 48/200 6s
+spgdU k=6000 o=200 56/200 7s
+spgdU k=6000 o=200 64/200 8s
+spgdU k=6000 o=200 72/200 9s
+spgdU k=6000 o=200 80/200 10s
+spgdU k=6000 o=200 88/200 11s
+spgdU k=6000 o=200 96/200 12s
+spgdU k=6000 o=200 104/200 13s
+spgdU k=6000 o=200 112/200 14s
+spgdU k=6000 o=200 120/200 15s
+spgdU k=6000 o=200 128/200 16s
+spgdU k=6000 o=200 136/200 17s
+spgdU k=6000 o=200 144/200 18s
+spgdU k=6000 o=200 152/200 19s
+spgdU k=6000 o=200 160/200 20s
+spgdU k=6000 o=200 168/200 21s
+spgdU k=6000 o=200 176/200 22s
+spgdU k=6000 o=200 184/200 23s
+spgdU k=6000 o=200 192/200 24s
+spgdU k=6000 o=200 200/200 25s
+{"id": "spgdU_k6000", "offset": 200, "asr": 100.0, "psnr": 17.03645382056358, "l0_pix_8bit": 5997.552941176471, "lowfreq_frac": 0.06372966530990205, "offsupp_frac": 0.0, "seconds": 24.95900845527649}
