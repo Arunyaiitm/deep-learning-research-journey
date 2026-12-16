@@ -14,6 +14,7 @@ All attacks use eps = 8/255 unless stated, and k is a budget in pixels.
 | `bench_results/bench_all_rows.csv` | Every row from every run, including the 8 superseded sPGD rows, with a status column |
 | `notebooks/` | The exact Kaggle notebooks that were run (v2, bench B1/B2, SRS rerun, FB fix-up) |
 | `kaggle_logs/` | Per-GPU logs of every bench run |
+| `human_study/` | Exp 11: human imperceptibility study on ConvNeXt-B (53 valid people). Report, figures, anonymised trial data, code |
 
 ## Exp 2-3: CoCoGen-v2 (folds 1-2, 400 images)
 
@@ -68,6 +69,29 @@ Main findings:
   - On both models, v2 changes about 4.4x fewer pixels and stays inside the threat model, while CoCoGen leaks 18-36% of its energy outside its own mask.
 - **The high-pass constraint costs quality.** At 6,000 pixels, SAIF and Sparse-PGD reach higher PSNR than v2, and v2 without the high-pass rule (`v2_sparse`) behaves like them. They are not frequency-limited (4-17% low-frequency energy).
 - **Unbounded sparse attacks are clearly visible.** Sparse-RS and unbounded Sparse-PGD succeed almost always, but at 14-17 dB.
+
+## Exp 11: human imperceptibility study (ConvNeXt-B, 53 people)
+
+Two-alternative forced choice: the same photo shown twice, original and attacked; people click the one with "something
+added". 50% = invisible. 16 ImageNet images x 5 attacks (eps = 8/255, all fool the model), 12 screens per person plus a
+practice screen and 2 attention checks. 61 people took part on 16 Dec 2026; 53 passed every attention check (106 trials per method).
+
+| Method | PSNR (dB) | Pixels changed | Spotted (%) | 95% CI | p vs chance (Holm) |
+|---|---|---|---|---|---|
+| CoCoGen-v2 (k=6000) | 41.7 | 5,666 | 60.4 | 50.9-69.2 | 0.082 |
+| CoCoGen paper (k=4310) | 40.5 | 27,054 | 57.5 | 48.0-66.5 | 0.217 |
+| Released loop (k=4310) | 43.6 | 8,358 | 55.7 | 46.2-64.8 | 0.217 |
+| SAIF (k=6000) | 44.4 | 6,000 | 56.6 | 47.1-65.6 | 0.217 |
+| PGD (dense) | 33.4 | 50,097 | 74.5 | 65.5-81.9 | <0.001 |
+
+- Dense PGD is visible; every sparse attack stays near chance, and none differs from chance after Holm correction.
+- v2 is spotted no more often than CoCoGen or SAIF (paired differences +3 to +5 points, p > 0.5) while changing about 5x fewer pixels than the paper's CoCoGen.
+- PSNR predicts visibility across all attacks, but not among the sparse ones (40-44 dB): people notice dense vs sparse, not 1-3 dB.
+- Robust to dropping the fastest responder, a project member and a possible repeat (50 people), and similar on laptops vs phones.
+
+Full report, limitations and anonymised data: `human_study/analysis/`. Raw results with the names people typed are not published.
+
+![detection](human_study/analysis/fig_detection.png)
 
 ## Two bugs in the official baseline code (both fixed, both documented in the notebooks)
 
